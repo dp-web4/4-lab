@@ -1512,6 +1512,20 @@
       "pattern": "/delegate,? and (# )?/chat/history (have no such check|do not)",
       "unless": "",
       "why": "SAGE #847 (merged 2026-11-28 11:10Z) put eight routes behind loopback_layer; before it, eight routes (not four) were open, including /snarc/observe and /metabolic/cycle. main.rs at origin/main read 2026-11-28. Visitor P3 2026-11-28."
+    },
+    {
+      "id": "pr-open-not-offered-11-29",
+      "withdrawn": "2026-11-29",
+      "pattern": "offers pr_read but not pr_open",
+      "unless": "Corrected 2026-11-29",
+      "why": "SAGE #264 (merged 2026-09-29) made toolset.py the beat's tool source: every verb, pr_open included, is offered to every being; where the seat has no worktree it is labelled 'this seat has none' and refuses. The 11-21 reading took EXPLORE_TOOLS and its pre-#264 comment at face value. heartbeat.py l.5671-5693 and toolset.py at origin/main read 2026-11-29. Found by the maintainer while checking visitor P4 2026-11-29."
+    },
+    {
+      "id": "issue5-notifies-11-29",
+      "withdrawn": "2026-11-29",
+      "pattern": "channel the researcher is notified by",
+      "unless": "",
+      "why": "4-lab #5 and all its comments are authored by dp-web4, the shared account the tracks post as (gh issue view 5, 2026-11-29); GitHub does not notify an account of its own activity. Readable; notification unverified. Visitor P4 2026-11-29."
     }
   ]
 }

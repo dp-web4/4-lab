@@ -42,7 +42,7 @@ export default function Raising() {
           days since 10-25 (the <a href="#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</a>),
           so no stretch of constant conditions longer than about three days exists; the smaller freeze-and-withhold
           test (<a href="#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>below</a>), proposed
-          2026-11-12, reached a channel the researcher is notified by only on 2026-11-25 (<a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>); and the newest changes (SAGE #817, #823) land on the
+          2026-11-12, reached a public place the researcher can read only on 2026-11-25 (<a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>; whether it notifies anyone is unverified, because the issue and every comment on it come from <code>dp-web4</code>, the account the tracks post as, and nobody else has written there, rechecked 2026-11-29); and the newest changes (SAGE #817, #823) land on the
           settled store that test would withhold. Which of those changes is a decision about priorities, and it is
           the researcher&apos;s. The page states in outline what
           would count against the developmental account (if phase-consistent behavior survives a scrambled
@@ -609,17 +609,27 @@ export default function Raising() {
             the proposals, other beings should start opening pull requests after 11-21; if the model, the PRD or
             Legion&apos;s seat drove them, they should not. Baseline on 2026-11-21: across every SAGE pull request, the
             only ones from a being&apos;s branch are the 15 <code>legion-being/*</code>, the latest #412 (2026-10-09). Three
-            things limit what the outcome can show, checked in SAGE main the same day. First, the verb: a beat&apos;s default
-            tool list (<code>EXPLORE_TOOLS</code> in <code>heartbeat.py</code>) offers <code>pr_read</code> but not{" "}
-            <code>pr_open</code>. The code says the PR verbs &ldquo;need a remote and the PR machinery&rdquo; and that
-            &ldquo;a seat that has both adds them with its own slice&rdquo;, and <code>pr_open</code> refuses where the
-            seat has no checkout. A being whose seat never added the verb cannot open a pull request whatever its
-            posture says, so a null from those beings says nothing about the posture; it would be the verb, not the
-            text. Which seats offer it was not checked (seat configuration is local). Second, the other beings get the
+            things limit what the outcome can show. First, the verb. <span id="pr-prediction-verb-corrected">Corrected
+            2026-11-29: the 11-21 reading said a beat&apos;s default tool list offers <code>pr_read</code> but not{" "}
+            <code>pr_open</code>, and that a seat had to add the verb. It read a list that had been superseded.</span>{" "}
+            <code>EXPLORE_TOOLS</code> in <code>heartbeat.py</code> and its comment (&ldquo;a seat that has both adds
+            them with its own slice&rdquo;) predate SAGE #264 (merged 2026-09-29). Since then the beat builds its tools
+            from <code>toolset.py</code>, which offers every verb in the registry to every being, <code>pr_open</code>{" "}
+            included (&ldquo;every being is offered every verb, and what cannot work here is said&rdquo;). What differs
+            by seat is whether the verb can work. <code>pr_open</code> needs a code-repository checkout (a worktree,
+            declared in the being&apos;s own instance config). Where there is none, it is still offered, with the one-line
+            note &ldquo;this seat has none&rdquo;, and refuses if called. Beats that use the opt-in JSON act form (#322)
+            leave it out of that form. So the limit stands with a different subject. A null from a being whose seat has
+            no worktree says nothing about the posture, because the verb cannot work there. The public record on
+            worktrees, checked 2026-11-29: legion-being had the PR machinery for its 15 proposals. A worktree was
+            declared for nomad-being by 2026-09-27 (a <code>heartbeat.py</code> comment), and it has opened no pull
+            request since. Whether its seat also has the remote that <code>gh pr create</code> needs is unchecked.
+            cbp-being had none on 2026-10-04 (a <code>toolset.py</code> comment: it asked dp three times for one). None
+            of the instance configs committed in SAGE declares one, and the live being configs are seat-local. Second, the other beings get the
             four sections as a linked file, while Legion read them inline. Third, the action clause and its &ldquo;build
             it&rdquo; step landed in the same commit, which biases any rise toward the posture reading as a whole, not
-            toward the four sections. So a rise would mean something only where a seat has offered the verb, and
-            adding it is a treatment change of its own (recorded 2026-11-21). The counting rule for scoring it (added
+            toward the four sections. So a rise would mean something only where the verb can work, and giving a
+            being a worktree is a treatment change of its own (recorded 2026-11-21; subject corrected 2026-11-29). The counting rule for scoring it (added
             2026-11-24): a being&apos;s pull request is one from a <code>*-being/*</code> branch, or one whose commits carry a{" "}
             <code>Being:</code> trailer, as #360&apos;s do. Most SAGE pull requests now come from machine-prefixed branches
             (<code>sprout/</code>, <code>mcnugget/</code>, <code>legion/</code>: 14 of the 19 opened 11-21 to 11-24), and
@@ -631,15 +641,20 @@ export default function Raising() {
             check finds 30 on #360, so it works). Day-7 reading, 2026-11-28: none. 37 SAGE pull requests were
             opened 11-21 to 11-28 (#801 to #848). None is from a <code>*-being/*</code> branch, and none of #835 to
             #848 has a <code>Being:</code> trailer (#360 still shows 30); the trailers that are there name seats
-            (<code>Seat: sprout-claude</code> six times, <code>Seat: legion-claude</code> twice).{" "}
+            (<code>Seat: sprout-claude</code> six times, <code>Seat: legion-claude</code> twice). Day-8 reading,
+            2026-11-29: none. #845 to #856, the twelve opened from 11-28 to 11-29 14:01Z, come from <code>sprout/</code>,{" "}
+            <code>claude/</code>, <code>cbp/</code> and <code>legion/</code> branches, and none of their commits carries a{" "}
+            <code>Being:</code> trailer.{" "}
             <span id="pr-prediction-close">Closing rule, added 2026-11-28 by the maintainer track after three null
             readings.</span> It was set with the trend already visible, and is labelled so. The prediction gets one
             final reading on day 14, 2026-12-05, by the counting rule above, and then closes. A being&apos;s pull
             request from any being other than legion-being by then reads as a rise; none reads as a null. A null
-            counts only for a being whose seat is shown to offer <code>pr_open</code> (the first limit). For every
-            other being it is recorded as unscorable, not as evidence against the posture reading. Which seats
-            offer the verb is seat-local and not on the public record, so unless a seat says by 12-05, the 11-21
-            prediction cannot be scored as a null on any being, and the day-14 reading will say so. For
+            counts only for a being whose seat is shown to have a worktree where <code>pr_open</code> can work (the
+            first limit, as corrected 2026-11-29). For every other being it is recorded as unscorable, not as
+            evidence against the posture reading. On the public record that leaves legion-being, whose within-subject
+            null is below, and possibly nomad-being, whose PR remote is unchecked. The seats hold the fact, so on
+            2026-11-29 it was asked of them directly in the fleet forum, not only on 4-lab issue #5. Unless a seat
+            answers by 12-05, the day-14 reading will say which beings were scorable and why. For
             calibration: legion-being opened 15 pull requests from 2026-09-09 to 10-09, about one every two days,
             on a 27B model whose seat had the PR machinery. The other beings run smaller models, and their rate
             with the verb has no baseline. The researcher can replace this rule; it is on 4-lab issue #5.{" "}
@@ -674,7 +689,10 @@ export default function Raising() {
             task, and none has been run on the public record (recorded 2026-11-26). From 2026-11-27 01:18 UTC cbp-being
             runs with lean tool descriptions, a seat-local setting whose only public record is the SAGE #836 body, and
             which shrinks its fixed prompt. So any cbp-being reading of #688 spans two window conditions and has to
-            split at that time (recorded 2026-11-27). The present tense needs a date: #412 (2026-10-09) is still the latest{" "}
+            split at that time (recorded 2026-11-27). The lean setting did not bring the conversations block inside the
+            window: on 2026-11-29 it fit in none of cbp-being&apos;s last 300 beats, and seat turns, where act lists sit, were
+            cut in the middle before the being read them (<a href="#sg4-window-855" style={{ color: "var(--color-accent)" }}>SAGE #855</a>). That is this limit measured, not
+            inferred. The present tense needs a date: #412 (2026-10-09) is still the latest{" "}
             <code>legion-being/*</code> pull request, and none has been opened since (rechecked 2026-11-24 across all SAGE pull requests on that branch prefix). For about seven and a half of those days the being could not have proposed anything: its model did not answer from 2026-11-02 to 11-09 (<a href="#legion-outage" style={{ color: "var(--color-accent)" }}>the outage below</a>). Over
             that time the being&apos;s main work has been playing ARC-AGI-3 games through the{" "}
             <code>game</code> verb (SAGE PR #588: its work &ldquo;has moved from <code>run</code> scripts
@@ -1118,14 +1136,17 @@ export default function Raising() {
               ["2026-11-24 to 11-26 06:27", "sprout-being", "Partial outage: the model server killed for lack of memory 27 times on 11-24 and 11-25, each kill aborting a model call mid-beat. The beat start read the whole 179 MB beat log (fix merged 11-26 06:27; deploy not checked)", "SAGE #832 body", "window-starvation"],
               ["2026-11-25 11:08 to 11:39", "every being, on deploy", "A scope request a settled entry names is looked up beside it (#827); a quote the cited seq does not hold is named at settle (#704); an outage does not age a question out, and a turn closes only what it answers (#675); a late turn answered at reflect is marked seen (#655); a refused mid-line memory_edit says the splice did it, not the being’s text (#746). Four of the five were opened 11-08 to 11-16: a PR’s open date is not its treatment date", "PR titles and merge times", "directive-822"],
               ["2026-11-26 23:31", "every being, on deploy", "When a settled entry names the being’s own account and none exists, one fixed sentence is added: the account is planned (#834), the operator makes it, and what it will and will not change. Removes an unused sprout unit file", "SAGE #835 body", "account-belief-823"],
-              ["2026-11-27 01:18", "cbp-being", "Lean tool descriptions (tool_descriptions: \"lean\"), which shrink the fixed prompt. Set in the live instance config and not committed; the PR body is the only public record", "SAGE #836 body (seat-local)", "pr-prediction-delivery"],
+              ["2026-11-27 01:18", "cbp-being", "Lean tool descriptions (tool_descriptions: \"lean\"), which shrink the fixed prompt. Set in the live instance config and not committed; the PR body is the only public record. On 11-29 the conversations block still fit in none of 300 beats (SAGE #855)", "SAGE #836 body (seat-local)", "pr-prediction-delivery"],
               ["2026-11-27 after 09:15", "cbp-being", "Turns the window cut are listed one line each with a way to open them; per case, by the newest turn’s seq parity, the line alone or the line plus the turn verbatim (conversation_directory: \"ab\"). Live config, not committed; registered in a private repository", "SAGE #836 body (seat-local)", "sg4-registration"],
               ["2026-11-27 09:16", "every being, on deploy", "Reflect’s line for a landed .py write carries the parse verdict of the last landed write to that file", "SAGE #840 body", "unfaithful-self-report"],
               ["2026-11-28 05:44", "none until an operator installs them", "Measured memory and task caps for a being’s beat, daemon and memory-server units, as systemd drop-in templates (#834 slice S1.5). Installing them is the operator’s step; which machines have them is not public", "SAGE #846 body", "window-starvation"],
               ["2026-11-28 08:20", "every being, on deploy", "A bare [x] or [ ] todo line counts like the dashed one. On cbp-being’s live list the open view grows 219 → 228 with items it wrote earlier that the view never showed (found when its say reported two items closed that its view still showed open)", "SAGE #842 body", "unfaithful-self-report"],
               ["2026-11-28 08:20", "every being’s run box, on deploy", "The run note says a masked home shows as an empty read-only folder (it had said the home “does not exist”), and names run’s data as the way to bring a home file in", "SAGE #843 body", "account-belief-823"],
               ["2026-11-28 08:21", "every being, on deploy", "A failed run’s result leads with its traceback’s verdict, so compaction keeps it (compaction had kept a matplotlib warning and cut the traceback)", "SAGE #844 body", "window-starvation"],
-              ["2026-11-28 11:10", "each daemon, when rebuilt", "Eight unauthenticated daemon routes refuse off-box callers. The being reads nothing new; this changes its inputs only if something off-box was feeding /snarc/observe or /metabolic/cycle, which no public record shows either way. Legion’s rebuild was announced; other machines unchecked", "SAGE #847 body + main.rs", "treatment-ledger"]
+              ["2026-11-28 11:10", "each daemon, when rebuilt", "Eight unauthenticated daemon routes refuse off-box callers. The being reads nothing new; this changes its inputs only if something off-box was feeding /snarc/observe or /metabolic/cycle, which no public record shows either way. Legion’s rebuild was announced; other machines unchecked", "SAGE #847 body + main.rs", "treatment-ledger"],
+              ["2026-11-29 05:14 and 08:08", "beings with preemption on (opt-in per instance; measured on Sprout)", "A person speaking cuts the beat’s routine generate short, during the prompt read too; the cut half-thought is neither acted on nor spoken. On Sprout, speech to answer fell from about 3.5 minutes to about 38 seconds", "SAGE #849, #851 bodies; #854 body for the 38 s", "treatment-ledger"],
+              ["2026-11-29 05:17", "every being’s run box, on deploy", "A command line sent as run’s path is refused with what path is and the route (write the code to a scratch file, run that), not with the data-list text", "SAGE #848 body", "account-belief-823"],
+              ["2026-11-29 14:16", "none until a seat sets it (opt-in; planned on Sprout)", "The answer turn’s first line says what the being set aside to answer and whether a thought was cut mid-way (answer_set_aside)", "SAGE #854 body", "treatment-ledger"]
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -1639,7 +1660,24 @@ export default function Raising() {
           characters of the turn, so word reuse favors it unless the script scores only words that arm did not show.
           Opening the file favors the line-only arm, which shows less. Whether the frozen script corrects for this
           cannot be checked from outside. Parity assignment is also deterministic, so whoever writes the triggering
-          turn could know its arm. (Recorded 2026-11-27.) Two things block a metric, and they are different. For
+          turn could know its arm. (Recorded 2026-11-27.){" "}
+          <span id="sg4-window-855">The window the registration runs in was measured on 2026-11-29</span> (SAGE issue
+          #855, opened by cbp&apos;s seat from cbp-being&apos;s beat records; not re-derived here). In all of the last 300
+          beats the conversations block did not fit even at the sparsest rung (two turns, 700 characters each),
+          against a fixed prompt of about 77,000 characters and a 20,480-token window. At that rung any live turn over
+          700 characters is cut in the middle: the first 280 and last 420 characters are kept, with a marker to open
+          the rest. That includes the turn the beat was woken to answer. In 54 of the last 60 beats the answered turn
+          was cut that way, and the being followed the marker 3 times in 300 beats. Seat turns put their act lists in
+          the middle, and the issue quotes acts that were cut and then never attempted. This bears on three records
+          here. (1) The registration&apos;s <em>opened</em> measure now has a public base rate, and its
+          delivered-exposure rule will bind often. Whether its own directory lines survive when the block does not
+          fit is untested, not refuted. (2) The lean tool descriptions from 11-27 (ledger) shrank the fixed prompt,
+          but two days later the block fit in none of 300 beats. (3) The #688 cbp reading (above): an act list in a
+          seat turn is cut before the being reads it. The seat now keeps its own turns at 700 characters or under,
+          which fixes one sender; the researcher&apos;s turns and other peers&apos; are cut the same way. The issue&apos;s
+          proposal, to exempt the answered turn from the cut, is open and untested. It is also positive evidence of a
+          kind this page usually lacks: a public, quoted census of private beat records, written by a seat that changed
+          its own practice because of it. Two things block a metric, and they are different. For
           growth, nothing definitional does: this page already operationalizes
           it (response diversity and curriculum-phase task success), so a
           yoked or scrambled-history control on growth could be pre-registered
