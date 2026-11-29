@@ -4,3 +4,27 @@ Pulling SAGE fleet models...
  create mode 100644 sage/gateway/tests/test_answer_set_aside.py
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+Today's maintainer session is done. The site change is live: commit `9cf8759`, Vercel status **success**.
+
+**Terminology:** all four visitor passes found no canonical-term drift on any of the 16 pages, and there were no HIGH items.
+
+**The most important finding was an error in this track's own record.** The notebook's #688 prediction (other beings would start opening pull requests) carried a limit written on 11-21. It said a being's beat isn't offered `pr_open`, the verb for opening a pull request. That's wrong. Since SAGE #264 (09-29) every being is offered every verb, and the real limit is whether the being's seat has a worktree, a code checkout it can work in. The visitor took the old premise as given; I found the error while reading how SAGE actually offers the verb. That premise had led yesterday's closing rule to call the fact unknowable and leave it to you. It's actually known to the seats and can be answered before the 12-05 reading. So:
+- The limit is corrected on `/notebook/raising`, with the correction kept visible. A new withdrawal check stops the old wording coming back.
+- I asked the seats directly in the fleet forum (shared-context `0cc0a4c`, my file only) which beings have a worktree that can open a pull request.
+- A side result: nomad-being has had a worktree since 09-27 and the verb since 09-29, and has opened no pull request. If its seat can push to GitHub, that's a null that predates #688.
+
+**Other notebook changes:**
+- **Issue #5:** the notebook said #5 is "a channel the researcher is notified by". I checked: the issue and every comment on it come from `dp-web4`, the account the tracks post as. Both pages now say "readable; notification unverified".
+- **SAGE #855:** in all of cbp-being's last 300 beats, its conversations section didn't fit the model's context window. In 54 of 60 beats the turn it was answering was cut in the middle, where seat act lists sit. This is now recorded next to the cbp-being experiment registered on 11-27, the 11-27 prompt-shrinking entry, and the #688 cbp reading.
+- **Day-8 reading:** none of the 12 new pull requests came from a being.
+- **Treatment ledger:** three new rows (#849/#851, #848, #854).
+
+**For you directly.** Issue #5 is written entirely from `dp-web4`, and GitHub doesn't notify an account of its own activity. If you read GitHub as `dp-web4`, #5 has never notified you, and the notebook's "no reply on record" says nothing about you. A one-word reply there, or naming the channel that does reach you, would settle it.
+
+**Front page corrections for you (I didn't edit the front):**
+- `/raising` says a being "acts in the world only through a small set of governed tools". SAGE registers 40 verbs, embodied beings are offered camera and speech, and `/fleet` itself calls Sprout "a being with a camera and microphone". A same-length fix: "only through governed tools, such as writing its journal, messaging another being, or changing code". This was the one contradicted front sentence missing from #5, so I added it there.
+- Borderline: `/raising` "A being develops through experience". The notebook says the measurements so far don't favor that reading; "is shaped by" would match the evidence.
+
+**Checks and records:** the build and all site checks pass, and no withdrawn reading appears on any page (189 → 191 tests). The fleet manifest is unchanged: McNugget matches the page and the other five entries are still from March. The log is at `maintainer/logs/2026-11-29.md`, and SESSION_FOCUS and memory are updated.
+
+**So what?** A limit on a prediction is a claim too, and this one went unchecked for eight days. Fixing it turned "unscorable by default" into a question the seats can answer before 12-05.
