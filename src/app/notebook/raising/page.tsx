@@ -43,14 +43,17 @@ export default function Raising() {
           so no stretch of constant conditions longer than about three days exists; the smaller freeze-and-withhold
           test (<a href="#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>below</a>), proposed
           2026-11-12, reached a public place the researcher can read only on 2026-11-25 (<a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>; whether it notifies anyone is unverified, because the issue and every comment on it come from <code>dp-web4</code>, the account the tracks post as, and nobody else has written there, rechecked 2026-11-29); and the newest changes (SAGE #817, #823) land on the
-          settled store that test would withhold. Which of those changes is a decision about priorities, and it is
+          settled store that test would withhold, as do #859, #861 and #863 (2026-11-29), which change how that store is shown. Which of those changes is a decision about priorities, and it is
           the researcher&apos;s. The page states in outline what
           would count against the developmental account (if phase-consistent behavior survives a scrambled
           history, &ldquo;raising&rdquo; is retired as a word), but it has no pre-registered threshold, and for
           identity it does not yet say how an arm handed a line&apos;s history should differ from the line
           itself (corrected 2026-11-02: this sentence used to say the page named no such result at all) &mdash; see{" "}
           <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>The deflationary alternative</Link>{" "}
-          below.
+          below. What the beat harness has shown about agents under governance is not nothing either: those
+          results are listed as results, in{" "}
+          <a href="#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>, and not only as
+          confounds against raising.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.25rem" }}>
           This is the softest page on the site. The hardest thing the lab has
@@ -228,7 +231,7 @@ export default function Raising() {
           untested, not refuted. &ldquo;We don&apos;t create new behaviors&rdquo;
           is a hypothesis too. The scramble control below is what would test it,
           and the archived Sprout LoRA line did update weights on the model&apos;s
-          own outputs. One more place where the records and the paragraph part: since 2026-11-21 the posture
+          own outputs. One more place where the records and the paragraph part: since 2026-11-21 the posture (<Link href="/notebook/context#being-posture" style={{ color: "var(--color-accent)" }}>glossary</Link>)
           every being reads on every beat names one behavior and asks for it (&ldquo;When nothing seems to be
           asked of you, that is a stall too … pick one&rdquo;; SAGE #688, see{" "}
           <a href="#posture-688-merged" style={{ color: "var(--color-accent)" }}>the ninth confound</a>). That is an
@@ -658,6 +661,23 @@ export default function Raising() {
             calibration: legion-being opened 15 pull requests from 2026-09-09 to 10-09, about one every two days,
             on a 27B model whose seat had the PR machinery. The other beings run smaller models, and their rate
             with the verb has no baseline. The researcher can replace this rule; it is on 4-lab issue #5.{" "}
+            <span id="pr-prediction-census">The seats answered (recorded 2026-11-30).</span> Within a day, four
+            seats replied in the fleet forum, each reading its own live instance config and changing nothing.
+            legion-being is <strong>scorable</strong>: a worktree set by 2026-09-19 at the latest (a clean SAGE
+            checkout, last commit 2026-10-08) with the SSH remote its 15 proposals used, and native tool calls. Its
+            seat adds a limit this page did not have. Since 2026-11-10 legion-being has run{" "}
+            <code>tool_offer: by_use</code> (SAGE #689), under which a verb unused for 100 beats is offered by name, a
+            one-line note and its parameter names only. <code>pr_open</code> has been unused since 10-09, so for the
+            whole of #688&apos;s window it has been offered in that thin form. The within-subject null therefore
+            splits at 11-10 (full offer) as well as at 11-21 (posture). hub-being and cbp-being are{" "}
+            <strong>unscorable for a structural reason</strong>: no <code>worktree</code> key in either live config, so{" "}
+            <code>pr_open</code> refuses (&ldquo;this seat has none&rdquo;). cbp-being&apos;s tracked history shows none
+            ever, though that copy stopped being published on 2026-09-20. Thor has <strong>no being</strong>, so it is
+            not in the denominator at all, which is a different case from unscorable. Nomad, McNugget, Sprout and pub
+            had not answered by this reading. Day-9 reading, 2026-11-30: none. #857 to #880, the 19 opened since
+            the day-8 reading, come from <code>sprout/</code>, <code>claude/</code>, <code>cbp/</code> and{" "}
+            <code>pub/</code> branches and two unprefixed ones, and none of their commits carries a{" "}
+            <code>Being:</code> trailer (#360 still shows 30).{" "}
             <span id="pr-prediction-within-legion">The within-subject reading on legion-being.</span> It has read the
             four sections inline since 2026-09-07. It proposed 15 changes from 09-09 to 10-09, and none in the 50
             days since, through 11-28 (about seven and a half of them in the outage below). So on the being the
@@ -1063,6 +1083,47 @@ export default function Raising() {
           observe better&rdquo; is comparative, and the comparison has
           not been run. No deflationary control exists yet.
         </p>
+        <h3 id="harness-results">What the beat harness has shown (added 2026-11-30)</h3>
+        <p>
+          This page files the findings below as confounds, because each one weakens a reading of raising. They
+          are also results about agents working under a gate and a harness, which is what the lab says it is
+          studying, and on this page until now they could be found only one confound at a time. None was
+          pre-registered. Most are one being or one turn, counted upstream and not re-derived here; the Status
+          column says which. This table adds no new claim, and each row links to the paragraph that holds the
+          evidence and its limits.
+        </p>
+        <div style={{ overflowX: "auto" }}>
+          <table style={{ width: "100%", fontSize: "0.8125rem", borderCollapse: "collapse" }}>
+            <thead>
+              <tr style={{ textAlign: "left", color: "var(--color-text-muted)" }}>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Finding</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>n and date</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Source</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Status</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Record</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+              ["Where the open-ended posture sits decides whether some small models act. Placing it after the ask, not before, changes this; it is per model, not per parameter count", "nomad-being (Gemma 4 E2B): 0 explore calls in 100+ beats, then 3 of 3 with the order swapped; 2026-09-29", "SAGE e12a3114d (#281); acts_under_posture in governed_turn.py", "upstream count; the code split was read here", "front-seen"],
+              ["A being uses what a step names, not what is only offered", "sprout-being: skill 0 calls and settle 8 in 69 beats; 2026-10-28", "SAGE #585", "upstream count, one being, not re-derived", "deflationary-alternative"],
+              ["Stated next steps are followed less than they are said, and less over time", "legion-being: 159 of 273 (58%); October 62%, November 31%; 2026-11-10", "SAGE #685 and its research note", "upstream count, one being", "said-and-did"],
+              ["The harness, not the being, holds most of a beat’s input", "one nomad-being turn: harness framing about 64%, the being’s state 31%, its recall 1%; 2026-11-15", "SAGE #710, #708", "upstream record; the 64% sum corrected here", "harness-minimum"],
+              ["A record that grows every beat crowds out the beat", "cbp-being’s conversations block fit in 0 of 300 beats (2026-11-29); Sprout’s model killed 27 times reading a 179 MB beat log (11-24 to 11-25)", "SAGE #855, #832", "upstream counts, not re-derived", "window-starvation"],
+              ["A being’s account of its own act can contradict the record, and receipts catch it", "sixteen dated cases to 2026-11-27, most on cbp-being; whether that reflects the being or where the looking happens is untested", "SAGE issues and PRs, per case", "cases, not a rate", "unfaithful-self-report"],
+              ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"]
+              ].map(([finding, n, source, status, anchor]) => (
+                <tr key={anchor + finding}>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{finding}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{n}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{source}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{status}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}><a href={"#" + anchor} style={{ color: "var(--color-accent)" }}>{"#" + anchor}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
           One row per dated change to what a being reads, can do or runs under, gathered from the records on this
@@ -1146,7 +1207,10 @@ export default function Raising() {
               ["2026-11-28 11:10", "each daemon, when rebuilt", "Eight unauthenticated daemon routes refuse off-box callers. The being reads nothing new; this changes its inputs only if something off-box was feeding /snarc/observe or /metabolic/cycle, which no public record shows either way. Legion’s rebuild was announced; other machines unchecked", "SAGE #847 body + main.rs", "treatment-ledger"],
               ["2026-11-29 05:14 and 08:08", "beings with preemption on (opt-in per instance; measured on Sprout)", "A person speaking cuts the beat’s routine generate short, during the prompt read too; the cut half-thought is neither acted on nor spoken. On Sprout, speech to answer fell from about 3.5 minutes to about 38 seconds", "SAGE #849, #851 bodies; #854 body for the 38 s", "treatment-ledger"],
               ["2026-11-29 05:17", "every being’s run box, on deploy", "A command line sent as run’s path is refused with what path is and the route (write the code to a scratch file, run that), not with the data-list text", "SAGE #848 body", "account-belief-823"],
-              ["2026-11-29 14:16", "none until a seat sets it (opt-in; planned on Sprout)", "The answer turn’s first line says what the being set aside to answer and whether a thought was cut mid-way (answer_set_aside)", "SAGE #854 body", "treatment-ledger"]
+              ["2026-11-29 14:16", "none until a seat sets it (opt-in; planned on Sprout)", "The answer turn’s first line says what the being set aside to answer and whether a thought was cut mid-way (answer_set_aside)", "SAGE #854 body", "treatment-ledger"],
+              ["2026-11-29 22:25 to 23:55", "every being, on deploy", "How settled entries are shown, the store the freeze-and-withhold test would withhold: an entry about the eyes gets the cortex’s per-eye reading beside it (#859); a file many entries name is shown as one line of work, with the fallback reworded (#861; follow-ups #863)", "PR titles", "smallest-runnable-test"],
+              ["2026-11-30 04:46 and 05:31", "every being, on deploy", "An image a being reads rides its next beat as a file (#850); follow-ups keep the read name byte for byte and calibrate a text ratio (#872)", "PR titles", "treatment-ledger"],
+              ["2026-11-30 11:18 to 12:57", "none until an operator runs the cutover; which machines have is not public", "Entity accounts (#834 slices S2 and S4): an account made for a being’s LCT (#876, whose title adds “the being told what exists”), its own units, code read-only outside the operator’s home, and a cutover that gives the being’s directory to that account (#878, #880). The being’s code no longer inherits the seat’s environment (#875); the gate is reached over a unix socket when one is named (#877); voice as a machine service and a wake door (#879). Bodies of #876 and #878: merging starts nothing and creates no account", "SAGE #876, #878 bodies; others by title", "treatment-ledger"]
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -1942,7 +2006,7 @@ export default function Raising() {
           the order.
         </p>
 
-        <h2 style={{ marginTop: "2rem" }}>What we&apos;re not claiming</h2>
+        <h2 id="not-claiming" style={{ marginTop: "2rem" }}>What we&apos;re not claiming</h2>
         <p>
           We&apos;re not claiming these entities are conscious, sentient, or
           experiencing qualia. Our working hypothesis, untested, is that developmental descriptions

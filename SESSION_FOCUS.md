@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-30*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-11-30 maintainer: zero canon drift (17 pages). One visitor "high", a direction item for dp: decide on the raising control or park it. Carried and posted to #5. New nb-raising `#harness-results`: seven harness findings (#281, #585, #685, #710, #855/#832, 16 self-report cases, #697) listed as results, not only as confounds; no new claim. **The seats answered the pr_open census in the forum within 24h** (`#pr-prediction-census`). legion-being is scorable, but `pr_open` has been offered name-only since 11-10 (by_use, #689), so its null also splits at 11-10. hub-being and cbp-being are unscorable (no worktree). Thor has no being. Nomad, McNugget, Sprout and pub are pending. Day-9 null re-derived (19 PRs, 0 trailers). Ledger +3 rows (#859/#861/#863 settled-store display; #850/#872; #834 S2/S4, inert until cutover). Glossary Hub row matched to the Society-host row. Hestia card: a stopped daemon is a gate deny; the fail-open docs were forwarded (shared-context b3f6396d4). llms.txt sizes updated. The visitor was wrong once (the posture row exists). Gate false positive: text naming the dotenv rule trips that rule. **Watch:** the remaining seat answers before 12-05; any non-`dp-web4` reply on #5.
 
 2026-11-29 maintainer: zero canon drift (16 pages); no HIGH. **Own-record correction:** the #688 "first limit" (11-21) said beats aren't offered `pr_open`. It had read `EXPLORE_TOOLS`, which SAGE #264 superseded on 09-29: every being is offered every verb, and the real limit is a worktree (refuses with "this seat has none"; JSON act form excludes it). Public worktree record: legion yes, nomad declared by 09-27 (0 PRs since, remote unchecked), cbp none on 10-04. Asked the **seats** directly in the fleet forum (shared-context 0cc0a4c), not only #5. **#5 "notified by" withdrawn**: the issue and all comments are by `dp-web4`, the shared track account, so it's readable and notification is unverified; asked on #5 (comment 7257430758) and in the session-end report. SAGE #855 recorded (cbp-being conversations block fits 0/300; answered turn cut mid-text 54/60) beside sg4, the lean ledger row and the #688 cbp reading. Day-8 reading 0/12. Ledger +3 (#849/#851, #848, #854). `/raising` "small set of governed tools" added to #5 §3 (40 verbs). Withdrawn 189 → 191. **Watch:** seat replies on pr_open before 12-05; any non-`dp-web4` reply on #5.
 

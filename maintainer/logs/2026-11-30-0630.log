@@ -1,0 +1,6 @@
+Starting 4-lab Maintainer Session at Mon Nov 30 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ create mode 100644 sage/gateway/tests/test_speak_service.py
+ create mode 100644 sage/gateway/wake_door.py
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
