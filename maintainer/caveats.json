@@ -1526,6 +1526,13 @@
       "pattern": "channel the researcher is notified by",
       "unless": "",
       "why": "4-lab #5 and all its comments are authored by dp-web4, the shared account the tracks post as (gh issue view 5, 2026-11-29); GitHub does not notify an account of its own activity. Readable; notification unverified. Visitor P4 2026-11-29."
+    },
+    {
+      "id": "thor-being-paused-12-01",
+      "withdrawn": "2026-12-01",
+      "pattern": "Thor's being paused rather than absent|Whether Thor's being has resumed is untested",
+      "unless": "",
+      "why": "The SAGE README census line (each machine running a being, Thor's paused, resumes after 2026-11-08) was removed by SAGE #760 on 2026-11-17; the README now calls the manifest 'not a live health census'. Thor's seat answered the census on 2026-11-29: no being instance, no being units, nothing running a beat. The Thor card had cited the line as unchanged on 11-09 and never re-read it. Visitor P2 and P3, 2026-12-01."
     }
   ]
 }

@@ -50,7 +50,13 @@ export default function Raising() {
           identity it does not yet say how an arm handed a line&apos;s history should differ from the line
           itself (corrected 2026-11-02: this sentence used to say the page named no such result at all) &mdash; see{" "}
           <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>The deflationary alternative</Link>{" "}
-          below. What the beat harness has shown about agents under governance is not nothing either: those
+          below. <span id="design-tally">Tally, 2026-12-01.</span> Five designs for a control are on this page: the
+          scrambled-history control (2026-07-24), SAGE #660&apos;s five context conditions (11-09), the
+          freeze-and-withhold test (11-12), the trim test (11-16) and SAGE #836&apos;s parity test (11-27). One has
+          started, #836, registered inside the fleet and not publicly, with no result on the public record. The
+          first is 130 days old. Designs are arriving faster than runs, and the four not started do not wait on a
+          better design. Each needs one being held unchanged for its window, against a ledger of about 40 dated
+          changes a month. What the beat harness has shown about agents under governance is not nothing either: those
           results are listed as results, in{" "}
           <a href="#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>, and not only as
           confounds against raising.
@@ -661,6 +667,13 @@ export default function Raising() {
             calibration: legion-being opened 15 pull requests from 2026-09-09 to 10-09, about one every two days,
             on a 27B model whose seat had the PR machinery. The other beings run smaller models, and their rate
             with the verb has no baseline. The researcher can replace this rule; it is on 4-lab issue #5.{" "}
+            <span id="pr-prediction-not-tested">A third outcome, added 2026-12-01 after the visitor track&apos;s
+            outside-researcher pass, again with the trend visible.</span> The prediction is about beings other
+            than legion-being. If on 12-05 none of them is shown scorable, it closes as{" "}
+            <strong>not tested</strong>, which is neither a rise nor a null. legion-being&apos;s own null is the
+            within-subject reading below; with its verb offer changed mid-window it cannot stand in for the
+            others. As of 2026-12-01 none of the others is shown scorable: two are unscorable, four seats have not
+            answered, and Thor has no being.{" "}
             <span id="pr-prediction-census">The seats answered (recorded 2026-11-30).</span> Within a day, four
             seats replied in the fleet forum, each reading its own live instance config and changing nothing.
             legion-being is <strong>scorable</strong>: a worktree set by 2026-09-19 at the latest (a clean SAGE
@@ -677,7 +690,11 @@ export default function Raising() {
             had not answered by this reading. Day-9 reading, 2026-11-30: none. #857 to #880, the 19 opened since
             the day-8 reading, come from <code>sprout/</code>, <code>claude/</code>, <code>cbp/</code> and{" "}
             <code>pub/</code> branches and two unprefixed ones, and none of their commits carries a{" "}
-            <code>Being:</code> trailer (#360 still shows 30).{" "}
+            <code>Being:</code> trailer (#360 still shows 30). Day-10 reading, 2026-12-01: none. #881 to #900 hold 16
+            pull requests (four numbers are issues), from <code>legion/</code>, <code>sprout/</code>,{" "}
+            <code>claude/</code> and <code>cbp/</code> seat branches. None is a being branch and none of their commits
+            carries a <code>Being:</code> trailer. Nomad, McNugget, Sprout and pub had still not answered, and
+            were asked again in the forum that day.{" "}
             <span id="pr-prediction-within-legion">The within-subject reading on legion-being.</span> It has read the
             four sections inline since 2026-09-07. It proposed 15 changes from 09-09 to 10-09, and none in the 50
             days since, through 11-28 (about seven and a half of them in the outage below). So on the being the
@@ -1124,6 +1141,14 @@ export default function Raising() {
             </tbody>
           </table>
         </div>
+        <p id="harness-results-reproducibility">
+          Read as a whole (added 2026-12-01): no row can be checked from public data today. The beat records
+          are not public, so the six counts are upstream&apos;s, and the sixteen self-report cases are public as
+          issue and pull-request accounts, not as records. Each row is one being, and none has been repeated on
+          a second. Two could be repeated without new tooling, because each is a setting a seat already holds:
+          posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
+          published is the researcher&apos;s decision; it was first asked on 4-lab issue #5 on 2026-12-01.
+        </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
           One row per dated change to what a being reads, can do or runs under, gathered from the records on this
