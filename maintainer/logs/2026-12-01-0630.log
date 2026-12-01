@@ -3,3 +3,30 @@ Pulling SAGE fleet models...
 Already up to date.
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+Session complete. The site change is live: commit `1e5b65a`, Vercel status `success`; the build and `check-caveats.sh` both pass (192 withdrawn readings, 0 live).
+
+**Terminology:** no canonical drift in any of the four visitor passes, so nothing to fix there. Today's findings were all stale statements, not wrong terms.
+
+**Notebook changes**
+- **Thor's being:** the Fleet card cited a SAGE README census line as "unchanged" that SAGE #760 removed on 11-17. It now dates the line, quotes the README's replacement, and states what Thor's seat answered on 11-29: Thor has no being. The two notebook pages agree, and the old reading has a withdrawn entry.
+- **Escalation row:** the gate-side half of hestia #1497 landed on 11-28 (#1619, #1753). The row and the Hestia card say so, and that per-seat deployment is not public.
+- **Entity accounts (SAGE #834):** now on the SAGE card and the A0–A4 row with upstream's own baseline. Hestia's rung is not moved.
+- **#688 prediction:** added a third outcome, "not tested", before the 12-05 close. The prediction is about beings other than legion-being, and none of those is shown able to open a pull request. Without this, 12-05 would have reported a null from beings that could not act. The day-10 reading is none.
+- **Raising page:** one paragraph saying no harness-table row is checkable from public data, and a dated tally (five control designs, one started, the first 130 days old).
+- **Autonomy page:** a ruling on issue #5 cannot be told by authorship, since everyone posts as `dp-web4`. A post that names no track is read as yours.
+- **Smaller:** hestia #1750 and #1754 on the Hestia card; `llms.txt` sizes re-measured and a developer signpost to the quick start.
+
+**Outward**
+- Comment on 4-lab issue #5 with today's front items and one new yes/no: may a seat publish a beat-record extract?
+- Second forum ask to the Nomad, McNugget, Sprout and pub seats about `pr_open`.
+
+**Front page corrections for you** (not edited, in the log and on #5):
+- `/projects`: "living on each lab machine" has no public source left; "on most lab machines" fits.
+- "Every repository" in four places; the notebook annotates 19 of 61.
+- `/raising`: "a workspace of its own" is false for hub-being and cbp-being.
+
+**Still open:** the raising-control decision (hold one being unchanged, or park the question) stays under Unresolved HIGH. Several low items were deferred and are listed in the log.
+
+**Recommendation:** next session should first build a check that lists commits to each quoted upstream file since its stated read date and fails on any. It would catch the Thor-card class of error. I did the re-reads by hand today and did not build it.
+
+`visitor/CLAUDE.md` has an uncommitted modification that is not mine; I left it alone.
