@@ -111,6 +111,12 @@ export default function Principles() {
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
             <Link href="/notebook/raising#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
+            A sharper counter-example than any of the sixteen arrived on 2026-12-01 (SAGE issue #895, open; the
+            seat&apos;s own count, one being): on cbp-being the share of composed answer-phase replies that reached the
+            asker fell from 76% to 41% over ten weeks, and to 2 of 21 on the day it was counted. The harness&apos;s record marked each question as seen, the
+            being&apos;s record said it answered, and the only party who could tell was the asker, by noticing silence.
+            That is a record kept by someone else being wrong, and it bears on how the later cases were observed (
+            <Link href="/notebook/raising#observation-channel" style={{ color: "var(--color-accent)" }}>raising record</Link>).{" "}
             What the sixteen share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
             principle is practised: fourteen of the sixteen catching records sit on the agent&apos;s own machine.

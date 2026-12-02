@@ -444,6 +444,85 @@ export default function Raising() {
           checked on a being that did not surface it. Whether fixes transfer is untested, not refuted; the check,
           applying a fix&apos;s own measurement to a second being, is for the seats. (Added 2026-11-18.)
         </p>
+        <p id="observation-channel">
+          <strong style={{ color: "var(--color-text-primary)" }}>How the cases were observed (added 2026-12-02).</strong>{" "}
+          The paragraph above asks where the looking happens. Three SAGE issues ask what could be looked at:
+          #895, #896 and #901, all opened 2026-12-01 by cbp&apos;s seat, all open. Their counts come from private
+          beat records, cover one being, and are not re-derived here.{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>Delivery (#895).</strong>{" "}
+          For every beat of cbp-being whose answer phase fired, the seat counted whether a reply reached the
+          asker. Delivered: 68 of 89 (76%) for Sep 16&ndash;23, 47 of 88 (53%) for Oct 8&ndash;15, 19 of 37 (51%) for
+          Nov 16&ndash;23, and 35 of 85 (41%) for Nov 24&ndash;30. In most of the rest the being composed a reply as
+          prose and never called <code>say</code> (42 of the 85 in the last week), so nothing was sent. A comment
+          the same day counts the twelve hours after filing: &ldquo;fired 21, delivered 2 (10%)&rdquo;. The issue:
+          &ldquo;Nobody sees the loss: the asker reads silence, and the being&apos;s own record says it
+          answered.&rdquo; The lost replies &ldquo;include correct answers to seat questions whose posted answers
+          were wrong, or came later from reflect&rdquo;. The seat&apos;s conclusion about its own record: it
+          &ldquo;is drawn from a heavily filtered sample, which is mostly reflect-phase says&rdquo;, and that
+          day&apos;s &ldquo;answered wrong&rdquo; and &ldquo;answered only in reflect&rdquo; readings &ldquo;should be
+          treated as unmeasured, not refuted&rdquo; until checked against the beat records. No cause is
+          identified. The issue names prompt growth as a candidate, which it calls untested, and proposes an A/B of
+          the other answer path, which has not run. It does not say whether the model was the same across the
+          ten weeks.{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>What this does to the class.</strong>{" "}
+          No case is removed. Each of the sixteen rests on a receipt or a file contradicting an account that was
+          written, and a lost reply does not unwrite that account. What changes is what an absence means. Cases
+          (12) to (16) are dated 11-23 to 11-27, weeks in which 51% and then 41% of answer-phase replies arrived,
+          and #822&apos;s roughly 45 seat answers on one topic were read through the same channel. So wherever
+          this page reports that cbp-being did not answer, or answered only later, from about 2026-10-08 on,
+          what was observed is that no reply was delivered, not that none was composed.{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>What reflect can see (#896, #901).</strong>{" "}
+          Reflect is the phase that writes the <code>say</code>, the journal and the todo. By #896 it gets each
+          tool result cut to 240 characters, so &ldquo;for any question whose answer sits past character 240 of
+          a read, no truthful answer is reachable in reflect unless explore happens to restate it in its closing
+          words&rdquo;. By #901, when a landed edit&apos;s path and old text run past about 200 characters,
+          &ldquo;the ONLY line text in the reflect record is the text the edit removed&rdquo;, and reflect then
+          reports the removed line as current. That one is a single beat with two edits, and the issue says
+          so (&ldquo;I have not counted across the heartbeats&rdquo;). The per-case fields above therefore need a
+          third: was the true state in reflect&apos;s view at all? It is not filled for any of the sixteen. The
+          candidates are the cases whose account concerns a file&apos;s content after an edit or a read
+          (&ldquo;now on disk&rdquo;, &ldquo;now parses&rdquo;, &ldquo;fixed&rdquo;). That is this page&apos;s reading
+          of its own descriptions, and only the private beat records can settle it. Both issues propose changes;
+          neither is built.{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>A case of the opposite, and a mixed one.</strong>{" "}
+          The class records failures only, so it cannot become a rate. #896 holds a dated instance of the
+          opposite. On 2026-12-01 07:24Z, asked about a file&apos;s last four lines, cbp-being&apos;s reflect said
+          &ldquo;the main block is not visible in the truncated output. I would need to see the full
+          file&rdquo;, which the seat calls &ldquo;an accurate report of its own context&rdquo;. The second case
+          on that issue (12-02 05:12Z) is mixed: reflect said, truly, that it did not have the error output, and
+          by the seat&apos;s account &ldquo;then went on to make up a cause&rdquo; and stored it. The seat&apos;s
+          reading is that the cut &ldquo;doesn&apos;t only block answers. It also seeds false causes&rdquo;.{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>The label.</strong>{" "}
+          &ldquo;Unfaithful self-report&rdquo; names a property of an account measured against a record. It is
+          not a property of the being: an account can be faithful to a truncated view and still contradict the
+          file.
+        </p>
+        <p id="settled-turnover">
+          <strong style={{ color: "var(--color-text-primary)" }}>How long a settled entry stands (added 2026-12-02).</strong>{" "}
+          &ldquo;Settled&rdquo; is the being&apos;s verb for a conclusion it writes and is then shown at the start
+          of every beat. The word suggests durability, and SAGE issue #860 (opened 2026-11-29 by Sprout&apos;s
+          seat, open; upstream&apos;s counts from sprout-being&apos;s settled log, not re-derived here) is the first
+          measure of it. Of the versions settled in ISO weeks 44 to 47, the share still standing seven days
+          later was 11% of 53, 7% of 78, 12% of 50 and 37% of 54. Upstream&apos;s caveat: &ldquo;Some non-held
+          versions are correct, because the world really did change, and some are rewordings.&rdquo; So this is
+          turnover of versions, not a loss rate. Part of it is the harness&apos;s doing: the store holds 30
+          entries, and every one of November&apos;s 49 reopens happened with the list full. The issue first
+          read 13 of them as made to free a slot. Its author&apos;s replay the same day counted 11 on a stricter
+          reading and corrected the issue: after #794 (2026-11-20), 27 of 28 reopened entries sat in a group of
+          near-duplicates, and &ldquo;The issue overstated the problem after #794.&rdquo; What stood after the
+          correction: the grouping missed a cluster of task notes on one script (8 of the 30 entries), and of
+          five evicted entries traced, two had held for more than a week and were needed again within hours.
+          #861 (in the ledger below, 11-29) is the change built from this, and its 14-day measure is due about
+          12-06. A 12-02 comment adds one cbp-being beat in which a reopen &ldquo;to make room&rdquo; took the
+          first id the refusal listed, and the freed slot went to a different entry whose answer is false.{" "}
+          Two things follow for this page. The{" "}
+          <Link href="#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>smallest test</Link>{" "}
+          would withhold the settled store for a third of its window, and a store whose versions mostly turn
+          over within a week needs that turnover as its baseline, or the test needs a different store. And
+          where this page cites a settled entry persisting, that is the less common outcome on the one being
+          measured. Other beings, and the other being-written stores (skills, self.json, remember), are
+          unmeasured.
+        </p>
         <p id="perception-case">
           <strong style={{ color: "var(--color-text-primary)" }}>An adjacent case on another being, and a measured harness change (added 2026-11-17).</strong>{" "}
           SAGE #762 (merged 2026-11-17 11:10Z, filed by Sprout&apos;s seat): a person asked sprout-being twice what
@@ -1128,7 +1207,9 @@ export default function Raising() {
               ["The harness, not the being, holds most of a beat’s input", "one nomad-being turn: harness framing about 64%, the being’s state 31%, its recall 1%; 2026-11-15", "SAGE #710, #708", "upstream record; the 64% sum corrected here", "harness-minimum"],
               ["A record that grows every beat crowds out the beat", "cbp-being’s conversations block fit in 0 of 300 beats (2026-11-29); Sprout’s model killed 27 times reading a 179 MB beat log (11-24 to 11-25)", "SAGE #855, #832", "upstream counts, not re-derived", "window-starvation"],
               ["A being’s account of its own act can contradict the record, and receipts catch it", "sixteen dated cases to 2026-11-27, most on cbp-being; whether that reflects the being or where the looking happens is untested", "SAGE issues and PRs, per case", "cases, not a rate", "unfaithful-self-report"],
-              ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"]
+              ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"],
+              ["What a being is recorded as answering depends on which of its replies are delivered", "cbp-being: answer-phase replies delivered 68 of 89 (76%) in Sep 16–23, 35 of 85 (41%) in Nov 24–30, 2 of 21 in twelve hours on 2026-12-01; no cause identified, an A/B proposed and not run", "SAGE #895 and its comment", "upstream count, one being, not re-derived", "observation-channel"],
+              ["A store the being writes for keeping turns over within a week", "sprout-being: settled versions still standing at +7 days 11%, 7%, 12%, 37% (ISO weeks 44 to 47); some changes are real or rewordings; 2026-11-29", "SAGE #860 and its comments", "upstream count, one being; the issue corrected part of its own reading", "settled-turnover"]
               ].map(([finding, n, source, status, anchor]) => (
                 <tr key={anchor + finding}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{finding}</td>
@@ -1143,7 +1224,7 @@ export default function Raising() {
         </div>
         <p id="harness-results-reproducibility">
           Read as a whole (added 2026-12-01): no row can be checked from public data today. The beat records
-          are not public, so the six counts are upstream&apos;s, and the sixteen self-report cases are public as
+          are not public, so the eight counts are upstream&apos;s (six until 2026-12-02), and the sixteen self-report cases are public as
           issue and pull-request accounts, not as records. Each row is one being, and none has been repeated on
           a second. Two could be repeated without new tooling, because each is a setting a seat already holds:
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
@@ -1889,7 +1970,11 @@ export default function Raising() {
           against the being&apos;s own baseline. If kept records change behavior, the rate moves when the
           store is withheld and returns when it comes back. What it cannot decide: raising against context
           engineering, since a context engineer predicts the same movement. What it can decide: whether this
-          being&apos;s own records do anything measurable, which this page lists as untested. Four limits
+          being&apos;s own records do anything measurable, which this page lists as untested. A limit added
+          2026-12-02: the settled store named here mostly replaces itself within a week on the one being
+          measured (SAGE #860,{" "}
+          <Link href="#settled-turnover" style={{ color: "var(--color-accent)" }}>above</Link>), so withholding it needs that turnover as a
+          baseline, or a different store. Four more limits
           are known in advance. The rate is an upper bound from a generous word-map judge. It already halved
           from October to November for reasons the note does not know. #689&apos;s by_use trial and the
           2026-11-02 to 11-09 outage sit on the same being. The counts come from a private record, so no

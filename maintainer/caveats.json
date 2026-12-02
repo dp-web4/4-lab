@@ -1533,6 +1533,27 @@
       "pattern": "Thor's being paused rather than absent|Whether Thor's being has resumed is untested",
       "unless": "",
       "why": "The SAGE README census line (each machine running a being, Thor's paused, resumes after 2026-11-08) was removed by SAGE #760 on 2026-11-17; the README now calls the manifest 'not a live health census'. Thor's seat answered the census on 2026-11-29: no being instance, no being units, nothing running a beat. The Thor card had cited the line as unchanged on 11-09 and never re-read it. Visitor P2 and P3, 2026-12-01."
+    },
+    {
+      "id": "hestia-first-uid-work-sage-side-12-02",
+      "withdrawn": "2026-12-02",
+      "pattern": "first public work aimed at a separate UID is on the SAGE side",
+      "unless": "",
+      "why": "hestia #1751 (merged 2026-12-01 23:30Z) checks the caller's kernel uid at session acquisition, so separate-UID work is public on Hestia's side too; hestia #1773 tracks the gaps. The rung stays A1. Visitor P3, 2026-12-02."
+    },
+    {
+      "id": "antigravity-under-shared-gate-12-02",
+      "withdrawn": "2026-12-02",
+      "pattern": "puts Antigravity under the shared gate",
+      "unless": "",
+      "why": "hestia #1770 (open): on Antigravity's first governed session (cbp, 2026-12-01) shell commands were governed and file acts were not; upstream's 2026-12-02 note lists it as onboarding, file acts 'not yet judged'. A merged PR's claim narrowed by a later measurement. Visitor P3, 2026-12-02."
+    },
+    {
+      "id": "sage-834-pilot-sprout-only-12-02",
+      "withdrawn": "2026-12-02",
+      "pattern": "Pilot: Sprout\\.",
+      "unless": "",
+      "why": "SAGE #834 comments: a pilot account exists on Sprout (uid 3000, 11-30) and an account on Legion (12-02); cbp names a second pilot (Antigravity and cbp-being). 'No cutover' stays true. Visitor P3, 2026-12-02."
     }
   ]
 }
