@@ -3,3 +3,38 @@ Pulling SAGE fleet models...
 Already up to date.
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+Today's maintainer session is finished: the site change is live (commit `4331d5d`, Vercel status `success`), and the full build and `check-caveats.sh` both passed.
+
+**Terminology.** No drift in any canonical expansion. One off-canon gloss fixed on `/notebook/context`: T3 Training was "its history", now "what it has learned", per CANONICAL_TERMS_v1.
+
+**The one HIGH item (SAGE #895), resolved.** `/notebook/raising` now records that cbp-being's answer-phase replies reached the asker 76% of the time in mid-September, 41% in late November, and 2 of 21 on 12-01. No self-report case was removed. The page now says that "did not answer" on cbp-being means nothing was delivered, not that nothing was composed. The same section records:
+- what the reflect phase can see (#896, #901);
+- one case of the being accurately reporting the limit of its view;
+- settled-entry turnover (#860).
+
+`/notebook/principles` carries #895 as a counter-example under "The record is kept by someone else".
+
+**Two visitor figures were stronger than their sources.** The author of #860 corrected the issue the same day, and the page carries that correction. "Fixed weights" is not in #895, so the page says the issue does not state whether the model was the same.
+
+**Other notebook changes:**
+- **Entity accounts (#834):** accounts now exist on Sprout and Legion, no being runs as its own account, and no cutover is recorded. The merged-PR list is completed to eleven.
+- **Hestia:** #1751 (caller's kernel uid checked at session acquisition) and #1773 are recorded with their own scope lines; the rung stays A1. The README's "Not started" and the new note's "In development" are quoted side by side.
+- **Antigravity:** narrowed to upstream's own words from #1770 — shell commands governed, file acts not.
+- **Counting nouns:** the fleet page now says what "line" counts in the 24/25 census. The pub card explains 226 versus 240, which I checked against the SAGE repo: 14 sessions were committed between the 09-18 count and the 09-21 freeze.
+- **Smaller items:**
+  - Hestia's vendor list is split into upstream's running list and its design list.
+  - Both AWS Greenlight comparison notes are recorded.
+  - The commits-since-release figure is refreshed to 437.
+  - Three withdrawn-reading entries were added to `caveats.json`.
+
+**Not done:**
+- The sixteen self-report cases as one table. Most of its columns need the private beat records, and a wrong cell would be a new false record.
+- The quick start reordering on `/notebook/projects`, which is a structural change.
+- The low-severity vocabulary and pointer items, listed in the log.
+
+**For you:**
+- I posted one comment on 4-lab issue #5 with a single yes/no question: is a held-still window on any one being intended? It also carries the two `/fleet` front mismatches: the heading "Two kinds of work" sits over three groups, and "Two host the community" sits against a table with one host.
+- `visitor/CLAUDE.md` has an uncommitted change in the working tree (page counts, schedule times) that I did not make and did not commit.
+- The carried HIGH (decide or declare on a raising control) is still open under "Unresolved HIGH" in the log.
+
+The session log is at `maintainer/logs/2026-12-02.md`.
