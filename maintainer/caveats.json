@@ -1554,6 +1554,34 @@
       "pattern": "Pilot: Sprout\\.",
       "unless": "",
       "why": "SAGE #834 comments: a pilot account exists on Sprout (uid 3000, 11-30) and an account on Legion (12-02); cbp names a second pilot (Antigravity and cbp-being). 'No cutover' stays true. Visitor P3, 2026-12-02."
+    },
+    {
+      "id": "thor-no-being-12-03",
+      "withdrawn": "2026-12-03",
+      "pattern": "Thor has no being",
+      "unless": "",
+      "why": "SAGE #912 (merged 2026-12-03 02:28Z) and #914 (05:46Z): thor-being is the first being cut over to its own OS account; every act refused (gate.unreachable, then gate.degraded); no governed act completed. The 11-29 census answer is kept as dated history ('Thor had no being'). Visitor P4, 2026-12-03."
+    },
+    {
+      "id": "no-cutover-on-record-12-03",
+      "withdrawn": "2026-12-03",
+      "pattern": "no being runs as its own account|no cutover is on the public record",
+      "unless": "",
+      "why": "SAGE #912/#914: Thor's being was cut over on 2026-12-03. Corrects the 12-02 note 'No cutover stays true' and the visitor's own Pass 3, which read only the #834 thread. Visitor P4, 2026-12-03."
+    },
+    {
+      "id": "t3-gloss-capability-under-training-12-03",
+      "withdrawn": "2026-12-03",
+      "pattern": "Talent: aptitude|Training: accumulated capability|Training.{0,3} covers accumulated capability",
+      "unless": "",
+      "why": "CANONICAL_TERMS_v1 lines 32-33: Talent 'Can this entity perform the task? (capability)'; Training 'Has it learned how? (knowledge/experience)'. The site had moved 'capability' from Talent to Training. Visitor P3, 2026-12-03."
+    },
+    {
+      "id": "account-for-a-beings-lct-12-03",
+      "withdrawn": "2026-12-03",
+      "pattern": "account made for a being.s LCT",
+      "unless": "",
+      "why": "sage/gateway/entity_account.py instance_lct(): the account is keyed on sha256 of the lct:// string in identity.json / instance.json, the unbound legacy name (see /notebook/autonomy), not a minted LCT. Visitor P3, 2026-12-03."
     }
   ]
 }

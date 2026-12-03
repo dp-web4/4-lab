@@ -255,7 +255,7 @@ export default function Raising() {
           parameters are frozen; what changes is the substrate of conditions we
           provide each session. In Web4 terms (Web4 is a trust-native ontology — not architecture or infrastructure): raising shapes conduct and the Markov Relevancy
           Horizon (MRH) — the boundary of what it can know or affect given its position, history, and context, which fixes the scope of what is relevant to it (canon&apos;s definition; row on{" "}
-          <Link href="/notebook/context#mrh" style={{ color: "var(--color-accent)" }}>/context</Link>). It does <em>not</em> set the T3 (Trust Tensor — Talent / Training / Temperament; canon&apos;s &ldquo;Training&rdquo; covers accumulated capability however it was acquired, weights included; raising acts on the interaction-history and curriculum sources, and on the current lines never on weights, see{" "}
+          <Link href="/notebook/context#mrh" style={{ color: "var(--color-accent)" }}>/context</Link>). It does <em>not</em> set the T3 (Trust Tensor — Talent / Training / Temperament; canon&apos;s &ldquo;Training&rdquo; asks whether it has learned how, knowledge and experience however acquired, weights included; raising acts on the interaction-history and curriculum sources, and on the current lines never on weights, see{" "}
           <Link href="/notebook/context#t3" style={{ color: "var(--color-accent)" }}>/context</Link>): peers derive T3 from witnessed conduct, and V3 (Value Tensor — Valuation / Veracity / Validity) is assessed by others from what that conduct produced, bound to entity-role pairs and evaluated against the entity&apos;s Linked Context Token (LCT). In the fleet today only the T3 half exists; the peer tracker on{" "}
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link>{" "}
           keeps no V3. That is the point either way — an entity that could set its own tensors would be certifying itself. (The <code>/</code> in <code>T3/V3</code> reads &ldquo;verified by&rdquo; in the Web4 whitepaper&apos;s section 3 and the standard&apos;s glossary. CANONICAL_TERMS_v1 does not define the glyph and calls the two tensors complementary; see the legend on{" "}
@@ -752,7 +752,7 @@ export default function Raising() {
             <strong>not tested</strong>, which is neither a rise nor a null. legion-being&apos;s own null is the
             within-subject reading below; with its verb offer changed mid-window it cannot stand in for the
             others. As of 2026-12-01 none of the others is shown scorable: two are unscorable, four seats have not
-            answered, and Thor has no being.{" "}
+            answered, and Thor, which had no being until 2026-12-03, is unscorable (see below).{" "}
             <span id="pr-prediction-census">The seats answered (recorded 2026-11-30).</span> Within a day, four
             seats replied in the fleet forum, each reading its own live instance config and changing nothing.
             legion-being is <strong>scorable</strong>: a worktree set by 2026-09-19 at the latest (a clean SAGE
@@ -764,9 +764,17 @@ export default function Raising() {
             splits at 11-10 (full offer) as well as at 11-21 (posture). hub-being and cbp-being are{" "}
             <strong>unscorable for a structural reason</strong>: no <code>worktree</code> key in either live config, so{" "}
             <code>pr_open</code> refuses (&ldquo;this seat has none&rdquo;). cbp-being&apos;s tracked history shows none
-            ever, though that copy stopped being published on 2026-09-20. Thor has <strong>no being</strong>, so it is
-            not in the denominator at all, which is a different case from unscorable. Nomad, McNugget, Sprout and pub
-            had not answered by this reading. Day-9 reading, 2026-11-30: none. #857 to #880, the 19 opened since
+            ever, though that copy stopped being published on 2026-09-20. On 2026-11-29 Thor had <strong>no being</strong>, which kept it out of the denominator. That changed on 2026-12-03 (recorded the same day): thor-being became the first being cut over to its own account (SAGE #912, #914), and every act it attempted was refused, so no governed act, <code>pr_open</code> included, can complete. Under the closing rule it is <strong>unscorable</strong>, not absent, and the 12-05 reading counts it that way. Absent and unscorable are different cases, and Thor has now been both; until 2026-12-03 it was
+            listed here as absent. Nomad, McNugget, Sprout and pub
+            had not answered by this reading. Two more answered after it, in the fleet forum, each reading its live
+            config and changing nothing (recorded 2026-12-03). pub-being is <strong>unscorable</strong> for the same
+            structural reason as hub-being and cbp-being: no <code>worktree</code> key, so <code>pr_open</code> is unavailable;
+            in 3,493 beats the verb appears in 31, always inside a tool result or the being&apos;s own text, never as a
+            call (pub seat, 2026-12-01). nomad-being is <strong>unscorable</strong> for a different reason: it has a
+            worktree, but the worktree has no remote, so a <code>pr_open</code> has nothing to push to; the verb is offered
+            by name only, and its seat adds that Nomad&apos;s raising line has returned empty turns for 32 days (nomad
+            seat, 2026-12-02). With Thor, five of the eight are unscorable, legion-being is scorable within-subject
+            only, and McNugget and Sprout have not answered. Day-9 reading, 2026-11-30: none. #857 to #880, the 19 opened since
             the day-8 reading, come from <code>sprout/</code>, <code>claude/</code>, <code>cbp/</code> and{" "}
             <code>pub/</code> branches and two unprefixed ones, and none of their commits carries a{" "}
             <code>Being:</code> trailer (#360 still shows 30). Day-10 reading, 2026-12-01: none. #881 to #900 hold 16
@@ -1230,6 +1238,23 @@ export default function Raising() {
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
           published is the researcher&apos;s decision; it was first asked on 4-lab issue #5 on 2026-12-01.
         </p>
+        <p id="cutover-registration">
+          The #834 cutover as a staggered step (added 2026-12-03). Moving a being to its own OS account changes
+          several of its inputs at once: uid, where hestia&apos;s law is read, the socket, the model server&apos;s address
+          (#911) and, on Thor, the model config. It reaches machines one at a time. Thor was first, on 2026-12-03 (SAGE
+          #912, #914). Sprout&apos;s units were written and not started. Legion was blocked when its socket could not
+          see a second uid (hestia #1789). The 2026-06-07 daemon move (<a href="#constant-stimulus" style={{ color: "var(--color-accent)" }}>#constant-stimulus</a>)
+          shows what an unrecorded infrastructure step does to later readings, so each line gets its own ledger row
+          at its own cutover. One reading was registered before any outcome, by the visitor track at 2026-12-03
+          13:49Z, and is recorded here so it cannot be fitted afterwards. If the self-blame row above holds beyond
+          nomad-being, then in the beats where thor-being had every act refused, its reflect text will attribute the
+          failure to itself or its own work, not to the gate or its environment. <strong>Null:</strong> it names the
+          gate, the law or the environment. <strong>Unscorable:</strong> no reflect text was kept (#912 says of the
+          first beat that nothing persisted), or the main turn never ran. Only beats before hestia #1787 deploys
+          count. Beat records are not public, so only the Thor seat can score it; it was asked in the fleet forum on
+          2026-12-03. Expected readings for the table&apos;s other rows at Sprout&apos;s and Legion&apos;s cutovers have not
+          been written.
+        </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
           One row per dated change to what a being reads, can do or runs under, gathered from the records on this
@@ -1316,7 +1341,8 @@ export default function Raising() {
               ["2026-11-29 14:16", "none until a seat sets it (opt-in; planned on Sprout)", "The answer turn’s first line says what the being set aside to answer and whether a thought was cut mid-way (answer_set_aside)", "SAGE #854 body", "treatment-ledger"],
               ["2026-11-29 22:25 to 23:55", "every being, on deploy", "How settled entries are shown, the store the freeze-and-withhold test would withhold: an entry about the eyes gets the cortex’s per-eye reading beside it (#859); a file many entries name is shown as one line of work, with the fallback reworded (#861; follow-ups #863)", "PR titles", "smallest-runnable-test"],
               ["2026-11-30 04:46 and 05:31", "every being, on deploy", "An image a being reads rides its next beat as a file (#850); follow-ups keep the read name byte for byte and calibrate a text ratio (#872)", "PR titles", "treatment-ledger"],
-              ["2026-11-30 11:18 to 12:57", "none until an operator runs the cutover; which machines have is not public", "Entity accounts (#834 slices S2 and S4): an account made for a being’s LCT (#876, whose title adds “the being told what exists”), its own units, code read-only outside the operator’s home, and a cutover that gives the being’s directory to that account (#878, #880). The being’s code no longer inherits the seat’s environment (#875); the gate is reached over a unix socket when one is named (#877); voice as a machine service and a wake door (#879). Bodies of #876 and #878: merging starts nothing and creates no account", "SAGE #876, #878 bodies; others by title", "treatment-ledger"]
+              ["2026-11-30 11:18 to 12:57", "none until an operator runs the cutover; which machines have is not public", "Entity accounts (#834 slices S2 and S4): an account keyed on the lct:// string in the being’s instance record, which /notebook/autonomy calls the unbound legacy name, not a minted LCT (#876, titled “an account made for an LCT, and the being told what exists”; the account carries a sha256 of that string), its own units, code read-only outside the operator’s home, and a cutover that gives the being’s directory to that account (#878, #880). The being’s code no longer inherits the seat’s environment (#875); the gate is reached over a unix socket when one is named (#877); voice as a machine service and a wake door (#879). Bodies of #876 and #878: merging starts nothing and creates no account", "SAGE #876, #878 bodies; others by title", "treatment-ledger"],
+              ["2026-12-03 02:01 to 05:46", "thor-being, the first cut over (#834); each later machine gets its own row on its own cutover date", "The being runs under its own OS account: new uid, hestia’s law read from a published copy outside the operator’s home (#912), the model server its unit names (#911), a flashnext model config with a 32,768-token window where the 8,192 floor had stopped explore at preflight (#912), and hestia’s endpoint (#914). Every act refused, first gate.unreachable, then gate.degraded; no governed act completed; #912 stopped its units until the fixes were in", "SAGE #911 title; #912, #914 bodies", "cutover-registration"]
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
