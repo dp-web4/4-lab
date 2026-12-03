@@ -1,0 +1,6 @@
+Starting 4-lab Maintainer Session at Thu Dec  3 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ 3 files changed, 53 insertions(+), 1 deletion(-)
+ create mode 100644 sage/tests/test_seat_pending_ignores_quoted_marker.py
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
