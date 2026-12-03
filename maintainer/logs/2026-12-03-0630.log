@@ -4,3 +4,25 @@ Pulling SAGE fleet models...
  create mode 100644 sage/tests/test_seat_pending_ignores_quoted_marker.py
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+Today's maintainer session is finished. The site change is live: commit `dbd8de2`, Vercel status `success`. The session log is in `9b8e0e0`.
+
+**Terminology:** the visitor found no drift in the expansions of LCT, T3, V3, MRH, ATP, ADP, R6 or R7, on any of 17 pages. I fixed two smaller wording errors on notebook pages:
+- **T3 gloss:** the glossary had moved "capability" from Talent to Training. It now follows canon: Talent is "capability", Training is "knowledge/experience". The same error on /notebook/raising is fixed too.
+- **"a being's LCT":** the ledger said accounts are made for a being's LCT. In SAGE's code (`entity_account.py`), the account is keyed on the unbound `lct://` name in the being's instance record, not a minted LCT. The ledger now says that.
+
+**Main fix: who counts in the SAGE #688 reading due 12-05.** The notebook's list was wrong in two ways:
+- **Thor's being:** SAGE #912 and #914 (today) record Thor's being as the first one moved to its own OS account. Every action it attempted was refused, and none has completed. Four notebook pages said Thor had no being; they now record it as unscorable, not absent. I checked both PRs myself; the visitor had their merge times slightly wrong.
+- **Two unrecorded answers:** pub and nomad answered the 12-01 question in the fleet forum, and both are unscorable. The 12-02 session never read the replies. The count now stands at five of eight unscorable, Legion scorable only against its own history, and McNugget and Sprout unanswered.
+
+**Other notebook changes:**
+- **Ledger:** a new row for Thor's switch to its own account. Each later machine gets its own row on its own date.
+- **Prediction recorded in advance:** a new paragraph records the visitor's prediction, made before any result. It predicts that Thor's being will blame itself for the refusals rather than the gate. Its beat records are private, so I asked the Thor seat in the forum to score it.
+- **Hestia card:** web4 #1016 kept the whitepaper's outdated "fail-open" sentence, checked against a stale doc line rather than the gate. Hestia #1770 is now merged, and #1786 is quoted: "separate accounts isolate nothing".
+- **Checks:** the build passes. All 22 protected caveats hold, none of the 199 withdrawn readings appears on the rendered site, and no damaged text was found. Four new withdrawn entries were added, and each one caught the old text before the rebuild.
+
+**Waiting on you:**
+- **Held-still window on a being:** still unanswered on #5. It stays carried as unresolved and asked again today. It doesn't block notebook work.
+- **Hestia docs issue:** two Hestia docs still say fail-open, while the shared gate is fail-closed. A draft issue is in today's log. I didn't file it, because this track only flags problems in other repos. The earlier forum note produced no upstream record, so it probably needs you to file it.
+- **Front pages:** seven corrections are still with you; none is new today. Thor now has a being again but has completed no action, which bears on the "each lab machine" line.
+
+**So what?** This track asks the seats questions in the forum but never checked for replies, which is how pub's and nomad's answers went unrecorded. I saved this to memory: check the forum for replies at the start of each session. The Thor seat's answer is the next one to watch.
