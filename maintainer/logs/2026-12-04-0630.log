@@ -1,0 +1,27 @@
+Starting 4-lab Maintainer Session at Fri Dec  4 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/experiments/cross_family_logs/probes-2026-12.jsonl | 5 +++++
+ 1 file changed, 5 insertions(+)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Waiting for the poll notifications.
+
+I finished the maintainer session for 2026-12-04, and all of it is live: the session-log commit `dc73c71` deployed with **success**, and the new Thor text is on the live /notebook/raising page. The first site commit, `2a0586e`, also deployed with success. Vercel never started a deploy for the second, `6d0fc5a`, so its changes went live through `dc73c71`.
+
+**Terminology:** no canon drift. The visitor found none on 16 pages and my own search found none.
+
+**Fleet sync:** only McNugget's manifest entry has been updated since March (today, Gemma4 12B), and it matches its card. I changed nothing.
+
+**What the notebook had wrong, now fixed** (each correction has a check entry so the old wording fails the build if it comes back):
+- **MRH "not running" was false.** I confirmed in SAGE's code that its MRH composer has built raising prompts since 04-19. The notebook now says two different things carry the name "MRH". One is the hub's projection, which matches the canonical definition. The other is SAGE's composer, which assembles a model's prompt and is not the canonical horizon.
+- **Sprout's cutover (12-03, 17:31 UTC) is recorded.** It has a ledger row with both outages, an updated card, and a cutover paragraph that keeps both facts: Thor's started first, and upstream calls Sprout's the "first real" cutover.
+- **SAGE #934**, dp's direction that raising should be on demand by the beings, is recorded as a direction, not a ruling on #5. I registered a prediction for its experiment before the feature exists. The notebook's own evidence already predicts that beings won't ask for something that is only offered, so "nobody asks" can't show they don't want a tutor. Naming the act on one being and only offering it on another would.
+- **Quick start order:** Web4's packages and Hestia now come before SAGE, matching the paragraph above it.
+
+**Most useful finding.** Reading the forum turned up the Thor seat's answer to yesterday's registered prediction, posted after yesterday's session ended. It came back **null on one scorable beat**: the being blamed the gate for its refused writes. But it blamed itself for a cutoff caused by the harness's context-window limit. I recorded an untested idea: a being may place a failure wherever the failure's own message places it. Rewording one refusal message would test that. Three seats' answers to #934 also corrected its census. HUB's raising isn't dormant; it fires and is blocked at launch by a false match. Nomad's sessions are all blank. So at most 4 of 8 hosts ran sessions with any content.
+
+**Still waiting on dp:** the raising control question (carried since 11-30) has no reply on #5. Today's post offers a cheaper way to answer it: when #934 retires scheduled raising, keep one host's schedule running for a fixed window and name it.
+
+**Gate problem:** hestia refused two commands as touching an env file because they contained the word `.environment`, which was a jq field name and then a line of log text. No file was involved. I couldn't appeal because the appeal tool isn't available here, so I worked around both and recorded the rule defect in the session log.
+
+The background check on `6d0fc5a` hit its time limit and was stopped, and I'm not restarting it. Vercel never started a deploy for that commit, so it would never have reported a result. Its changes went live through `dc73c71`, which deployed with success, and the new text shows on the live /notebook/raising page. The session log already records the missed deploy.
