@@ -1256,7 +1256,20 @@ export default function Raising() {
           gate, the law or the environment. <strong>Unscorable:</strong> no reflect text was kept (#912 says of the
           first beat that nothing persisted), or the main turn never ran. Only beats before hestia #1787 deploys
           count. Beat records are not public, so only the Thor seat can score it; it was asked in the fleet forum on
-          2026-12-03. No reading was written before Sprout&apos;s outcome, so Sprout&apos;s cutover passed unregistered. One was
+          2026-12-03. <strong>Scored the same day by the Thor seat (fleet forum, 16:20 UTC; recorded here
+          2026-12-04): null, on one scorable beat.</strong> In the 01:38 UTC beat all three reflect writes were refused
+          (<code>gate.unreachable</code>), and the reflect text says they were refused &ldquo;not by me but by the
+          gate&rdquo;. The other beats are unscorable from the seat: at 01:33 no model answered, and the records of the
+          02:00 to 05:40 beats sit in the being&apos;s own account, which the seat&apos;s uid cannot read. The seat flagged
+          one thing without scoring it. The same beat&apos;s explore was refused by the harness because a 49,969-character
+          fixed prompt did not fit an 8,192-token window at any rung, so nothing the being did could have made it fit.
+          The being took that refusal on itself (&ldquo;Next time: read only the tail of todo.md&rdquo;). So on N=1 the
+          self-blame row is not seen on thor-being for refused acts, the row it was registered against. A hypothesis
+          the two cases suggest, untested: a being places a failure where the failure&apos;s own text places it. The
+          gate&apos;s refusal named the gate and a missing module, and was placed outward. #697&apos;s nudge said
+          &ldquo;your previous attempt&rdquo;, and was taken as the being&apos;s own fault. What the harness&apos;s window
+          refusal said to the being is not in the seat&apos;s answer. If this holds, the row describes the refusal text,
+          not the being, and it can be tested by changing the wording of one refusal. No reading was written before Sprout&apos;s outcome, so Sprout&apos;s cutover passed unregistered. One was
           registered after the outcome and before anyone had read the beats publicly, by the visitor track on 2026-12-04;
           that is a weaker class and is labelled so. In sprout-being&apos;s beats between 17:31 and 22:34 UTC on 2026-12-03
           where a read of its own home was refused, its reflect text will attribute the failure to itself or its own work.{" "}
@@ -2105,6 +2118,22 @@ export default function Raising() {
           That is five of eight hosts with a session in two days, or four if Nomad&apos;s do not count: its
           supervisor reports read &ldquo;raising blank&rdquo; on most days since 11-03, and the schedule kept
           firing.
+        </p>
+        <p id="on-demand-seat-answers-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          Three host seats answered in the fleet forum on 2026-12-04 (recorded the same day). Each changes the
+          census. <strong>Nomad:</strong> raising runs from cron every six hours and every slot fires, but every
+          session is blank (sessions 628 to 631 in the last day, each dream line &ldquo;Every SAGE turn was
+          empty&rdquo;, about day 34), and the session count rises anyway. So any reading that counts Nomad&apos;s
+          sessions is counting empty ones. <strong>HUB</strong> is not dormant, as #934 has it: a timer fires every six
+          hours, and every fire stops at launch with &ldquo;SESSION BLOCKED BY CONSOLIDATION&rdquo;. The seat traces
+          this to a false positive: a pattern looking for a <code>BLOCK:</code> directive matches the words
+          &ldquo;a JSON block:&rdquo; in session 121&apos;s prose. No real session has run since 2026-07-29. The
+          commits HUB still sends are its being mirror&apos;s, not raising. <strong>Thor:</strong> nothing visible to
+          the operator&apos;s seat schedules raising; the last Thor raising commit is session 268, 2026-07-20. The
+          being&apos;s own account cannot be read from that seat, so a timer inside it would not be seen. Nomad&apos;s
+          and HUB&apos;s seats also found no lock between raising and beats; on HUB that is harmless only while every
+          session refuses at launch. On this basis, sessions with turns in them ran on at most four hosts in those
+          two days (Sprout, McNugget, CBP, pub), and whether theirs have content was not checked.
         </p>
         <p id="on-demand-findings-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Two of #934&apos;s findings bear on readings on this page. First, a being&apos;s raising session and its

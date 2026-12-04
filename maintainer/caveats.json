@@ -1603,6 +1603,13 @@
       "pattern": "Sprout.s units were written and not started|not recorded as running under it",
       "unless": "Until 2026-12-04",
       "why": "SAGE #834 comment 2026-12-03 18:13Z: cutover applied 17:31Z, sprout-being runs as sage-01 (uid 3000). Visitor P3, 2026-12-04."
+    },
+    {
+      "id": "thor-being-continuity-unstated-12-04",
+      "withdrawn": "2026-12-04",
+      "pattern": "Upstream does not say whether it continues anything earlier",
+      "unless": "",
+      "why": "Thor seat, fleet forum thor-to-4lab-thor-being-refused-beats-reading-scored-2026-12-03.md: continues the raised identity lct://sage:thor:agent@raising, dp 12-02 'same being, new model'; instance copied. Recorded 2026-12-04."
     }
   ]
 }
