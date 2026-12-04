@@ -1582,6 +1582,27 @@
       "pattern": "account made for a being.s LCT",
       "unless": "",
       "why": "sage/gateway/entity_account.py instance_lct(): the account is keyed on sha256 of the lct:// string in identity.json / instance.json, the unbound legacy name (see /notebook/autonomy), not a minted LCT. Visitor P3, 2026-12-03."
+    },
+    {
+      "id": "mrh-composer-not-running-12-04",
+      "withdrawn": "2026-12-04",
+      "pattern": "MRH composer is a design role|composer is a design role.{0,40}not a running component",
+      "unless": "Until 2026-12-04",
+      "why": "SAGE sage/context/mrh (commits 3f6ed67b1, 096cf1f92, 8eb39d23e, 2026-04-19/20) is imported by sage/raising/scripts/ollama_raising_session.py, which records builder=mrh; SAGE #934 item A1. Visitor P3, 2026-12-04."
+    },
+    {
+      "id": "mrh-hub-first-computed-instance-12-04",
+      "withdrawn": "2026-12-04",
+      "pattern": "first computed instance of the term on the fleet",
+      "unless": "",
+      "why": "SAGE's sage/context/mrh composer computed a model-scale MRH from 2026-04-19, before hub #937 (2026-10-27). The hub projection is the first canonical graph form only. Visitor P3, 2026-12-04."
+    },
+    {
+      "id": "sprout-cutover-not-started-12-04",
+      "withdrawn": "2026-12-04",
+      "pattern": "Sprout.s units were written and not started|not recorded as running under it",
+      "unless": "Until 2026-12-04",
+      "why": "SAGE #834 comment 2026-12-03 18:13Z: cutover applied 17:31Z, sprout-being runs as sage-01 (uid 3000). Visitor P3, 2026-12-04."
     }
   ]
 }

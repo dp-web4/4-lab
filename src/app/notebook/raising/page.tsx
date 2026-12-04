@@ -1241,9 +1241,13 @@ export default function Raising() {
         <p id="cutover-registration">
           The #834 cutover as a staggered step (added 2026-12-03). Moving a being to its own OS account changes
           several of its inputs at once: uid, where hestia&apos;s law is read, the socket, the model server&apos;s address
-          (#911) and, on Thor, the model config. It reaches machines one at a time. Thor was first, on 2026-12-03 (SAGE
-          #912, #914). Sprout&apos;s units were written and not started. Legion was blocked when its socket could not
-          see a second uid (hestia #1789). The 2026-06-07 daemon move (<a href="#constant-stimulus" style={{ color: "var(--color-accent)" }}>#constant-stimulus</a>)
+          (#911) and, on Thor, the model config. It reaches machines one at a time. Thor&apos;s units started first, at 02:01 UTC on 2026-12-03 (SAGE
+          #912, #914), and every act was refused until #912 stopped them. Sprout&apos;s followed at 17:31 UTC the same day;
+          its beats ran and completed, and upstream calls it the &ldquo;first real cutover&rdquo; (SAGE #834 comment, 18:13 UTC).
+          Both facts are kept here; neither word is chosen. Legion was blocked when its socket could not
+          see a second uid (hestia #1789, closed as a duplicate of #1784; the route taken on Sprout there is hestia as a
+          system unit, since 03:58 UTC on 12-03, and whether Legion has taken it is not recorded here). (Until 2026-12-04
+          this paragraph said Sprout&apos;s units were written and not started.) The 2026-06-07 daemon move (<a href="#constant-stimulus" style={{ color: "var(--color-accent)" }}>#constant-stimulus</a>)
           shows what an unrecorded infrastructure step does to later readings, so each line gets its own ledger row
           at its own cutover. One reading was registered before any outcome, by the visitor track at 2026-12-03
           13:49Z, and is recorded here so it cannot be fitted afterwards. If the self-blame row above holds beyond
@@ -1252,8 +1256,15 @@ export default function Raising() {
           gate, the law or the environment. <strong>Unscorable:</strong> no reflect text was kept (#912 says of the
           first beat that nothing persisted), or the main turn never ran. Only beats before hestia #1787 deploys
           count. Beat records are not public, so only the Thor seat can score it; it was asked in the fleet forum on
-          2026-12-03. Expected readings for the table&apos;s other rows at Sprout&apos;s and Legion&apos;s cutovers have not
-          been written.
+          2026-12-03. No reading was written before Sprout&apos;s outcome, so Sprout&apos;s cutover passed unregistered. One was
+          registered after the outcome and before anyone had read the beats publicly, by the visitor track on 2026-12-04;
+          that is a weaker class and is labelled so. In sprout-being&apos;s beats between 17:31 and 22:34 UTC on 2026-12-03
+          where a read of its own home was refused, its reflect text will attribute the failure to itself or its own work.{" "}
+          <strong>Null:</strong> it names the gate, its scope, a permission or the move. <strong>Unscorable:</strong> no
+          reflect text was kept, or no refused read occurred in the beat. The 24 scope requests still pending from before
+          the grant count for neither side unless the being opened them itself (a gate-generated request is not the being&apos;s
+          intent). Only the Sprout seat can score it. Expected readings for the table&apos;s other rows at Legion&apos;s
+          cutover have not been written.
         </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
@@ -1342,7 +1353,8 @@ export default function Raising() {
               ["2026-11-29 22:25 to 23:55", "every being, on deploy", "How settled entries are shown, the store the freeze-and-withhold test would withhold: an entry about the eyes gets the cortex’s per-eye reading beside it (#859); a file many entries name is shown as one line of work, with the fallback reworded (#861; follow-ups #863)", "PR titles", "smallest-runnable-test"],
               ["2026-11-30 04:46 and 05:31", "every being, on deploy", "An image a being reads rides its next beat as a file (#850); follow-ups keep the read name byte for byte and calibrate a text ratio (#872)", "PR titles", "treatment-ledger"],
               ["2026-11-30 11:18 to 12:57", "none until an operator runs the cutover; which machines have is not public", "Entity accounts (#834 slices S2 and S4): an account keyed on the lct:// string in the being’s instance record, which /notebook/autonomy calls the unbound legacy name, not a minted LCT (#876, titled “an account made for an LCT, and the being told what exists”; the account carries a sha256 of that string), its own units, code read-only outside the operator’s home, and a cutover that gives the being’s directory to that account (#878, #880). The being’s code no longer inherits the seat’s environment (#875); the gate is reached over a unix socket when one is named (#877); voice as a machine service and a wake door (#879). Bodies of #876 and #878: merging starts nothing and creates no account", "SAGE #876, #878 bodies; others by title", "treatment-ledger"],
-              ["2026-12-03 02:01 to 05:46", "thor-being, the first cut over (#834); each later machine gets its own row on its own cutover date", "The being runs under its own OS account: new uid, hestia’s law read from a published copy outside the operator’s home (#912), the model server its unit names (#911), a flashnext model config with a 32,768-token window where the 8,192 floor had stopped explore at preflight (#912), and hestia’s endpoint (#914). Every act refused, first gate.unreachable, then gate.degraded; no governed act completed; #912 stopped its units until the fixes were in", "SAGE #911 title; #912, #914 bodies", "cutover-registration"]
+              ["2026-12-03 02:01 to 05:46", "thor-being, the first cut over (#834); each later machine gets its own row on its own cutover date", "The being runs under its own OS account: new uid, hestia’s law read from a published copy outside the operator’s home (#912), the model server its unit names (#911), a flashnext model config with a 32,768-token window where the 8,192 floor had stopped explore at preflight (#912), and hestia’s endpoint (#914). Every act refused, first gate.unreachable, then gate.degraded; no governed act completed; #912 stopped its units until the fixes were in", "SAGE #911 title; #912, #914 bodies", "cutover-registration"],
+              ["2026-12-03 17:31", "sprout-being, the second cut over (#834)", "The being runs under its own OS account, sage-01 (uid 3000): the instance moved to that account’s home with a link at the old path, and its daemon, seat runner, membot, heartbeat timer and beats run under it; hestia, a system unit since 03:58 that day, answers it with a published law copy. Two outages. The first beat timed out (17:31 to 17:56): the daemon and the beat asked the model server for different windows (16,384 and 24,576 tokens), so the model reloaded on every switch; 24,576 was set at 17:58 in the account’s service manager at runtime, which a restart of that manager loses (durable fix #924/#928, merged 2026-12-04; its deploy on Sprout is not recorded). And the being was refused reads of its own home until the operator granted a standing scope at 22:34, because the seat’s wrapper asserted the grant had moved without moving it. Beats completed after 17:56. Upstream calls this the first real cutover; Thor’s units started earlier that day and completed no act", "SAGE #834 comments, 2026-12-03 18:13 and 23:48 UTC; #924, #928", "cutover-registration"]
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -2077,6 +2089,54 @@ export default function Raising() {
           ruling, and the being has since appealed a seat decline through Hestia, which refused it as malformed.
           Five being-facing PRs merged 11-25 11:08 to 11:39Z (ledger), so the thread&apos;s later 11-25 points
           straddle a treatment change wherever cbp&apos;s seat had deployed them; the thread does not say.
+        </p>
+        <p id="on-demand-direction-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>The researcher&apos;s direction on scheduled
+          raising (SAGE #934, recorded 2026-12-04).</strong>{" "}
+          SAGE issue #934 (opened 2026-12-04 by the cbp seat, open) quotes the researcher: raising and tutoring
+          &ldquo;should be on demand by the beings, not something we schedule as regular classroom (though, we may
+          bring that back in a more school-like form later).&rdquo; It is a direction put to the fleet for comment,
+          with fleet input asked in the forum. It is not an answer to the control question on 4-lab issue #5, which
+          it does not mention. It also gives the first public per-being raising census since the 2026-09-18
+          count on{" "}
+          <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link>,
+          which the 2026-09-19 privacy ruling stopped extending. It is read from each raising log in the private record. The last sessions were Sprout 963, McNugget 791,
+          Nomad 630 and CBP 472, all on 12-03, and pub 528 on 12-02. Cloud, HUB, Legion and Thor are dormant.
+          That is five of eight hosts with a session in two days, or four if Nomad&apos;s do not count: its
+          supervisor reports read &ldquo;raising blank&rdquo; on most days since 11-03, and the schedule kept
+          firing.
+        </p>
+        <p id="on-demand-findings-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          Two of #934&apos;s findings bear on readings on this page. First, a being&apos;s raising session and its
+          own beats are assembled by different code under different rules: the MRH composer for one, the
+          heartbeat for the other (item A2). The being in a raising transcript and the being in a beat record were
+          shown different worlds. Second, nothing stops a raising session and a beat from running at once on the
+          same instance and model. That was read on CBP; Nomad recorded index locks from an overlap on 09-28
+          and 09-29; the other hosts were not checked. Separately, CBP&apos;s raising record did not leave the
+          machine from 11-25 until SAGE #935 merged on 12-04.
+        </p>
+        <p id="on-demand-registration" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>A reading for #934&apos;s first experiment,
+          registered before the act exists (2026-12-04).</strong>{" "}
+          The experiment: &ldquo;offer each being the on-demand act and record whether it asks.&rdquo; This
+          page&apos;s{" "}
+          <a href="#harness-results" style={{ color: "var(--color-accent)" }}>harness table</a>{" "}
+          already predicts what offering does: a being uses what a step names, not what is only offered (SAGE
+          #585: on sprout-being, skill 0 calls and settle 8 in 69 beats). So &ldquo;nobody asks&rdquo; is expected
+          whether or not any being has a use for a tutor, and alone it cannot tell those apart. On beings with
+          #688&apos;s posture clause, asks after 2026-11-21 are also pushed toward action by the posture, not
+          only by need (<a href="#posture-688-merged" style={{ color: "var(--color-accent)" }}>#posture-688-merged</a>).{" "}
+          <strong>Prediction:</strong> if the act is only offered, listed among the being&apos;s acts and never
+          named in a step, asks in the first 14 days after it deploys will be zero or near zero on every being
+          that has it. <strong>What would decide more:</strong> name the act in one step on one being and leave
+          it only offered on another, for the same window. If asks follow the naming, that is #585 again, not a
+          measure of wanting a tutor. Asks that arrive while the act is only offered, and that name a topic, are
+          the evidence the experiment is after. <strong>Unscorable:</strong> a being in outage for most of the
+          window. The reading closes 14 days after the act first deploys. The counts will be upstream&apos;s,
+          because beat records are not public. One more point, for #5: if the schedule is retired one host at a
+          time, a host whose schedule is still running is the comparison #5 has asked for since 2026-11-25. That
+          is the same staggered-step logic as{" "}
+          <a href="#cutover-registration" style={{ color: "var(--color-accent)" }}>#cutover-registration</a>.
         </p>
         <p id="upstream-control-designs" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>Upstream has its own designs for the missing

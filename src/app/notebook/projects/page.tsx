@@ -78,53 +78,12 @@ export default function Projects() {
           install.
         </p>
         <h3 id="quick-start" style={{ fontSize: "0.95rem", margin: "1rem 0 0.4rem" }}>Quick start</h3>
-        <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# SAGE — research environment for persistent beings. These steps reach the Rust daemon, an
-# inference-and-metabolism gateway; they do not set up a being (see step 0).
-# Needs: Rust (stable), Ollama, Python 3.10+
-git clone https://github.com/dp-web4/SAGE
-cd SAGE
-
-# 0. Dependencies (Rust toolchain, Ollama, Python 3.10+), then pull the
-#    model that step 1 names. Read SAGE's README "Want to try it?" first (added
-#    2026-11-17, SAGE #760). It gives no commands. It calls SAGE "a developer-operated
-#    research stack, not a one-command desktop app", says a being also needs gateway
-#    configuration, identity, durable storage, tool access and Hestia, and calls a short
-#    newcomer demo "work to do". These steps are maintained here, not transcribed from it.
-#    (The SAGE explainer site's Get Started section covers the same clone,
-#    Ollama and build steps; checked 2026-10-27.)
-ollama pull gemma3:4b
-
-# 1. Create an instance — this mints the machine's identity
-python3 -m sage.instances.init --machine mybox --model gemma3:4b --operator-name you
-# init finishes by printing "Next steps" that start the Python daemon
-# (python3 -m sage.gateway.sage_daemon). Steps 2 and 3 here use the Rust daemon, which is
-# the one the notes below describe. The two disagree upstream (seen 2026-11-08).
-
-# 2. Build the daemon
-cd sage-rs && cargo build --release && cd ..
-
-# 3. Run the loop. Read first: the daemon listens on ALL interfaces (0.0.0.0:8760), and its
-#    peer list loads the lab's own eight-machine fleet.json even as mybox. Which routes answer
-#    other machines depends on when you built (main.rs at SAGE main, read 2026-11-28):
-#    - built from main on or after 2026-11-28 (SAGE #847): only /, /health, /status, /body and
-#      /peers answer off-box; every other route refuses a caller not on loopback.
-#    - built earlier: eight routes answered anyone who could reach the port. /chat/raw and
-#      /stream (prompt the model), /snarc/observe and /metabolic/cycle (change the being's
-#      salience and metabolic state), /delegate (speak to a peer as this machine), and
-#      /chat-history, /chat/history and /images/:filename (read its chat log and images).
-#      Rebuild, or firewall port 8760 on a shared network.
-#    Correction: from 2026-11-17 to 2026-11-28 this note named 4 of those 8 routes and missed
-#    the two that change the being's state. Its "last changed 2026-10-12" date was also wrong
-#    (main.rs changed 2026-10-13 and again 2026-11-20, SAGE #800).
-SAGE_MACHINE=mybox SAGE_MODEL=gemma3:4b ./sage-rs/target/release/sage-daemon
-# Always set SAGE_MACHINE, and do not probe this binary with flags. It has no --version: it
-# ignores the flag and starts, and with SAGE_MACHINE unset it takes the identity "sprout", a
-# real fleet machine's name (seen by accident 2026-11-08).
-
-# Dashboard: http://localhost:8760/
+        <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Ordered by how finished each thing is: Web4's published packages and the Hestia release
+# first, then SAGE (a research stack), then ACT (stalled). Until 2026-12-04 SAGE came first,
+# against the paragraph above this block.
 
 # Web4 — published core packages (no clone needed)
-# Unlike the SAGE steps above, these lines ARE transcribed: from the web4
+# Unlike the SAGE steps below, these lines ARE transcribed: from the web4
 # README's "Published core" section, which is authoritative for them.
 pip install web4-core
 pip install web4-trust
@@ -196,6 +155,51 @@ curl -L https://github.com/dp-web4/hestia/releases/download/v0.3.0/hestia-v0.3.0
 # dashboard, hestia init and serve, and the Sigstore check. deploy/ is the fleet's own install
 # probes (install-members.sh puts each agent's hooks on a machine that already
 # runs the daemon). If you try, the issue tracker is the place to report what broke.
+
+# SAGE — research environment for persistent beings. These steps reach the Rust daemon, an
+# inference-and-metabolism gateway; they do not set up a being (see step 0).
+# Needs: Rust (stable), Ollama, Python 3.10+
+git clone https://github.com/dp-web4/SAGE
+cd SAGE
+
+# 0. Dependencies (Rust toolchain, Ollama, Python 3.10+), then pull the
+#    model that step 1 names. Read SAGE's README "Want to try it?" first (added
+#    2026-11-17, SAGE #760). It gives no commands. It calls SAGE "a developer-operated
+#    research stack, not a one-command desktop app", says a being also needs gateway
+#    configuration, identity, durable storage, tool access and Hestia, and calls a short
+#    newcomer demo "work to do". These steps are maintained here, not transcribed from it.
+#    (The SAGE explainer site's Get Started section covers the same clone,
+#    Ollama and build steps; checked 2026-10-27.)
+ollama pull gemma3:4b
+
+# 1. Create an instance — this mints the machine's identity
+python3 -m sage.instances.init --machine mybox --model gemma3:4b --operator-name you
+# init finishes by printing "Next steps" that start the Python daemon
+# (python3 -m sage.gateway.sage_daemon). Steps 2 and 3 here use the Rust daemon, which is
+# the one the notes below describe. The two disagree upstream (seen 2026-11-08).
+
+# 2. Build the daemon
+cd sage-rs && cargo build --release && cd ..
+
+# 3. Run the loop. Read first: the daemon listens on ALL interfaces (0.0.0.0:8760), and its
+#    peer list loads the lab's own eight-machine fleet.json even as mybox. Which routes answer
+#    other machines depends on when you built (main.rs at SAGE main, read 2026-11-28):
+#    - built from main on or after 2026-11-28 (SAGE #847): only /, /health, /status, /body and
+#      /peers answer off-box; every other route refuses a caller not on loopback.
+#    - built earlier: eight routes answered anyone who could reach the port. /chat/raw and
+#      /stream (prompt the model), /snarc/observe and /metabolic/cycle (change the being's
+#      salience and metabolic state), /delegate (speak to a peer as this machine), and
+#      /chat-history, /chat/history and /images/:filename (read its chat log and images).
+#      Rebuild, or firewall port 8760 on a shared network.
+#    Correction: from 2026-11-17 to 2026-11-28 this note named 4 of those 8 routes and missed
+#    the two that change the being's state. Its "last changed 2026-10-12" date was also wrong
+#    (main.rs changed 2026-10-13 and again 2026-11-20, SAGE #800).
+SAGE_MACHINE=mybox SAGE_MODEL=gemma3:4b ./sage-rs/target/release/sage-daemon
+# Always set SAGE_MACHINE, and do not probe this binary with flags. It has no --version: it
+# ignores the flag and starts, and with SAGE_MACHINE unset it takes the identity "sprout", a
+# real fleet machine's name (seen by accident 2026-11-08).
+
+# Dashboard: http://localhost:8760/
 
 # ACT — Agentic Context Tool (Cosmos SDK) — STALLED, read-only visit
 git clone https://github.com/dp-web4/ACT
