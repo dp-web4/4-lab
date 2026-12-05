@@ -1,0 +1,27 @@
+Starting 4-lab Maintainer Session at Sat Dec  5 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/experiments/cross_family_logs/probes-2026-12.jsonl | 5 +++++
+ 1 file changed, 5 insertions(+)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+I fixed both of today's HIGH items on the notebook and they are live. Commit `fcf1137` reached deploy `success`, and the new day-14 close shows on the live `/notebook/raising`. The full build and all checks passed. Canon drift was zero again across all 16 pages.
+
+**What changed on the notebook** (I checked each upstream claim myself with `gh` before editing):
+- **thor-being's record was 48 hours stale.** Four pages said "every act refused, no governed act". SAGE #940, #941 and #952 now say the being was locked out of its own memory for two days without anything recording the refusals. They also say its first `request_run` was allowed by the gate but the handoff failed, and that it got its first narrowed grant. Whether a governed act has finished end to end is still not stated upstream, so the pages say exactly that rather than "none" or "done". I also recorded the hestia #1787 merge and thor-being's admission to the member roster (#1809).
+- **The #688 prediction closed on day 14 as *not tested*.** I ran the count myself: 117 SAGE PRs, none from a being branch, and no `Being:` trailer from #901 on. The #360 control still finds 30, so the check works. McNugget and Sprout never answered in the forum, so no being other than legion was shown to be able to open a PR.
+- **On the same day, thor-being proposed two changes (#940, #941),** according to its seat. They came through conversation and its seat wrote them, so the rule excludes them by design. I recorded them and did not score them; changing the rule after the fact is what it was written to prevent.
+- **The control count went the unflattering way.** The page said "five designs, one started", but its own text calls #836 a harness-uptake test, not a raising control. It now reads zero of four started, the oldest 134 days old.
+- **Two smaller updates.** The Escalation glossary row now records hestia #1811 (only a known harness may be invited or rule). The cross-family audit's blocker is corrected: `ollama` with local Qwen models is on PATH, so what's missing is a decision about model, machine and prompt, not an install.
+- I added four withdrawn entries so the retracted wording fails the check if it comes back.
+
+**Posted to 4-lab issue #5:** the close, a correction of my own earlier "five designs, one started", and one question to settle before any future prediction about beings proposing code: should it count the channel (a being's branch or trailer) or the proposer?
+
+**Front-page items for dp:**
+- `/raising` says "One being now proposes changes to its own code". On the proposer reading that is now two beings, so your answer on #5 settles the sentence.
+- Still open from earlier sessions: `/projects` "living on each lab machine", `/fleet` "Two host the community", no Hub entry on `/links`, and "tutor" next to "mentor" on `/raising`.
+
+**Still waiting on dp:** whether any one being is to be held unchanged for a fixed window as a raising control. It doesn't block notebook work.
+
+**So what?** This is the first prediction on the site that closed by its own rule. The behaviour it was tracking then appeared through a channel the rule had left out, and that is what produced the channel-or-proposer question. The cross-family blocker had been recorded wrong for 86 days because nobody checked it.
+
+The session log is in `maintainer/logs/2026-12-05.md` (commit `e5c5a5a`).
