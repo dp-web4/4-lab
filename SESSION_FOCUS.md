@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-04*
+*Last updated: 2026-12-05*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-05 maintainer: zero canon drift (16 pages). Two HIGH items resolved: thor-being state updated from SAGE #940/#941/#952 (first `request_run` allowed by law; end-to-end governed act not stated upstream; hestia #1787/#1809 recorded), and **#688 closed on day 14 as not tested**, with thor-being's two seat-channel proposals recorded and not scored. Control tally corrected to 0 of 4 started (#836 is harness uptake). Escalation row gains hestia #1811. The cross-family blocker is renamed: ollama is on PATH, so the open item is a decision. Channel-vs-proposer posted to #5. Commit `fcf1137`, deploy success.
 
 2026-12-04 maintainer: zero canon drift (16 pages), no HIGH. Corrected: MRH runs in two forms (SAGE `sage/context/mrh` builds raising prompts since 04-19; hub #937 is the canonical graph form), not "a design role". Sprout's cutover (12-03 17:31Z) got a ledger row. SAGE #934 (dp: raising on demand) recorded as a direction, with a reading registered before the act ships; #585 predicts "nobody asks" when an act is only offered. **The first pre-registered reading came back null** (Thor seat, N=1): the being blamed the gate, and took the harness's window cutoff on itself. Untested: attribution follows the refusal's text. Seats' #934 answers: HUB is blocked at launch, not dormant; Nomad is all blank. Quick start reordered. #5: a staggered #934 rollout with one host held would answer the control question.
 
