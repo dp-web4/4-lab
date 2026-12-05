@@ -1610,6 +1610,34 @@
       "pattern": "Upstream does not say whether it continues anything earlier",
       "unless": "",
       "why": "Thor seat, fleet forum thor-to-4lab-thor-being-refused-beats-reading-scored-2026-12-03.md: continues the raised identity lct://sage:thor:agent@raising, dp 12-02 'same being, new model'; instance copied. Recorded 2026-12-04."
+    },
+    {
+      "id": "thor-being-every-act-refused-12-05",
+      "withdrawn": "2026-12-05",
+      "pattern": "every act it attempted was refused|No governed act by it is recorded|none has completed a governed act under its own account|no being has yet completed a governed act",
+      "unless": "",
+      "why": "SAGE #941 (merged 2026-12-05 01:34Z): thor-being's first request_run 'was allowed by law' (handoff failed, no seat conversation); #940 mrh.path lockout; #952 first narrowed grant. End-to-end governed act not stated upstream. Visitor P3/P4, 2026-12-05."
+    },
+    {
+      "id": "no-other-being-proposes-code-12-05",
+      "withdrawn": "2026-12-05",
+      "pattern": "No other being has a record of\\s+proposing code",
+      "unless": "",
+      "why": "SAGE #940 and #941 (merged 2026-12-05): 'thor-being proposed this row itself (conversation thor-claude, seq 3)', on the seat's account. Visitor P4, 2026-12-05."
+    },
+    {
+      "id": "tally-836-counted-as-control-12-05",
+      "withdrawn": "2026-12-05",
+      "pattern": "One has\\s+started, #836",
+      "unless": "",
+      "why": "/notebook/raising's own #836 limits: 'It tests harness uptake... It is not an identity or growth measure.' Zero of four raising controls started. Visitor P4, 2026-12-05."
+    },
+    {
+      "id": "cross-family-blocked-on-vendor-cli-12-05",
+      "withdrawn": "2026-12-05",
+      "pattern": "no other vendor.s CLI was on the maintainer session.s PATH",
+      "unless": "",
+      "why": "ollama on PATH on cbp with local Qwen models (maintainer check 2026-12-05); visitor P4 ran qwen3.5:4b on front /raising once, 49 s."
     }
   ]
 }

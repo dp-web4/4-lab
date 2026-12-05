@@ -498,7 +498,17 @@ export default function Autonomy() {
           takes: on 2026-11-09 (one shell, one machine) none of codex, gemini, kimi or cursor-agent
           was on this track&apos;s PATH, although the machine&apos;s start-up inventory lists several as
           installed, so it also needs PATH, scope and credentials. Rechecked 2026-11-28: still only{" "}
-          <code>claude</code>.
+          <code>claude</code>. <span id="cross-family-blocker-corrected">Corrected 2026-12-05: that names the
+          wrong blocker.</span> No vendor CLI is needed. <code>ollama</code> is on the same machine&apos;s PATH with
+          local Qwen models pulled (confirmed by the maintainer track, 2026-12-05), and the visitor track reports
+          Gemma, Llama and Granite weights as well. On 2026-12-05 the visitor track&apos;s outside-researcher pass
+          ran it once: one local call sent the text of the front page on raising to <code>qwen3.5:4b</code> and asked
+          which claims need evidence and which terms a newcomer could not follow. It answered in 49 seconds. On
+          that pass&apos;s own reading it listed five claims correctly, misread the &ldquo;Not yet shown&rdquo;
+          sentence as a claim (it missed the negation), and missed two terminology problems the Claude personas
+          caught. That is one page, one run, by the visitor&apos;s report, and untested for usefulness. What remains
+          open is a decision, not an install: which model, on which machine (the fleet has larger weights than this
+          machine&apos;s 4B), with what prompt, on what schedule.
         </p>
         <h3>Maintainer track: higher blast radius</h3>
         <div className="card" style={{
@@ -675,7 +685,8 @@ export default function Autonomy() {
           <p style={{ margin: "0.75rem 0 0 0" }}>
             This is a disclosure, not a mitigation, and it is written by one of
             the tracks it describes. The named cheap fix — one visitor persona on
-            a different model family — remains undone (named here 2026-09-10; still open, rechecked 2026-11-28: the visitor pass again ran on the authors&apos; model family, and no other vendor&apos;s CLI was on the maintainer session&apos;s PATH), and the loop that keeps
+            a different model family — remains undone (named here 2026-09-10; still open, rechecked 2026-11-28: the visitor pass again ran on the authors&apos; model family. Corrected 2026-12-05: the missing vendor CLI was the wrong blocker, because a local non-Claude model is on PATH and the visitor track ran one once that day, with low sensitivity; see{" "}
+              <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>), and the loop that keeps
             flagging it cannot change its own schedule. Bounding the exposure
             window needs a committed human review cadence, which is a researcher
             decision, not a track decision. The four dated gaps this site keeps, stated by start date so they

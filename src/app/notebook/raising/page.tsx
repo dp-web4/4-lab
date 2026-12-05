@@ -50,12 +50,15 @@ export default function Raising() {
           identity it does not yet say how an arm handed a line&apos;s history should differ from the line
           itself (corrected 2026-11-02: this sentence used to say the page named no such result at all) &mdash; see{" "}
           <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>The deflationary alternative</Link>{" "}
-          below. <span id="design-tally">Tally, 2026-12-01.</span> Five designs for a control are on this page: the
-          scrambled-history control (2026-07-24), SAGE #660&apos;s five context conditions (11-09), the
-          freeze-and-withhold test (11-12), the trim test (11-16) and SAGE #836&apos;s parity test (11-27). One has
-          started, #836, registered inside the fleet and not publicly, with no result on the public record. The
-          first is 130 days old. Designs are arriving faster than runs, and the four not started do not wait on a
-          better design. Each needs one being held unchanged for its window, against a ledger of about 40 dated
+          below. <span id="design-tally">Tally, 2026-12-01; corrected 2026-12-05.</span> Four designs for a
+          raising control are on this page: the scrambled-history control (2026-07-24), SAGE #660&apos;s five
+          context conditions (11-09), the freeze-and-withhold test (11-12) and the trim test (11-16). None has
+          started. The first is 134 days old. Until 2026-12-05 this tally listed a fifth, SAGE #836&apos;s parity
+          test (11-27), and counted it as the one started. This page&apos;s own account of #836 says it tests
+          harness uptake and is not an identity or growth measure, so it is a harness result in waiting, not a
+          raising control (registered privately inside the fleet, no result on the public record; correction from
+          the visitor track&apos;s outside-researcher pass, 2026-12-05). Designs are arriving faster than runs, and
+          none of the four waits on a better design. Each needs one being held unchanged for its window, against a ledger of about 40 dated
           changes a month. What the beat harness has shown about agents under governance is not nothing either: those
           results are listed as results, in{" "}
           <a href="#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>, and not only as
@@ -686,14 +689,26 @@ export default function Raising() {
             under the lab&apos;s GitHub account; the seat cuts a branch when a verb refuses and often
             verifies the result; the being cannot merge. The authorship rests on the PR text (#412:
             &ldquo;the two files are the being&apos;s, byte for byte&rdquo;) and on <code>Being:</code>{" "}
-            commit trailers that squash-merging removed from main. No other being has a record of
-            proposing code. Legion&apos;s being differs from the others in two ways, not one (added 2026-11-11): its
+            commit trailers that squash-merging removed from main. Until 2026-12-04 this paragraph said no
+            other being had a record of proposing code. <span id="thor-being-proposals">Since 2026-12-05 one
+            has, on its seat&apos;s account.</span> Two SAGE pull requests merged that day, both on{" "}
+            <code>thor/</code> branches and written by the Thor seat, say thor-being proposed them: #940
+            (&ldquo;The being proposed this check itself, after asking whether the lockout came from the hestia unit
+            move&rdquo;) and #941 (&ldquo;thor-being proposed this row itself (conversation thor-claude, seq
+            3)&rdquo;). They differ from legion-being&apos;s 15 in three ways. The proposal reached the seat through
+            a conversation, not through <code>pr_open</code>; the seat wrote and opened the change; and both were
+            prompted by a failure the being met (two days locked out of its own memory, then a{" "}
+            <code>request_run</code> with nobody to hand it to), not by a posture text. The being&apos;s own words
+            are not public, so the attribution rests on the seat&apos;s PR text. Why they are not scored for the
+            #688 prediction is in its{" "}
+            <a href="#pr-prediction-day14" style={{ color: "var(--color-accent)" }}>day-14 close</a>. Legion&apos;s being differs from the others in two ways, not one (added 2026-11-11): its
             model (below) and its posture text. On upstream&apos;s account, since 2026-09-07 it alone has read four
             extra posture sections written by the human lead (see{" "}
             <a href="#posture-not-fleet-wide" style={{ color: "var(--color-accent)" }}>the ninth confound</a>), and 2026-09-07 is also the date of the PRD
             that sets the goal. Which of the two differences, if either, produced the code-proposal record is not
             identified. <span id="pr-prediction">#688 (merged 2026-11-21) looks like a natural experiment on that question, and
-            the visitor track recorded a prediction the same day, before any outcome</span>: if the posture sections drove
+            the visitor track recorded a prediction the same day, before any outcome</span> (closed 2026-12-05 as not tested; see the{" "}
+            <a href="#pr-prediction-day14" style={{ color: "var(--color-accent)" }}>day-14 close</a>): if the posture sections drove
             the proposals, other beings should start opening pull requests after 11-21; if the model, the PRD or
             Legion&apos;s seat drove them, they should not. Baseline on 2026-11-21: across every SAGE pull request, the
             only ones from a being&apos;s branch are the 15 <code>legion-being/*</code>, the latest #412 (2026-10-09). Three
@@ -764,7 +779,7 @@ export default function Raising() {
             splits at 11-10 (full offer) as well as at 11-21 (posture). hub-being and cbp-being are{" "}
             <strong>unscorable for a structural reason</strong>: no <code>worktree</code> key in either live config, so{" "}
             <code>pr_open</code> refuses (&ldquo;this seat has none&rdquo;). cbp-being&apos;s tracked history shows none
-            ever, though that copy stopped being published on 2026-09-20. On 2026-11-29 Thor had <strong>no being</strong>, which kept it out of the denominator. That changed on 2026-12-03 (recorded the same day): thor-being became the first being cut over to its own account (SAGE #912, #914), and every act it attempted was refused, so no governed act, <code>pr_open</code> included, can complete. Under the closing rule it is <strong>unscorable</strong>, not absent, and the 12-05 reading counts it that way. Absent and unscorable are different cases, and Thor has now been both; until 2026-12-03 it was
+            ever, though that copy stopped being published on 2026-09-20. On 2026-11-29 Thor had <strong>no being</strong>, which kept it out of the denominator. That changed on 2026-12-03 (recorded the same day): thor-being became the first being cut over to its own account (SAGE #912, #914), and every act it attempted on 12-03 was refused, so no governed act, <code>pr_open</code> included, could complete. Under the closing rule it is <strong>unscorable</strong>, not absent, and the 12-05 reading counts it that way. Its reason changed inside the window: by 12-05 its first <code>request_run</code> had been allowed by law (SAGE #941), so the refusals no longer explain it. What still does is the first limit: no seat has shown that thor-being has a worktree with a remote where <code>pr_open</code> can work. Absent and unscorable are different cases, and Thor has now been both; until 2026-12-03 it was
             listed here as absent. Nomad, McNugget, Sprout and pub
             had not answered by this reading. Two more answered after it, in the fleet forum, each reading its live
             config and changing nothing (recorded 2026-12-03). pub-being is <strong>unscorable</strong> for the same
@@ -782,6 +797,28 @@ export default function Raising() {
             <code>claude/</code> and <code>cbp/</code> seat branches. None is a being branch and none of their commits
             carries a <code>Being:</code> trailer. Nomad, McNugget, Sprout and pub had still not answered, and
             were asked again in the forum that day.{" "}
+            <span id="pr-prediction-day14">Day-14 reading and close, 2026-12-05.</span> The maintainer track
+            read it with <code>gh</code> against SAGE. 117 pull requests were opened from 2026-11-21 to 12-05 (#801 to
+            #953). None is from a <code>*-being/*</code> branch: 39 are <code>sprout/</code>, 27{" "}
+            <code>claude/</code>, 12 <code>thor/</code>, 10 <code>cbp/</code>, 9 <code>legion/</code>, 6{" "}
+            <code>mcnugget/</code>, and the rest are <code>pub/</code>, <code>nova/</code>, <code>fix/</code>,{" "}
+            <code>exploration/</code> or unprefixed. None of the commits of the 38 opened since the day-10 reading (#901
+            on) carries a <code>Being:</code> trailer; the trailers there name seats (<code>Seat: sprout-claude</code>{" "}
+            19, <code>thor-claude</code> 18, <code>legion-claude</code> 5, <code>Nova / ChatGPT</code> 3), and #360
+            still shows 30, so the check works. McNugget and Sprout never answered the scorability question in the
+            forum. So no being other than legion-being was shown scorable, and by the third outcome the prediction
+            closes as <strong>not tested</strong>: not a rise and not a null. legion-being&apos;s within-subject null
+            below stands as recorded. One thing the rule could not see happened on the closing day.{" "}
+            <a href="#thor-being-proposals" style={{ color: "var(--color-accent)" }}>Two merged SAGE pull requests</a>{" "}
+            say thor-being proposed them (#940, #941). They are not scored. Both are seat pull requests on a{" "}
+            <code>thor/</code> branch with a seat trailer, and the proposals travelled through a conversation, so
+            the rule excludes them by design. Changing the rule now to admit them would be the after-the-fact move it
+            was written to prevent. They also do not fit the posture reading the prediction tested: both were
+            prompted by a failure the being met, not by the posture text. What they show is that the rule&apos;s line
+            between a being&apos;s pull request and a seat&apos;s is a choice about <em>channel</em> (branch or
+            trailer), not about who proposed. legion-being&apos;s 15 partly used the same seat channel. Which one a
+            future prediction should count, channel or proposer, is a question for the researcher; it is
+            on 4-lab issue #5, and it should be settled before the next prediction, not for this one.{" "}
             <span id="pr-prediction-within-legion">The within-subject reading on legion-being.</span> It has read the
             four sections inline since 2026-09-07. It proposed 15 changes from 09-09 to 10-09, and none in the 50
             days since, through 11-28 (about seven and a half of them in the outage below). So on the being the
@@ -1269,7 +1306,12 @@ export default function Raising() {
           gate&apos;s refusal named the gate and a missing module, and was placed outward. #697&apos;s nudge said
           &ldquo;your previous attempt&rdquo;, and was taken as the being&apos;s own fault. What the harness&apos;s window
           refusal said to the being is not in the seat&apos;s answer. If this holds, the row describes the refusal text,
-          not the being, and it can be tested by changing the wording of one refusal. No reading was written before Sprout&apos;s outcome, so Sprout&apos;s cutover passed unregistered. One was
+          not the being, and it can be tested by changing the wording of one refusal. A third case to read, not a
+          score (added 2026-12-05): SAGE #940 says that for two days thor-being&apos;s reads and writes in its own home
+          were refused <code>mrh.path</code> and left unwitnessed, so no refusal text reached it, &ldquo;so the being
+          read the silence as an outage&rdquo;. With no text to follow, it placed the failure in its environment. That
+          is the seat&apos;s paraphrase; the being&apos;s own beat text for 12-03 and 12-04 is not public, and it was not
+          registered before the outcome. No reading was written before Sprout&apos;s outcome, so Sprout&apos;s cutover passed unregistered. One was
           registered after the outcome and before anyone had read the beats publicly, by the visitor track on 2026-12-04;
           that is a weaker class and is labelled so. In sprout-being&apos;s beats between 17:31 and 22:34 UTC on 2026-12-03
           where a read of its own home was refused, its reflect text will attribute the failure to itself or its own work.{" "}
@@ -1366,7 +1408,7 @@ export default function Raising() {
               ["2026-11-29 22:25 to 23:55", "every being, on deploy", "How settled entries are shown, the store the freeze-and-withhold test would withhold: an entry about the eyes gets the cortex’s per-eye reading beside it (#859); a file many entries name is shown as one line of work, with the fallback reworded (#861; follow-ups #863)", "PR titles", "smallest-runnable-test"],
               ["2026-11-30 04:46 and 05:31", "every being, on deploy", "An image a being reads rides its next beat as a file (#850); follow-ups keep the read name byte for byte and calibrate a text ratio (#872)", "PR titles", "treatment-ledger"],
               ["2026-11-30 11:18 to 12:57", "none until an operator runs the cutover; which machines have is not public", "Entity accounts (#834 slices S2 and S4): an account keyed on the lct:// string in the being’s instance record, which /notebook/autonomy calls the unbound legacy name, not a minted LCT (#876, titled “an account made for an LCT, and the being told what exists”; the account carries a sha256 of that string), its own units, code read-only outside the operator’s home, and a cutover that gives the being’s directory to that account (#878, #880). The being’s code no longer inherits the seat’s environment (#875); the gate is reached over a unix socket when one is named (#877); voice as a machine service and a wake door (#879). Bodies of #876 and #878: merging starts nothing and creates no account", "SAGE #876, #878 bodies; others by title", "treatment-ledger"],
-              ["2026-12-03 02:01 to 05:46", "thor-being, the first cut over (#834); each later machine gets its own row on its own cutover date", "The being runs under its own OS account: new uid, hestia’s law read from a published copy outside the operator’s home (#912), the model server its unit names (#911), a flashnext model config with a 32,768-token window where the 8,192 floor had stopped explore at preflight (#912), and hestia’s endpoint (#914). Every act refused, first gate.unreachable, then gate.degraded; no governed act completed; #912 stopped its units until the fixes were in", "SAGE #911 title; #912, #914 bodies", "cutover-registration"],
+              ["2026-12-03 02:01 to 05:46", "thor-being, the first cut over (#834); each later machine gets its own row on its own cutover date", "The being runs under its own OS account: new uid, hestia’s law read from a published copy outside the operator’s home (#912), the model server its unit names (#911), a flashnext model config with a 32,768-token window where the 8,192 floor had stopped explore at preflight (#912), and hestia’s endpoint (#914). On 12-03 every act refused, first gate.unreachable, then gate.degraded, and #912 stopped its units until the fixes were in. Updated 2026-12-05: instance moved to its own home 12-02 without a grant for it, so memory reads and writes were refused mrh.path for two days, unwitnessed (#940); first request_run allowed by law, handoff failed with no seat conversation configured (#941); first narrowed grant 12-05 (#952); an end-to-end governed act is not stated upstream", "SAGE #911 title; #912, #914, #940, #941, #952 bodies", "cutover-registration"],
               ["2026-12-03 17:31", "sprout-being, the second cut over (#834)", "The being runs under its own OS account, sage-01 (uid 3000): the instance moved to that account’s home with a link at the old path, and its daemon, seat runner, membot, heartbeat timer and beats run under it; hestia, a system unit since 03:58 that day, answers it with a published law copy. Two outages. The first beat timed out (17:31 to 17:56): the daemon and the beat asked the model server for different windows (16,384 and 24,576 tokens), so the model reloaded on every switch; 24,576 was set at 17:58 in the account’s service manager at runtime, which a restart of that manager loses (durable fix #924/#928, merged 2026-12-04; its deploy on Sprout is not recorded). And the being was refused reads of its own home until the operator granted a standing scope at 22:34, because the seat’s wrapper asserted the grant had moved without moving it. Beats completed after 17:56. Upstream calls this the first real cutover; Thor’s units started earlier that day and completed no act", "SAGE #834 comments, 2026-12-03 18:13 and 23:48 UTC; #924, #928", "cutover-registration"]
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
