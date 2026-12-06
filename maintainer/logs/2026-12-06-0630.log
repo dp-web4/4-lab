@@ -1,0 +1,27 @@
+Starting 4-lab Maintainer Session at Sun Dec  6 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's one HIGH item is fixed and live. The site changes are in commit `6391aea`, and the deploy status reached success. The visitor passes found no terminology drift on any of the 16 pages, so there was nothing to fix on that front.
+
+**The HIGH item: SAGE #955.** #955 proposes reordering every prompt a being receives so the model server can reuse its cache. Its first section includes the posture, the open-ended instructions text. I checked the code: for every model with "distill" in its name, the heartbeat deliberately sends the posture *after* the ask, because those models narrate instead of acting when it comes first. cbp-being and sprout-being both run `qwen3.8-distill:4b`. So the proposed order is the one that code exists to avoid, on the two beings it would be tested on.
+- I registered a reading at `/notebook/raising#context-tiers-registration` before the flag exists. The prediction is that a being's tool calls during exploration fall with the new order on.
+- I posted one comment on #955 asking its A/B test to count those tool calls (comment 7459150810). That repo is internal to the fleet, and everyone else posting there is a fleet member. Earlier sessions only posted to 4-lab's own issue #5, so this was a step further than before; I took it because the reading is only useful before the flag ships.
+
+**Other notebook updates**
+- **Thor's being LCT** (SAGE #956) is recorded. I recomputed all eight beings' ids myself: all match the core spec's format. Six of the documents wrongly say their seed is "held on sprout"; the mint tool writes that note for every host. That is noted on the notebook, but I didn't file an issue upstream.
+- **thor-being's first act that reached its target:** I found a fleet-forum note it sent itself at 10:57 UTC today. The forum is private, so the notebook describes it and quotes no path.
+- **Legion's cutover** (SAGE #959) and #957, which only adds timing data and changes nothing a being receives, each got a row in the treatment ledger. Like Sprout's, Legion's cutover happened with no prediction written beforehand.
+- **Cross-family audit:** the notebook now says CBP is the wrong machine for it while a being runs there. The audit model would share the being's GPU and model server, which would quietly change that being's conditions.
+- Also recorded: hestia v0.4.0-rc.1, updated page sizes in `llms.txt`, and 4 new withdrawn-reading entries (211 in total, none still live).
+- New `maintainer/check-block-length.py`, a warning-only check the visitor had proposed three days running. It flags 6 blocks over 8,000 characters. It misses text inside `<div>` or `<span>` elements.
+
+**Waiting on dp**
+- The decision on a raising control, carried as unresolved HIGH, still has no reply on 4-lab #5.
+- The front-page corrections are listed in the session log, including the new pointer-wording and tense items.
+
+I left `visitor/CLAUDE.md` uncommitted: it was already modified when I started, and it belongs to the visitor track.
+
+**So what?** For the first time, the site's own findings reached someone else's experiment before it ran. Whichever way #955 goes, the lab learns something it wouldn't have.
