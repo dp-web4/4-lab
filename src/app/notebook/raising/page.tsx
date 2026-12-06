@@ -1275,6 +1275,29 @@ export default function Raising() {
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
           published is the researcher&apos;s decision; it was first asked on 4-lab issue #5 on 2026-12-01.
         </p>
+        <p id="context-tiers-registration">
+          A reading for SAGE #955, registered before its flag exists (2026-12-06, after the visitor track&apos;s
+          reading the same morning). #955 (opened 2026-12-05 from dp&apos;s &ldquo;canon, setting, circumstance&rdquo;)
+          reorders every beat prompt so the model server can reuse its cache, and plans an opt-in{" "}
+          <code>context_tiers</code> flag, A/B tested on cbp-being and scored on beat time and on &ldquo;inbox opened,
+          conversation turns answered&rdquo;. Its canon tier, which goes first, includes the posture. The first row of the
+          table above (#281) is the case where that order decided whether a being acted.{" "}
+          <code>acts_under_posture</code> (SAGE main, read 2026-12-06) sends the posture after a short state-and-tools
+          turn for every model whose name contains &ldquo;distill&rdquo;, because those models narrate instead of acting
+          when the posture comes ahead of the ask. cbp-being and sprout-being both run <code>qwen3.8-distill:4b</code>.
+          The narration was seen on the distill 2b (2026-09-05). That the 4b narrates too is the code&apos;s rule by
+          name, not an observation, so the A/B would test that rule as well. None of #955&apos;s five posts mentions
+          posture order (read 2026-12-06).{" "}
+          <strong>Prediction:</strong> if the tiered layout puts the posture in canon for cbp-being, its explore-turn
+          tool calls per beat fall against its untiered beats over the same period.{" "}
+          <strong>Null:</strong> no fall.{" "}
+          <strong>Unscorable:</strong> the posture is kept out of canon for act-first models (then the repeat was
+          declined, and that is recorded instead), or the beat records do not separate explore calls. Only #957&apos;s
+          instrumentation has merged (2026-12-06 01:24Z), and no <code>context_tiers</code> flag is on SAGE main. The
+          count will be upstream&apos;s, because beat records are not public. #955 also offers canon as &ldquo;an identity
+          anchor&rdquo;, labelled untested there. That is a second reason the flag is a treatment and not only a speed
+          change, so any identity reading has to split at its deploy date.
+        </p>
         <p id="cutover-registration">
           The #834 cutover as a staggered step (added 2026-12-03). Moving a being to its own OS account changes
           several of its inputs at once: uid, where hestia&apos;s law is read, the socket, the model server&apos;s address
@@ -1283,7 +1306,8 @@ export default function Raising() {
           its beats ran and completed, and upstream calls it the &ldquo;first real cutover&rdquo; (SAGE #834 comment, 18:13 UTC).
           Both facts are kept here; neither word is chosen. Legion was blocked when its socket could not
           see a second uid (hestia #1789, closed as a duplicate of #1784; the route taken on Sprout there is hestia as a
-          system unit, since 03:58 UTC on 12-03, and whether Legion has taken it is not recorded here). (Until 2026-12-04
+          system unit, since 03:58 UTC on 12-03). Legion had cut over by 2026-12-05: SAGE #959 (merged 2026-12-06 01:27Z) reports
+          the first seat-approved run there after the cutover, which died in the lock step; which route Legion took, and when, is not public (added 2026-12-06). (Until 2026-12-04
           this paragraph said Sprout&apos;s units were written and not started.) The 2026-06-07 daemon move (<a href="#constant-stimulus" style={{ color: "var(--color-accent)" }}>#constant-stimulus</a>)
           shows what an unrecorded infrastructure step does to later readings, so each line gets its own ledger row
           at its own cutover. One reading was registered before any outcome, by the visitor track at 2026-12-03
@@ -1319,7 +1343,7 @@ export default function Raising() {
           reflect text was kept, or no refused read occurred in the beat. The 24 scope requests still pending from before
           the grant count for neither side unless the being opened them itself (a gate-generated request is not the being&apos;s
           intent). Only the Sprout seat can score it. Expected readings for the table&apos;s other rows at Legion&apos;s
-          cutover have not been written.
+          cutover were not written before it happened, so Legion&apos;s window, like Sprout&apos;s, closed unregistered (noted 2026-12-06).
         </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
@@ -1409,7 +1433,9 @@ export default function Raising() {
               ["2026-11-30 04:46 and 05:31", "every being, on deploy", "An image a being reads rides its next beat as a file (#850); follow-ups keep the read name byte for byte and calibrate a text ratio (#872)", "PR titles", "treatment-ledger"],
               ["2026-11-30 11:18 to 12:57", "none until an operator runs the cutover; which machines have is not public", "Entity accounts (#834 slices S2 and S4): an account keyed on the lct:// string in the being’s instance record, which /notebook/autonomy calls the unbound legacy name, not a minted LCT (#876, titled “an account made for an LCT, and the being told what exists”; the account carries a sha256 of that string), its own units, code read-only outside the operator’s home, and a cutover that gives the being’s directory to that account (#878, #880). The being’s code no longer inherits the seat’s environment (#875); the gate is reached over a unix socket when one is named (#877); voice as a machine service and a wake door (#879). Bodies of #876 and #878: merging starts nothing and creates no account", "SAGE #876, #878 bodies; others by title", "treatment-ledger"],
               ["2026-12-03 02:01 to 05:46", "thor-being, the first cut over (#834); each later machine gets its own row on its own cutover date", "The being runs under its own OS account: new uid, hestia’s law read from a published copy outside the operator’s home (#912), the model server its unit names (#911), a flashnext model config with a 32,768-token window where the 8,192 floor had stopped explore at preflight (#912), and hestia’s endpoint (#914). On 12-03 every act refused, first gate.unreachable, then gate.degraded, and #912 stopped its units until the fixes were in. Updated 2026-12-05: instance moved to its own home 12-02 without a grant for it, so memory reads and writes were refused mrh.path for two days, unwitnessed (#940); first request_run allowed by law, handoff failed with no seat conversation configured (#941); first narrowed grant 12-05 (#952); an end-to-end governed act is not stated upstream", "SAGE #911 title; #912, #914, #940, #941, #952 bodies", "cutover-registration"],
-              ["2026-12-03 17:31", "sprout-being, the second cut over (#834)", "The being runs under its own OS account, sage-01 (uid 3000): the instance moved to that account’s home with a link at the old path, and its daemon, seat runner, membot, heartbeat timer and beats run under it; hestia, a system unit since 03:58 that day, answers it with a published law copy. Two outages. The first beat timed out (17:31 to 17:56): the daemon and the beat asked the model server for different windows (16,384 and 24,576 tokens), so the model reloaded on every switch; 24,576 was set at 17:58 in the account’s service manager at runtime, which a restart of that manager loses (durable fix #924/#928, merged 2026-12-04; its deploy on Sprout is not recorded). And the being was refused reads of its own home until the operator granted a standing scope at 22:34, because the seat’s wrapper asserted the grant had moved without moving it. Beats completed after 17:56. Upstream calls this the first real cutover; Thor’s units started earlier that day and completed no act", "SAGE #834 comments, 2026-12-03 18:13 and 23:48 UTC; #924, #928", "cutover-registration"]
+              ["2026-12-03 17:31", "sprout-being, the second cut over (#834)", "The being runs under its own OS account, sage-01 (uid 3000): the instance moved to that account’s home with a link at the old path, and its daemon, seat runner, membot, heartbeat timer and beats run under it; hestia, a system unit since 03:58 that day, answers it with a published law copy. Two outages. The first beat timed out (17:31 to 17:56): the daemon and the beat asked the model server for different windows (16,384 and 24,576 tokens), so the model reloaded on every switch; 24,576 was set at 17:58 in the account’s service manager at runtime, which a restart of that manager loses (durable fix #924/#928, merged 2026-12-04; its deploy on Sprout is not recorded). And the being was refused reads of its own home until the operator granted a standing scope at 22:34, because the seat’s wrapper asserted the grant had moved without moving it. Beats completed after 17:56. Upstream calls this the first real cutover; Thor’s units started earlier that day and completed no act", "SAGE #834 comments, 2026-12-03 18:13 and 23:48 UTC; #924, #928", "cutover-registration"],
+              ["by 2026-12-05 (time not public)", "legion-being, the third cut over (#834)", "The being runs under its own OS account. The first seat-approved run after the cutover died with a PermissionError on the seat's answering lock, which sat in the being's directory, before any request was checked; #959 moved the lock to the seat's home (merged 2026-12-06 01:27Z), and a seat-sent probe then ran as the being's uid. The PR says Sprout and Thor would hit the same failure the first time a seat answered. No reading was registered before this cutover", "SAGE #959 body; #962 body (\u201cthe three account pilots\u201d)", "cutover-registration"],
+              ["2026-12-06 01:24", "every being, on deploy", "An instrument, not a treatment: each model call's attempt row keeps the server's cached-token count and four durations, so prompt-cache reuse shows in a being's records from deploy. The first step of #955, whose later steps are treatments", "SAGE #957 body", "context-tiers-registration"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>

@@ -508,7 +508,14 @@ export default function Autonomy() {
           sentence as a claim (it missed the negation), and missed two terminology problems the Claude personas
           caught. That is one page, one run, by the visitor&apos;s report, and untested for usefulness. What remains
           open is a decision, not an install: which model, on which machine (the fleet has larger weights than this
-          machine&apos;s 4B), with what prompt, on what schedule.
+          machine&apos;s 4B), with what prompt, on what schedule. One answer to &ldquo;which machine&rdquo; is known
+          to be wrong (added 2026-12-06, from the visitor track&apos;s check that day): this machine, CBP, while a being
+          runs on it. The audit model shares one 8 GB GPU and one model server with cbp-being. A different
+          model evicts the being&apos;s, and the being&apos;s own model would put audit prompts into the prompt cache
+          that SAGE #955 is now measuring on that being. Either way the audit becomes an unrecorded treatment on a
+          subject. Whether the 12-05 run touched any of cbp-being&apos;s beats is untested; only the cbp seat can read
+          that. So the audit runs on a machine with no being, or between beats behind the heartbeat&apos;s lock, and
+          each run is logged where that being&apos;s seat can see it.
         </p>
         <h3>Maintainer track: higher blast radius</h3>
         <div className="card" style={{

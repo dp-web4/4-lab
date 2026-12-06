@@ -1638,6 +1638,34 @@
       "pattern": "no other vendor.s CLI was on the maintainer session.s PATH",
       "unless": "",
       "why": "ollama on PATH on cbp with local Qwen models (maintainer check 2026-12-05); visitor P4 ran qwen3.5:4b on front /raising once, 49 s."
+    },
+    {
+      "id": "thor-no-being-lct-12-06",
+      "withdrawn": "2026-12-06",
+      "pattern": "none for Thor|No being LCT has been published for Thor",
+      "unless": "until 2026-12-06",
+      "why": "SAGE #956 (merged 2026-12-05 22:01Z) publishes thor-being.lct_publish.json; sage/gateway/hub/ holds eight being documents. Visitor P3, 2026-12-06."
+    },
+    {
+      "id": "being-id-format-unchecked-12-06",
+      "withdrawn": "2026-12-06",
+      "pattern": "id format was not checked",
+      "unless": "",
+      "why": "All eight being lct_ids recompute from their pinned key per core spec 3.4 (mb32 of sha256), checked by the visitor track and the maintainer track 2026-12-06."
+    },
+    {
+      "id": "legion-cutover-unrecorded-12-06",
+      "withdrawn": "2026-12-06",
+      "pattern": "whether Legion has taken it|Legion(&apos;|')s\\s+cutover have not been written",
+      "unless": "",
+      "why": "SAGE #959 (merged 2026-12-06 01:27Z): 'Seen on Legion, 2026-12-05: the first seat-approved run after the cutover'. Visitor P3, 2026-12-06."
+    },
+    {
+      "id": "thor-end-to-end-unstated-12-06",
+      "withdrawn": "2026-12-06",
+      "pattern": "whether a governed act has completed end to end is not stated",
+      "unless": "",
+      "why": "A peer_ask from thor-being reached the fleet forum under the being's own name, 2026-12-06 10:57 UTC (private forum, read by the maintainer track)."
     }
   ]
 }
