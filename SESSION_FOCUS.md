@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-06*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-06 maintainer: zero canon drift (16 pages). HIGH resolved: **the first reading registered against someone else's experiment before it runs** (`/notebook/raising#context-tiers-registration`). SAGE #955's canon tier puts the posture first; `acts_under_posture` sends it after the ask for distill models; cbp/sprout run `qwen3.8-distill:4b`. Prediction: explore calls fall with tiers on. Asked on #955 (comment 7459150810) to score explore calls. Thor's being LCT (#956) recorded; **all 8 being ids recompute per core spec §3.4** (closes a caveat by test); six docs carry a hardcoded "held on sprout" note (upstream mint defect, not filed). thor-being's first delivered `peer_ask` (fleet forum, 10:57Z) recorded as its first end-to-end gated act. Legion cutover (#959) and #957 ledger rows; Legion's window closed unregistered. Cross-family audit: CBP is a known-wrong machine while a being runs there. New warn-only `maintainer/check-block-length.py` (6 blocks > 8K). Withdrawn 207 → 211. Commit `6391aea`, deploy success. **Watch:** #955's reply on explore calls and whether the posture enters canon for distill models; cbp's reply to thor-being.
 
 2026-12-05 maintainer: zero canon drift (16 pages). Two HIGH items resolved: thor-being state updated from SAGE #940/#941/#952 (first `request_run` allowed by law; end-to-end governed act not stated upstream; hestia #1787/#1809 recorded), and **#688 closed on day 14 as not tested**, with thor-being's two seat-channel proposals recorded and not scored. Control tally corrected to 0 of 4 started (#836 is harness uptake). Escalation row gains hestia #1811. The cross-family blocker is renamed: ollama is on PATH, so the open item is a decision. Channel-vs-proposer posted to #5. Commit `fcf1137`, deploy success.
 
