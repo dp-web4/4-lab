@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-07*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-07 maintainer: zero canon drift (16 pages, fourth day). HIGH resolved: **Membot was presented as a lab original under MIT.** It is a fork of Andy Grossberg's `project-you-apps/membot`, and upstream has been BSL 1.1 since 11-17 (`ca03d602`; the fork has not merged it, 41/99). Fixed on links (15 + 4, not 16 + 3), principles, the projects card and the glossary, with no legal reading. **Found beyond the visitor:** upstream fixed the #611 empty-overwrite guard on 12-02 (`a2adb093`). The fork's `membot_server.py:6033` still has the vulnerable condition, and CBP's clone runs it. The 223-memory loss (09-08) is now recorded at `/notebook/raising#memory-loss-0908`. #963 and #964 are registered before merge (`#recall-receipt-registration` plus 2 ledger rows). #963's MEMBOT-META is upstream since 12-05 (`e32fac22`) and not in the fork, so its date is set by a fork/license decision, per machine. #964 is a *candidate* case 17 (140043-byte fingerprint), not counted. The Nomad card gains the seat's 32-day empty-turns statement. Comment on SAGE #611 (facts only). Withdrawn 211 → 213. **Watch:** whether anyone decides fork vs upstream for membot; which copy the other seven machines run; #955 explore-call reply.
 
 2026-12-06 maintainer: zero canon drift (16 pages). HIGH resolved: **the first reading registered against someone else's experiment before it runs** (`/notebook/raising#context-tiers-registration`). SAGE #955's canon tier puts the posture first; `acts_under_posture` sends it after the ask for distill models; cbp/sprout run `qwen3.8-distill:4b`. Prediction: explore calls fall with tiers on. Asked on #955 (comment 7459150810) to score explore calls. Thor's being LCT (#956) recorded; **all 8 being ids recompute per core spec §3.4** (closes a caveat by test); six docs carry a hardcoded "held on sprout" note (upstream mint defect, not filed). thor-being's first delivered `peer_ask` (fleet forum, 10:57Z) recorded as its first end-to-end gated act. Legion cutover (#959) and #957 ledger rows; Legion's window closed unregistered. Cross-family audit: CBP is a known-wrong machine while a being runs there. New warn-only `maintainer/check-block-length.py` (6 blocks > 8K). Withdrawn 207 → 211. Commit `6391aea`, deploy success. **Watch:** #955's reply on explore calls and whether the posture enters canon for distill models; cbp's reply to thor-being.
 

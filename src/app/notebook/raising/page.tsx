@@ -648,7 +648,22 @@ export default function Raising() {
             This is the observation the sections below read as a null. The port observation is internal
             and not yet a finding, and the one identity metric separates lines but finds nothing that
             accumulates (see{" "}
-            <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>the deflationary alternative</Link>).
+            <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>the deflationary alternative</Link>).{" "}
+            <span id="memory-loss-0908">One known break in the record itself:</span> on 2026-09-08 legion-being&apos;s
+            long-term memory cartridge (223 memories) was overwritten by an empty session, and the save
+            reported success (&ldquo;Saved &apos;x&apos;: 0 memories&rdquo;). Source: SAGE #611 (filed
+            2026-10-31, still open, reproduced offline on McNugget; the empty-manifest fingerprint
+            5feceb66ffc86f38 is in SAGE&apos;s test fixture). SAGE #610 (merged 2026-10-31) counts a
+            remember as saved only on a receipt with N &gt; 0, which detects an empty overwrite but cannot
+            prevent one. The guard belongs in membot, a fork of an outside author&apos;s project (see{" "}
+            <Link href="/notebook/projects" style={{ color: "var(--color-accent)" }}>the Membot card</Link>).
+            Upstream membot fixed it on 2026-12-02 (commit a2adb093, &ldquo;save_cartridge: a destination name is
+            not a reason to write&rdquo;), after its 2026-11-17 license change. The dp-web4 fork has not taken the fix:
+            at its main, 393ab3b, <code>save_cartridge</code> still refuses only when nothing is mounted <em>and</em> no
+            name is given, the condition #611 describes, and CBP&apos;s clone sits on that commit (checked
+            2026-12-07).
+            Nobody has counted whether any other being lost memories this way. Recorded 2026-12-07; before
+            then this notebook did not mention the loss.
           </li>
           <li>
             <strong>&ldquo;Small beings act when given a concrete question and drift into passivity when given an open invitation.&rdquo;</strong>{" "}
@@ -1298,6 +1313,31 @@ export default function Raising() {
           anchor&rdquo;, labelled untested there. That is a second reason the flag is a treatment and not only a speed
           change, so any identity reading has to split at its deploy date.
         </p>
+        <p id="recall-receipt-registration">
+          Two more treatments, registered before either merges (2026-12-07; both open on SAGE main that day).{" "}
+          <strong>SAGE #964</strong> (opened 2026-12-06) stops a <code>request_run</code> receipt from attaching a
+          settled entry about a different script. The case behind it, cbp-being&apos;s beat of 2026-12-06 10:20Z, is a
+          candidate seventeenth case for the{" "}
+          <Link href="#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>self-report class</Link>, not yet
+          counted into the sixteen: the being wrote that a plot file of &ldquo;140043 bytes&rdquo; existed, and 140043 is the
+          byte count the attached entry gave for the other file; no such file existed and the real run had exited 1.
+          That fingerprint supports, for one beat, the reading that the being reported what it was shown. The support is
+          partial: the accuracy figure it also gave (~93.5%) does not trace to the attached entry.{" "}
+          <strong>Prediction:</strong> after #964 deploys, wrong-file attachments go to zero by construction, so the
+          test is whether cbp-being&apos;s success claims that contradict a run&apos;s exit code fall against its beats before
+          deploy (the shown-context reading) or persist with figures that trace to nothing it was shown.{" "}
+          <strong>Unscorable:</strong> nobody counts them, since the beat records are not public.{" "}
+          <strong>SAGE #963</strong> (opened 2026-12-06) changes a being&apos;s <code>recall</code> text: when membot
+          sends a machine-readable coverage line, the being sees &ldquo;From long-term memory (N memories
+          searched):&rdquo; or a &ldquo;NOT searched&rdquo; reason in its place, and is inert without that line. The PR
+          said the membot side was not yet upstream; upstream membot&apos;s history has the line from commit e32fac22
+          (dated 2026-12-05 21:20Z). The dp-web4 fork does not have it, and that fork is what the public setup script
+          installs and what CBP&apos;s clone runs. So this treatment reaches a being only when its machine runs upstream
+          code, released since 2026-11-17 under a different license (the{" "}
+          <Link href="/notebook/projects" style={{ color: "var(--color-accent)" }}>Membot card</Link>). Its date is set by a
+          decision about another repository and its license, not by #963&apos;s merge; any recall-related reading splits at
+          the date the line first reaches each being, which is per machine.
+        </p>
         <p id="cutover-registration">
           The #834 cutover as a staggered step (added 2026-12-03). Moving a being to its own OS account changes
           several of its inputs at once: uid, where hestia&apos;s law is read, the socket, the model server&apos;s address
@@ -1436,6 +1476,8 @@ export default function Raising() {
               ["2026-12-03 17:31", "sprout-being, the second cut over (#834)", "The being runs under its own OS account, sage-01 (uid 3000): the instance moved to that account’s home with a link at the old path, and its daemon, seat runner, membot, heartbeat timer and beats run under it; hestia, a system unit since 03:58 that day, answers it with a published law copy. Two outages. The first beat timed out (17:31 to 17:56): the daemon and the beat asked the model server for different windows (16,384 and 24,576 tokens), so the model reloaded on every switch; 24,576 was set at 17:58 in the account’s service manager at runtime, which a restart of that manager loses (durable fix #924/#928, merged 2026-12-04; its deploy on Sprout is not recorded). And the being was refused reads of its own home until the operator granted a standing scope at 22:34, because the seat’s wrapper asserted the grant had moved without moving it. Beats completed after 17:56. Upstream calls this the first real cutover; Thor’s units started earlier that day and completed no act", "SAGE #834 comments, 2026-12-03 18:13 and 23:48 UTC; #924, #928", "cutover-registration"],
               ["by 2026-12-05 (time not public)", "legion-being, the third cut over (#834)", "The being runs under its own OS account. The first seat-approved run after the cutover died with a PermissionError on the seat's answering lock, which sat in the being's directory, before any request was checked; #959 moved the lock to the seat's home (merged 2026-12-06 01:27Z), and a seat-sent probe then ran as the being's uid. The PR says Sprout and Thor would hit the same failure the first time a seat answered. No reading was registered before this cutover", "SAGE #959 body; #962 body (\u201cthe three account pilots\u201d)", "cutover-registration"],
               ["2026-12-06 01:24", "every being, on deploy", "An instrument, not a treatment: each model call's attempt row keeps the server's cached-token count and four durations, so prompt-cache reuse shows in a being's records from deploy. The first step of #955, whose later steps are treatments", "SAGE #957 body", "context-tiers-registration"],
+              ["pending (open 2026-12-07)", "every being that calls request_run", "Treatment: a run receipt no longer attaches a settled entry about a different script (#964). Registered before merge", "SAGE #964 body", "recall-receipt-registration"],
+              ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>

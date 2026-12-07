@@ -26,7 +26,7 @@ export default function Principles() {
           Until 2026-09-18 this sentence said the code was MIT-0 without qualification, which was
           wrong in the direction that matters to anyone acting on it: the main repos
           (SAGE, web4, hestia, 4-hub, 4-life) are AGPL-3.0 &mdash; copyleft, not
-          public-domain-equivalent &mdash; while snarc and membot are MIT and ACT&apos;s (Agentic Context Tool) own
+          public-domain-equivalent &mdash; while snarc is MIT; membot is a fork of Andy Grossberg&apos;s project-you-apps/membot, whose fork carries MIT but whose upstream has been Business Source License 1.1 since 2026-11-17 (commit ca03d602, not merged into the fork as of 2026-12-07; no legal reading is made here; until 2026-12-07 this sentence called membot MIT without qualification); and ACT&apos;s (Agentic Context Tool) own
           LICENSE file reads Apache-2.0 against AGPL-3.0 in its own repo-index.yaml and AGPL-3.0-or-later in its CITATION.cff (checked 2026-10-27; unresolved upstream).
           Check each repo&apos;s LICENSE file before forking; {" "}
           <Link href="/notebook/links" style={{ color: "var(--color-accent)" }}>/notebook/links</Link>{" "}

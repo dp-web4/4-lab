@@ -51,7 +51,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4"
             title="dp-web4 (GitHub account)"
-            description="The account itself, and the only complete list: 24 public original repos and 37 public forks (GitHub API, 2026-11-18). The list below is a selection: 16 of the public originals and 3 of the forks are annotated here, plus one private repo's public description."
+            description="The account itself, and the only complete list: 24 public original repos and 37 public forks (GitHub API, 2026-11-18). The list below is a selection: 15 of the public originals and 4 of the forks are annotated here (each fork marked; fork flags rechecked against the GitHub API, 2026-12-07), plus one private repo's public description."
           />
           <ExternalLink
             href="https://github.com/dp-web4/web4"
@@ -96,7 +96,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4/claude-flow"
             title="Claude Flow (fork)"
-            description="Web4 governance WASM (WebAssembly) plugin for Claude Flow"
+            description="Web4 governance WASM (WebAssembly) plugin for Claude Flow. The fork&apos;s parent now resolves to ruvnet/ruflo: upstream renamed, the fork is unchanged (GitHub API, 2026-12-07)"
           />
           <ExternalLink
             href="https://github.com/dp-web4/claude-code"
@@ -120,8 +120,8 @@ export default function Links() {
           />
           <ExternalLink
             href="https://github.com/dp-web4/membot"
-            title="Membot"
-            description="Brain cartridge server — embedding-based semantic memory with swappable cartridges"
+            title="Membot (fork)"
+            description="Brain cartridge server — embedding-based semantic memory with swappable cartridges. A fork of project-you-apps/membot, Andy Grossberg's project (Waving Cat Learning Systems / Project You, created 2026-02-08; this fork 2026-02-28), credited in ARC-SAGE's CONTRIBUTORS.md as memory architecture lead. License, dated and split: this fork's LICENSE reads MIT; upstream relicensed to Business Source License 1.1 on 2026-11-17 (commit ca03d602; Additional Use Grant: None; Change Date 2030-11-17, then MIT). The fork has not merged that commit (41 ahead, 99 behind, checked 2026-12-07). No legal reading is made here. Until 2026-12-07 this entry was unlabelled and the count above said 16 originals and 3 forks"
           />
           <ExternalLink
             href="https://github.com/dp-web4/hestia"

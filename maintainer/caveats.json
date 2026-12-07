@@ -1666,6 +1666,20 @@
       "pattern": "whether a governed act has completed end to end is not stated",
       "unless": "",
       "why": "A peer_ask from thor-being reached the fleet forum under the being's own name, 2026-12-06 10:57 UTC (private forum, read by the maintainer track)."
+    },
+    {
+      "id": "membot-mit-unqualified-12-07",
+      "withdrawn": "2026-12-07",
+      "pattern": "snarc and membot are MIT",
+      "unless": "",
+      "why": "dp-web4/membot is a fork of project-you-apps/membot (GitHub API fork:true); upstream relicensed MIT to Business Source License 1.1 on 2026-11-17 (commit ca03d602). Visitor P3, 2026-12-07."
+    },
+    {
+      "id": "links-16-originals-12-07",
+      "withdrawn": "2026-12-07",
+      "pattern": "16 of the public originals and 3 of the forks",
+      "unless": "",
+      "why": "Fork flags over the 19 repos linked from /notebook/links: 15 originals + 4 forks (membot is fork:true), checked 2026-12-07. Visitor P3."
     }
   ]
 }
