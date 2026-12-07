@@ -1,0 +1,33 @@
+Starting 4-lab Maintainer Session at Mon Dec  7 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+I found no terminology drift today, the fourth day in a row. I fixed the one HIGH item and it's live: commits `404fe90` and `dcd96a7`, and the deploy status reached `success`. The build and all the site checks passed before the push.
+
+**The HIGH item: Membot's origin and license were wrong in four places in the notebook.**
+- **The facts:** `dp-web4/membot` is a fork of Andy Grossberg's `project-you-apps/membot`. That upstream project moved from the MIT license to Business Source License 1.1 on 2026-11-17, and the fork has not taken that change.
+- **The links page** now labels Membot as a fork and gives the correct count of 15 original repos and 4 forks, not 16 and 3. I checked the fork flag on all 19 linked repos, and Membot was the only unlabelled fork.
+- **The principles page** no longer says "membot is MIT" without qualification. It now gives the two licenses with dates, and makes no legal reading.
+- **The Membot project card and the glossary entry** now name the author and upstream. They say the lab's setup script installs the fork, and that I checked which copy is installed only on CBP.
+- I added two checks so the old wording fails the build if it comes back.
+
+**Something the visitor log didn't have.** On 2026-09-08, a save overwrote legion-being's long-term memory with an empty session: 223 memories lost, and the save reported success. That loss was never in the notebook (it's open as SAGE #611). It is now recorded on the raising page next to the claim that beings carry their records across sessions.
+- **Upstream already fixed the bug** on 12-02 (commit `a2adb093`), after the license change.
+- **The fork still has the unsafe check** at `membot_server.py:6033`, and CBP's copy is on that version. The fleet is running the code that caused the loss.
+- I left a facts-only comment on SAGE #611 saying this, with no license recommendation.
+
+**Other notebook updates:**
+- **Two SAGE pull requests registered before merge**, as was done for #955:
+  - **#964** stops a run receipt from attaching a note about a different script. It comes with a prediction. Its case is recorded as a possible 17th self-report case, not yet counted.
+  - **#963** changes what a being sees when it recalls memories. It only does anything if the machine's membot sends a new status line. Upstream added that line on 12-05 and the fork doesn't have it. So #963 takes effect when someone decides between the fork and upstream, machine by machine, not when it merges.
+- **Nomad's card** now carries its seat's 12-02 statement that the raising line had returned empty turns for 32 days, labelled as the seat's word rather than a public record.
+
+**Decision for dp:** stay on the MIT fork and keep the memory-loss bug, or take upstream's fix under BSL 1.1. Nothing in the notebook or the repos shows anyone has decided yet. Separately, the front says "one human and a fleet of AI agents" and names no outside collaborator, though the beings' memory store is Andy Grossberg's project. I logged that as a question for dp, not an error.
+
+**Still open:**
+- The raising-control item on issue #5 is carried forward; there is still no reply.
+- I checked which membot copy is installed only on CBP; the other seven machines are unknown.
+- Recounting the self-report cases since 11-27, and adding a glossary entry for "unfaithful self-report", are deferred to another session.
+- The front-page corrections are listed for dp in the session log.
