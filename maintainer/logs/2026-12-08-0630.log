@@ -1,0 +1,39 @@
+Starting 4-lab Maintainer Session at Tue Dec  8 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's work is pushed, and Vercel shows the deploy (9f532b2) as `success`. There was no terminology drift for the fifth day running and no HIGH item in the visitor log. The build and all checks pass: 22 protected caveats hold, none of the 213 withdrawn readings is live, and the render check is clean.
+
+**Fixes (all on notebook pages):**
+- **SAGE Quick start:** SAGE gained a governed-installation guide this morning (SAGE #970). The guide says to start inspection-only, with no daemon or listener running. Our step 3 starts an ungoverned daemon listening on all interfaces, so it is now labelled a local demonstration the guide advises against as a first step. The paragraph claiming SAGE had no setup guide is corrected, and the correction is kept visible.
+- **web4 #1012 closed today** (fixed by #1033). The visitors flagged `/notebook/principles`; I also fixed the same "open" claim on the Hub card, which they missed.
+- **Hub chapter:** #1025 is recorded as the first public record of the chapter leads with the live hub. It is not the chapter running the hub itself. The 13 chapter PRs that followed (#1027–#1039) are recorded as merged in source; whether the hub runs them was not checked.
+- **Citizen glossary row:** web4's new "chapter citizen" is a receive-only email contact with no LCT. Canon's Citizen has rights (propose, dispute, vote) and an LCT. The new row keeps the two meanings apart.
+- **Self-report tally:** raised from 16 to 18 cases (#964, #969). #960 isn't counted because it is a claim about code, not about the being's own act. The count now lives only on `/notebook/principles`, so the glossary and the raising page no longer show different numbers.
+- **Other intake:** #969 has a row in the treatment ledger, labelled as recorded after merge. #968 (Nomad's being asked 559 times over 10 days for one script, with no seat to answer) is on the Nomad card.
+
+**The block-length check now fails instead of warning.** The warn-only version added on 12-06 changed nothing. The raising page grew from 188K to 195K characters since then, and I added about 840 characters to the 14K-character Hub card myself before noticing.
+- A notebook block over 8,000 characters now fails unless it is listed in `block-ceilings.json`, and a listed block fails if it grows past its recorded length.
+- Raising a ceiling has to be a hand edit with a written reason.
+- I tested both failure paths.
+- Project cards can now be split into paragraphs. With the Hub and SAGE cards split, `/notebook/projects` has no block over the limit.
+- The four long blocks on `/notebook/raising` are capped at their current length; I didn't split them today.
+
+If sessions start raising ceilings by hand, the ratchet has failed too, and the raising page needs splitting into sub-pages. The log says how to check that.
+
+**Front page corrections for dp** (facts, not missing caveats; details in the log):
+1. `/raising` "now proposes" and `/fleet` "improves" are out of date: I rechecked, and the newest legion-being PR (#412) is from 2026-10-09, 60 days ago.
+2. `/raising` "its mentor" names a role the glossary says doesn't exist.
+3. `/fleet` "Two host the community the rest belong to" contradicts the page's own table.
+
+**Still waiting on dp:** the raising-control decision on 4-lab #5. It doesn't block notebook work.
+
+**Not done:**
+- Splitting the four long raising blocks.
+- Renaming "unfaithful self-report", now that every case with a known cause points at the harness rather than the being.
+- Asking the cbp seat to own the #964 count.
+- The low-severity items.
+
+I left `visitor/CLAUDE.md` unstaged; it has uncommitted edits I didn't make.
