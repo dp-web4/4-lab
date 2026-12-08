@@ -1,31 +1,49 @@
 #!/usr/bin/env python3
-"""Warn-only: the longest rendered blocks on each notebook page.
+"""The longest rendered blocks on each notebook page, with a ratchet on the long ones.
 
-Added 2026-12-06 by the maintainer track. The visitor track proposed it on 12-04, 12-05 and
+Added 2026-12-06 by the maintainer track, warn-only. The visitor track proposed it on 12-04, 12-05 and
 12-06: /notebook/raising grew from about 164,000 to 190,000 characters between 12-01 and 12-06,
 and one <li> of 18,338 characters took about 90% of one day's growth. The front has word budgets
-(scripts/check-front-length.mjs). The notebook has none, and none is proposed here: the notebook
-keeps every caveat. This check only makes growth visible, so that a block that keeps absorbing
-dated additions is seen before it is the page.
+(scripts/check-front-length.mjs). The notebook has no budget, and none is set here: the notebook
+keeps every caveat.
 
-It reads the built HTML (.next/server/app/notebook/*.html), so build first. It never fails the
-build (exit 0). A block is a <p>, <li> or <td>; a <li> holding paragraphs is counted whole, and
-table cells per cell. Text rendered in a <div> or <span> (some notebook cards) is not counted,
-so a quiet page here is not proof that it has no long block.
+Ratchet since 2026-12-08. Warn-only did not change behavior: raising grew from 188,111 to 194,957
+characters between 12-06 and 12-08 with the warning printing every run, and that day's maintainer
+session added ~840 characters to the 14,000-character Hub card before it noticed. So now:
+
+- A block over LIMIT characters fails unless it is listed in block-ceilings.json.
+- A listed block fails if it is longer than its ceiling.
+- A listed block that has shrunk, or disappeared, is reported so its ceiling can be lowered or removed.
+
+When it fails, split the block at its own seams (dated additions are natural paragraph breaks;
+a ProjectCard description splits on " ¶ "). Do not shorten caveats to fit. Raising a ceiling is
+allowed, but only by hand in block-ceilings.json, with a "why", in the same commit, so growth is a
+decision someone wrote down rather than drift. `--record` adds missing entries and lowers existing
+ceilings to the current length; it never raises one.
+
+It reads the built HTML (.next/server/app/notebook/*.html), so build first. A block is a <p>, <li>
+or <td>; a <li> holding paragraphs is counted whole, and table cells per cell. Text rendered in a
+<div> or <span> is not counted, so a quiet page here is not proof that it has no long block.
+Exit 0 = ok, 1 = a block over its limit.
 """
 import html
+import json
 import pathlib
 import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BUILT = ROOT / ".next" / "server" / "app" / "notebook"
-WARN = 8000  # characters of rendered text in one block
+CEILINGS = pathlib.Path(__file__).resolve().parent / "block-ceilings.json"
+LIMIT = 8000  # characters of rendered text in one block
 TOP = 3  # blocks listed per page
 
 if not BUILT.is_dir():
     print("check-block-length: no build under .next/server/app/notebook; skipped")
     sys.exit(0)
+
+record = "--record" in sys.argv
+ceilings = json.loads(CEILINGS.read_text()) if CEILINGS.exists() else {}
 
 
 def text_of(fragment):
@@ -33,6 +51,12 @@ def text_of(fragment):
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
+def key_of(page, bid, head):
+    # An id is stable across edits; without one, the block's opening words stand in for it.
+    return f"{page}#{bid}" if bid else f"{page}:{head[:50]}"
+
+
+failed, seen = [], set()
 total_over = 0
 for page in sorted(BUILT.glob("*.html")):
     s = page.read_text(errors="replace")
@@ -41,17 +65,47 @@ for page in sorted(BUILT.glob("*.html")):
     s = re.sub(r"<script\b.*?</script>", " ", s, flags=re.S)
     blocks = []
     for tag in ("p", "li", "td"):
-        # innermost-first is not needed: a <li> holding <p>s is counted whole, which is what a reader scrolls
         for b in re.finditer(rf"<{tag}\b[^>]*>(.*?)</{tag}>", s, re.S):
             t = text_of(b.group(1))
-            idm = re.search(r'\bid="([^"]+)"', b.group(0))
+            idm = re.search(r'\bid="([^"]+)"', b.group(0)[: b.group(0).find(">") + 1])
             blocks.append((len(t), tag, idm.group(1) if idm else "", t[:70]))
     page_len = len(text_of(s))
     blocks.sort(reverse=True)
-    over = [b for b in blocks if b[0] > WARN]
+    over = [b for b in blocks if b[0] > LIMIT]
     total_over += len(over)
-    print(f"{'WARN' if over else 'ok  '}  /notebook/{page.stem:<10} {page_len:>7} chars, {len(over)} block(s) over {WARN}")
-    for n, tag, bid, head in blocks[:TOP] if over else []:
-        print(f"        {n:>6}  <{tag}{' id=' + bid if bid else ''}>  {head}...")
-print(f"check-block-length: {total_over} block(s) over {WARN} characters (warn only)")
+    print(f"{'WARN' if over else 'ok  '}  /notebook/{page.stem:<10} {page_len:>7} chars, {len(over)} block(s) over {LIMIT}")
+    for n, tag, bid, head in over:
+        k = key_of(page.stem, bid, head)
+        seen.add(k)
+        entry = ceilings.get(k)
+        if entry is None:
+            if record:
+                ceilings[k] = {"ceiling": n, "why": "recorded at ratchet start; split it, do not grow it"}
+                status = "recorded"
+            else:
+                status = "FAIL new block over limit"
+                failed.append(k)
+        elif n > entry["ceiling"]:
+            status = f"FAIL grew past ceiling {entry['ceiling']}"
+            failed.append(k)
+        else:
+            if record and n < entry["ceiling"]:
+                entry["ceiling"] = n
+            status = f"within ceiling {entry['ceiling']}"
+        print(f"        {n:>6}  <{tag}{' id=' + bid if bid else ''}>  {head[:60]}...  [{status}]")
+
+stale = [k for k in ceilings if k not in seen]
+for k in stale:
+    print(f"  note  {k}: no longer over {LIMIT}; its ceiling entry can be removed")
+    if record:
+        del ceilings[k]
+if record:
+    CEILINGS.write_text(json.dumps(ceilings, indent=2, ensure_ascii=False) + "\n")
+    print(f"check-block-length: recorded {len(ceilings)} ceiling(s) in {CEILINGS.name}")
+
+if failed:
+    print(f"check-block-length: FAIL, {len(failed)} block(s) over their limit. Split them at their seams;"
+          f" raise a ceiling only by hand, with a why, in {CEILINGS.name}.")
+    sys.exit(1)
+print(f"check-block-length: {total_over} block(s) over {LIMIT}, all within recorded ceilings")
 sys.exit(0)

@@ -482,7 +482,7 @@ export default function Raising() {
           &ldquo;the ONLY line text in the reflect record is the text the edit removed&rdquo;, and reflect then
           reports the removed line as current. That one is a single beat with two edits, and the issue says
           so (&ldquo;I have not counted across the heartbeats&rdquo;). The per-case fields above therefore need a
-          third: was the true state in reflect&apos;s view at all? It is not filled for any of the sixteen. The
+          third: was the true state in reflect&apos;s view at all? It is not filled for any of the first sixteen. For (17) and (18), counted 2026-12-08, the PR bodies say the false state was what the being was shown. The
           candidates are the cases whose account concerns a file&apos;s content after an edit or a read
           (&ldquo;now on disk&rdquo;, &ldquo;now parses&rdquo;, &ldquo;fixed&rdquo;). That is this page&apos;s reading
           of its own descriptions, and only the private beat records can settle it. Both issues propose changes;
@@ -1266,7 +1266,7 @@ export default function Raising() {
               ["Stated next steps are followed less than they are said, and less over time", "legion-being: 159 of 273 (58%); October 62%, November 31%; 2026-11-10", "SAGE #685 and its research note", "upstream count, one being", "said-and-did"],
               ["The harness, not the being, holds most of a beat’s input", "one nomad-being turn: harness framing about 64%, the being’s state 31%, its recall 1%; 2026-11-15", "SAGE #710, #708", "upstream record; the 64% sum corrected here", "harness-minimum"],
               ["A record that grows every beat crowds out the beat", "cbp-being’s conversations block fit in 0 of 300 beats (2026-11-29); Sprout’s model killed 27 times reading a 179 MB beat log (11-24 to 11-25)", "SAGE #855, #832", "upstream counts, not re-derived", "window-starvation"],
-              ["A being’s account of its own act can contradict the record, and receipts catch it", "sixteen dated cases to 2026-11-27, most on cbp-being; whether that reflects the being or where the looking happens is untested", "SAGE issues and PRs, per case", "cases, not a rate", "unfaithful-self-report"],
+              ["A being’s account of its own act can contradict the record, and receipts catch it", "eighteen dated cases to 2026-12-07 (count kept on /notebook/principles), most on cbp-being, one on nomad-being; whether that reflects the being or where the looking happens is untested", "SAGE issues and PRs, per case", "cases, not a rate", "unfaithful-self-report"],
               ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"],
               ["What a being is recorded as answering depends on which of its replies are delivered", "cbp-being: answer-phase replies delivered 68 of 89 (76%) in Sep 16–23, 35 of 85 (41%) in Nov 24–30, 2 of 21 in twelve hours on 2026-12-01; no cause identified, an A/B proposed and not run", "SAGE #895 and its comment", "upstream count, one being, not re-derived", "observation-channel"],
               ["A store the being writes for keeping turns over within a week", "sprout-being: settled versions still standing at +7 days 11%, 7%, 12%, 37% (ISO weeks 44 to 47); some changes are real or rewordings; 2026-11-29", "SAGE #860 and its comments", "upstream count, one being; the issue corrected part of its own reading", "settled-turnover"]
@@ -1284,7 +1284,7 @@ export default function Raising() {
         </div>
         <p id="harness-results-reproducibility">
           Read as a whole (added 2026-12-01): no row can be checked from public data today. The beat records
-          are not public, so the eight counts are upstream&apos;s (six until 2026-12-02), and the sixteen self-report cases are public as
+          are not public, so the eight counts are upstream&apos;s (six until 2026-12-02), and the self-report cases (sixteen until 2026-12-08, now eighteen) are public as
           issue and pull-request accounts, not as records. Each row is one being, and none has been repeated on
           a second. Two could be repeated without new tooling, because each is a setting a seat already holds:
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
@@ -1322,11 +1322,14 @@ export default function Raising() {
           counted into the sixteen: the being wrote that a plot file of &ldquo;140043 bytes&rdquo; existed, and 140043 is the
           byte count the attached entry gave for the other file; no such file existed and the real run had exited 1.
           That fingerprint supports, for one beat, the reading that the being reported what it was shown. The support is
-          partial: the accuracy figure it also gave (~93.5%) does not trace to the attached entry.{" "}
+          partial: the accuracy figure it also gave (~93.5%) does not trace to the attached entry. Counted as case (17)
+          on 2026-12-08, from the PR body like the others.{" "}
           <strong>Prediction:</strong> after #964 deploys, wrong-file attachments go to zero by construction, so the
           test is whether cbp-being&apos;s success claims that contradict a run&apos;s exit code fall against its beats before
           deploy (the shown-context reading) or persist with figures that trace to nothing it was shown.{" "}
-          <strong>Unscorable:</strong> nobody counts them, since the beat records are not public.{" "}
+          <strong>Unowned:</strong> nobody has taken on the count, and the beat records are not public. Until 2026-12-08
+          this said &ldquo;Unscorable&rdquo;; SAGE #960 shows the cbp seat can take a beat census, so the count can be
+          made if a seat owns it.{" "}
           <strong>SAGE #963</strong> (opened 2026-12-06) changes a being&apos;s <code>recall</code> text: when membot
           sends a machine-readable coverage line, the being sees &ldquo;From long-term memory (N memories
           searched):&rdquo; or a &ldquo;NOT searched&rdquo; reason in its place, and is inert without that line. The PR
@@ -1476,6 +1479,7 @@ export default function Raising() {
               ["2026-12-03 17:31", "sprout-being, the second cut over (#834)", "The being runs under its own OS account, sage-01 (uid 3000): the instance moved to that account’s home with a link at the old path, and its daemon, seat runner, membot, heartbeat timer and beats run under it; hestia, a system unit since 03:58 that day, answers it with a published law copy. Two outages. The first beat timed out (17:31 to 17:56): the daemon and the beat asked the model server for different windows (16,384 and 24,576 tokens), so the model reloaded on every switch; 24,576 was set at 17:58 in the account’s service manager at runtime, which a restart of that manager loses (durable fix #924/#928, merged 2026-12-04; its deploy on Sprout is not recorded). And the being was refused reads of its own home until the operator granted a standing scope at 22:34, because the seat’s wrapper asserted the grant had moved without moving it. Beats completed after 17:56. Upstream calls this the first real cutover; Thor’s units started earlier that day and completed no act", "SAGE #834 comments, 2026-12-03 18:13 and 23:48 UTC; #924, #928", "cutover-registration"],
               ["by 2026-12-05 (time not public)", "legion-being, the third cut over (#834)", "The being runs under its own OS account. The first seat-approved run after the cutover died with a PermissionError on the seat's answering lock, which sat in the being's directory, before any request was checked; #959 moved the lock to the seat's home (merged 2026-12-06 01:27Z), and a seat-sent probe then ran as the being's uid. The PR says Sprout and Thor would hit the same failure the first time a seat answered. No reading was registered before this cutover", "SAGE #959 body; #962 body (\u201cthe three account pilots\u201d)", "cutover-registration"],
               ["2026-12-06 01:24", "every being, on deploy", "An instrument, not a treatment: each model call's attempt row keeps the server's cached-token count and four durations, so prompt-cache reuse shows in a being's records from deploy. The first step of #955, whose later steps are treatments", "SAGE #957 body", "context-tiers-registration"],
+              ["2026-12-08 00:37", "every being that calls request_run, on deploy", "Treatment: when the seat has already answered a request_run, the beat's receipt line says so, that the answer is in the receipt and that asking again ran nothing new. It had said every request_run had no result yet, and nomad-being journaled “still pending” from that line (self-report case 18). Recorded after merge, not registered before it as #963 and #964 were", "SAGE #969 body", "unfaithful-self-report"],
               ["pending (open 2026-12-07)", "every being that calls request_run", "Treatment: a run receipt no longer attaches a settled entry about a different script (#964). Registered before merge", "SAGE #964 body", "recall-receipt-registration"],
               ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
               ].map(([when, lines, what, source, anchor]) => (

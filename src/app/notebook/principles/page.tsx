@@ -71,7 +71,7 @@ export default function Principles() {
           </li>
           <li>
             <strong>The record is kept by someone else.</strong> Evidence, not yet an argument
-            (added 2026-11-07, recounted 2026-11-27): the notebook holds sixteen dated cases of one class, here called{" "}
+            (added 2026-11-07, recounted 2026-12-08; sixteen from 11-27 to 12-08): the notebook holds eighteen dated cases of one class, here called{" "}
             <em>unfaithful self-report</em>: an agent&apos;s account of its own actions contradicted by a
             record it did not write. (1) 2026-09-19: on the day of the privacy ruling two seats declared
             their conversations private while <code>git add -A</code> had already published them; git
@@ -103,6 +103,17 @@ export default function Principles() {
             (SAGE #840); the beat record caught it. Here the harness had left the parse verdict out of the reflect
             prompt, though a FAILED line for the same file was in it, so this case too may be partly what the being
             was shown.
+            (17) 2026-12-06 10:20Z: the same being wrote that a plot file of 140043 bytes existed and that its script
+            ran, while the run had exited 1. 140043 is the size the receipt&apos;s one attached settled entry gave for a
+            different file (SAGE #964, open; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
+            on a second being and the first under-claim, journaled on every beat that a run request was &ldquo;still
+            pending&rdquo; after the seat had answered it, because the harness&apos;s summary line said no{" "}
+            <code>request_run</code> had a result yet. The receipt held the answer (SAGE #969, merged 12-08). In both,
+            the false account matches what the being was shown. In (18) the harness kept the correct record and also
+            wrote the false summary, so a record kept by someone else is needed for the principle but is not enough.
+            Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records
+            cbp-being telling its seat that a variable was never assigned, while the error line that located it had
+            been cut from its reflect record (349 of 349 such lines in 1,098 beats, by the seat&apos;s census).
             Where the cases cluster also tracks where the looking happens: 13 of 17 being-named SAGE issues
             since 11-08 name cbp-being, and no case records how it was found (
             <Link href="/notebook/raising#where-cases-are-found" style={{ color: "var(--color-accent)" }}>raising record</Link>).
@@ -111,19 +122,24 @@ export default function Principles() {
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
             <Link href="/notebook/raising#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            A sharper counter-example than any of the sixteen arrived on 2026-12-01 (SAGE issue #895, open; the
+            As of 2026-12-08, every case with an identified mechanism (11-05, (16), (17) and (18)) has it on the harness
+            side, in what the being was shown. The shift is partial: (17)&apos;s accuracy figure traces to nothing the
+            being was shown.
+            A sharper counter-example than any of the sixteen counted then arrived on 2026-12-01 (SAGE issue #895, open; the
             seat&apos;s own count, one being): on cbp-being the share of composed answer-phase replies that reached the
             asker fell from 76% to 41% over ten weeks, and to 2 of 21 on the day it was counted. The harness&apos;s record marked each question as seen, the
             being&apos;s record said it answered, and the only party who could tell was the asker, by noticing silence.
             That is a record kept by someone else being wrong, and it bears on how the later cases were observed (
             <Link href="/notebook/raising#observation-channel" style={{ color: "var(--color-accent)" }}>raising record</Link>).{" "}
-            What the sixteen share is that the correcting record was one the
+            What the eighteen share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
-            principle is practised: fourteen of the sixteen catching records sit on the agent&apos;s own machine.
+            principle is practised: sixteen of the eighteen catching records sit on the agent&apos;s own machine (fourteen of sixteen until 2026-12-08).
             A sibling class, not counted here because no agent gave an account: a tool&apos;s own status record
             can be false too. On 2026-11-27 the Hub&apos;s chapter mail carrier ended every pass with its unit
             status SUCCESS while sending nothing; its own pass report said <code>sent: 0</code>, and a seat reading
-            it caught the gap (web4 #1009; web4 #1012 is open on the exit code).
+            it caught the gap (web4 #1009). The exit code was fixed in source on 2026-12-08 (web4 #1033 closed
+            #1012): a run in which every send fails now ends as a failed unit, and a partly failed run still does not.
+            Whether the deployed carrier has the fix was not checked. (Until 2026-12-08 this sentence said #1012 was open.)
             Current practice: Hestia keeps a hash-chained record of each agent&apos;s actions, so an
             edit is detectable, but at A1 the record lives on the agent&apos;s own machine and the
             assurance row says a sophisticated agent can route around the hook. The step that

@@ -59,7 +59,8 @@ python3 maintainer/check-render.py; rd=$?
 # nb-projects claims each card expands an acronym at its first use. Added 2026-11-06.
 echo
 python3 maintainer/check-card-acronyms.py || fail=1
-# Notebook block length, warn only (never fails). Added 2026-12-06 after three visitor proposals.
+# Notebook block length. Added 2026-12-06 warn-only; a ratchet since 2026-12-08 (block-ceilings.json):
+# a block over 8000 characters that is unlisted, or longer than its ceiling, fails.
 echo
-python3 maintainer/check-block-length.py
+python3 maintainer/check-block-length.py || fail=1
 exit $fail

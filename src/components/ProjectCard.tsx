@@ -52,7 +52,11 @@ export default function ProjectCard({
           </span>
         )}
       </div>
-      <p>{description}</p>
+      {/* A " ¶ " in description starts a new paragraph (2026-12-08): long cards split at their seams,
+          so maintainer/check-block-length.py measures paragraphs a reader can take one at a time. */}
+      {description.split(/\s*¶\s*/).map((para, i) => (
+        <p key={i} style={i > 0 ? { marginTop: "0.6rem" } : undefined}>{para}</p>
+      ))}
       {(url || repoUrl || links) && (
         <div
           style={{

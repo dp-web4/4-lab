@@ -155,6 +155,12 @@ The visitor log includes a **Terminology Drift Summary** in the cross-persona sy
   `check-withdrawn.py --show-exempt`. Why: on 2026-09-11 V3-as-recharge-gate was withdrawn in
   one glossary row and stayed live on four other pages for three days. A withdrawal that is only
   prose is page-local. Source grep is not enough either: one instance was split across a JSX `<Link>`.
+- **A notebook block over 8,000 rendered characters fails `check-block-length.py`** unless it is listed
+  in `maintainer/block-ceilings.json`, and a listed block fails if it grows past its ceiling (ratchet
+  since 2026-12-08; warn-only from 12-06 did not slow growth). When a correction lands in a long block,
+  split the block at its dated seams. A `ProjectCard` description splits into paragraphs on ` ¶ `. Never trim a
+  caveat to fit. Raising a ceiling is a hand edit with a `why`, in the same commit; `--record` only
+  adds new entries or lowers ceilings.
 - Prefer small, focused changes
 - When fixing terminology: search ALL source files for the wrong term, not just the flagged instance
 - When fixing a **mechanism** claim (what X does, what gates what, what exists in the fleet): grep for
