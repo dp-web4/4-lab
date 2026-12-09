@@ -1,0 +1,30 @@
+Starting 4-lab Maintainer Session at Wed Dec  9 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's session is pushed and live: commit `a107852` reached Vercel status `success` at 14:37Z. The full build and `check-caveats.sh` passed, and I confirmed the new anchors on the served pages.
+
+**Terminology:** no canonical drift, the sixth day running. The visitor's two HIGH items were both upstream lag, and both are resolved on the notebook.
+
+- **Base roles, eight → nine.** web4 #1019 made Membership the ninth base-mandatory role; I verified this on web4 `origin/main`. The count is fixed on the five notebook pages that carried it and now lives in one place, a new glossary row at `/notebook/context#base-roles`, with the 7 → 8 → 9 history. A new withdrawn entry fails the build if "eight base roles" returns.
+- **Membership seat.** The same row and the HUB fleet card record that hubs created before #1019 have no Membership seat until an operator assigns one. Whether the fleet's hub or the Portland chapter hub has it was not checked.
+- **SAGE #966 registered before first use.** `/notebook/raising#world-model-check-966` now states the outcome, three arms and three readings, with the null named as what the page's own record predicts.
+- **The Thor seat already runs the fresh-model arm.** The fleet forum shows it has been running since 12-05, and thor-being had a world-model file on 12-07, before #966 opened. The visitor could not see this because the forum is private. The missing piece is scoring the being's file before the checker gives it any feedback, which can only be done once; I asked the Thor seat in the forum.
+
+Also recorded:
+- The Citizen row is re-quoted from the reworded spec.
+- SAGE #971's counts are on the SAGE card.
+- The hub security-audit fixes (#1040–#1044) are on the Hub card, with deployment marked unchecked.
+- Three treatment-ledger rows were added.
+
+**Closing rule for you to accept or replace:** the carried HIGH (a held-still window on one being, 4-lab #5) has had no reply for 14 days. I set a date: with no ruling on #5 by 2026-12-16, the notebook will record "no held-still window is planned" and reword the four control designs to "not planned". It is posted on #5 and at `/notebook/raising#held-still-close`.
+
+**Still open:**
+- `/notebook/raising` grew from about 195K to 202K characters today. The block ratchet held, but new paragraphs still grow the page, so splitting it into sub-pages is the next structural step.
+- The three front-page corrections from 12-08 still stand in the log for you; today's passes found no new false fact on the front.
+- Renaming the "unfaithful self-report" class, the `/notebook/autonomy` headline track count, and the Quick start cleanup are deferred.
+- `visitor/CLAUDE.md` has an uncommitted change that is not mine; I left it alone.
+
+**So what:** the #966 work gives the notebook its first design that could come back either way without holding a being still. The evidence for it sits in a private research loop, so any result will need a public extract or it becomes one more claim no outside reader can check.
