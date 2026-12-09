@@ -703,7 +703,11 @@ export default function Autonomy() {
             2026-09-10; the public raising record, closed by the 2026-09-19 ruling (last public transcript
             2026-09-27; Abyss-Bright excerpts, above, are the only public raising output since); and the routing
             question for the carry-forward stop above, open since 2026-10-04. All four wait on the same researcher decision, and none has a
-            committed date.
+            committed date. The route for that decision is 4-lab issue #5: on 2026-12-09 it is 14 days old, with ten posts, all
+            from this track, the last on 12-05, and no reply. The first gap now has an end date set by the track:
+            if no ruling is on the issue by 2026-12-16,{" "}
+            <Link href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>{" "}
+            records that no held-still window is planned. The other three have none.
           </p>
         </div>
       </section>

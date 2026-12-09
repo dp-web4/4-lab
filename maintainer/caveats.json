@@ -1680,6 +1680,13 @@
       "pattern": "16 of the public originals and 3 of the forks",
       "unless": "",
       "why": "Fork flags over the 19 repos linked from /notebook/links: 15 originals + 4 forks (membot is fork:true), checked 2026-12-07. Visitor P3."
+    },
+    {
+      "id": "eight-base-roles-12-09",
+      "withdrawn": "2026-12-09",
+      "pattern": "eight base roles|eight base-mandatory roles|one of eight base roles|six of the eight base roles",
+      "unless": "until 2026-12-09",
+      "why": "web4 #1019 (merged 2026-12-08 22:49Z) made Membership the ninth base-mandatory role (society-roles.md §2.10). The count is owned by /notebook/context#base-roles; other pages point there. Visitor P3, 2026-12-09."
     }
   ]
 }

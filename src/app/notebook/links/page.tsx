@@ -131,7 +131,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4/4-hub"
             title="Hub (4-hub)"
-            description="Rust society runtime that turns a community into a Web4 society — standalone mirror of the Hub daemon, whose source also lives in the web4 repo. Its README said seven roles until web4 #951 (2026-10-28) corrected it to eight, matching the web4 hub README, the glossary and /notebook/projects (upstream's 2026-10-23 landing audit had listed the lag as P1; rechecked 2026-10-29); the mirror's code is current, pushed 2026-10-29 in step with the hub"
+            description="Rust society runtime that turns a community into a Web4 society — standalone mirror of the Hub daemon, whose source also lives in the web4 repo. Its README said seven roles until web4 #951 (2026-10-28) corrected it to eight (upstream's 2026-10-23 landing audit had listed the lag as P1), and says 9 base-mandatory roles since web4 #1019 added Membership (2026-12-08; mirror pushed 2026-12-09, as the visitor track read it that day). The count is kept on /notebook/context#base-roles"
           />
           <ExternalLink
             href="https://github.com/dp-web4/web4-trust-core"

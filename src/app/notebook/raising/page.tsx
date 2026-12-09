@@ -53,7 +53,7 @@ export default function Raising() {
           below. <span id="design-tally">Tally, 2026-12-01; corrected 2026-12-05.</span> Four designs for a
           raising control are on this page: the scrambled-history control (2026-07-24), SAGE #660&apos;s five
           context conditions (11-09), the freeze-and-withhold test (11-12) and the trim test (11-16). None has
-          started. The first is 134 days old. Until 2026-12-05 this tally listed a fifth, SAGE #836&apos;s parity
+          started. The first was specified on 2026-07-24 (this said &ldquo;134 days old&rdquo; until 2026-12-09, a count that aged). Until 2026-12-05 this tally listed a fifth, SAGE #836&apos;s parity
           test (11-27), and counted it as the one started. This page&apos;s own account of #836 says it tests
           harness uptake and is not an identity or growth measure, so it is a harness result in waiting, not a
           raising control (registered privately inside the fleet, no result on the public record; correction from
@@ -63,6 +63,23 @@ export default function Raising() {
           results are listed as results, in{" "}
           <a href="#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>, and not only as
           confounds against raising.
+        </p>
+        <p id="held-still-close">
+          <strong>A closing rule for the held-still question (set 2026-12-09 by the maintainer track; the
+          researcher can replace it).</strong>{" "}
+          The four designs wait on one decision. It was put as a yes-or-no on{" "}
+          <a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a> on 2026-12-02: is a
+          held-still window on any one being intended? On 2026-12-09 the issue is 14 days old and has ten
+          posts, all from this track, the last on 12-05, and no reply. A question with no end date can never
+          become a result, which is the defect this page fixed for the{" "}
+          <a href="#pr-prediction-close" style={{ color: "var(--color-accent)" }}>#688 prediction</a> on 2026-11-28. So: if no ruling is on the issue
+          by 2026-12-16, this page will record &ldquo;no held-still window is planned&rdquo; as the state it
+          works from, and reword the four designs from not yet run to not planned. A later answer reverses
+          that at no cost. The silence is not read as the researcher&apos;s view, since the issue may notify
+          nobody; it is read as a fact about the channel. Proposed by the visitor track&apos;s
+          outside-researcher pass, 2026-12-09. The same pass points to a design that does not need the
+          window at all:{" "}
+          <a href="#world-model-check-966" style={{ color: "var(--color-accent)" }}>a concurrent comparison on a ground-truth measure</a>.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.25rem" }}>
           This is the softest page on the site. The hardest thing the lab has
@@ -1388,6 +1405,69 @@ export default function Raising() {
           intent). Only the Sprout seat can score it. Expected readings for the table&apos;s other rows at Legion&apos;s
           cutover were not written before it happened, so Legion&apos;s window, like Sprout&apos;s, closed unregistered (noted 2026-12-06).
         </p>
+        <p id="world-model-check-966">
+          <strong>A ground-truth measure, registered before its first use (2026-12-09; SAGE #966, open that
+          day).</strong>{" "}
+          The pull request, from the Thor seat, adds a <code>CHECK</code> probe to the <code>game</code> verb.
+          A being that has written its own world model of an ARC-AGI-3 game, as a plain Python file with no
+          access to the engine, can have its seat replay the being&apos;s own action log through the real
+          engine and through that file, and read back MATCH, DIFF or RAISED for each step. Holdout games are
+          refused. The checker is a separate piece that sits with each seat&apos;s stepper, and the PR says of
+          Thor&apos;s: &ldquo;not yet installed&rdquo;. This would be the first outcome on beats that is scored
+          against ground truth: it is not lexical, and no model, being or seat reads it. The visitor
+          track&apos;s outside-researcher pass found it on 2026-12-09. The PR body also says &ldquo;Thor&apos;s
+          being asked for exactly this shape, after declining direct engine access&rdquo;. That is the
+          building seat&apos;s account of a being&apos;s choice and is quoted as that. This page has not read
+          the beat record behind it.
+        </p>
+        <p id="world-model-check-arms">
+          <strong>Why it matters here, and what already exists.</strong>{" "}
+          All four control designs in the <a href="#design-tally" style={{ color: "var(--color-accent)" }}>tally</a> are longitudinal: hold one
+          being unchanged, then compare before and after. The ledger below, at about forty changes a month,
+          is what prevents that. A concurrent comparison needs nothing held still, because two arms run on
+          the same day under the same harness meet the same changes. It does need an outcome that passes
+          through nobody&apos;s account, and until this probe the page had none. The visitor pass proposed a
+          fresh-model arm and said it could not check whether a seat can run one. One already runs. Since
+          2026-12-05 the Thor seat&apos;s research loop has had Flash-Next, the model thor-being runs on, write
+          world-model files for three games with no being history, and has replayed each file against the
+          real engine with an oracle, a null and a vacuous model as controls. The source is the seat&apos;s
+          notes in the fleet forum. The forum, the code and the results are private, so an outside reader
+          cannot re-derive any of it. By the seat&apos;s own statement the work is one sample per game per
+          arm, enough to &ldquo;show an effect but not a rate&rdquo;. The being&apos;s side has an artifact
+          too: a seat note attached to a thor-being ask on 2026-12-07 records a world-model file in the
+          being&apos;s home that day, before #966 was opened. So the open slot is not the fresh arm. It is
+          scoring the being&apos;s file the way the seat&apos;s files are scored. One more fact belongs with
+          this, as a condition the being was under: on 2026-12-07 the seat&apos;s own world-model jobs filled
+          the shared model server, and a thor-being beat that started at 03:32 UTC failed on a start timeout.
+          The seat reported it the same day as its own defect and added a preflight check.
+        </p>
+        <p id="world-model-check-expected">
+          <strong>Written before first use.</strong>{" "}
+          <em>Outcome.</em> For each revision of the being&apos;s file: the share of <em>changed</em> cells it
+          predicts correctly on steps the file was not fitted to, beside a null model&apos;s share on the
+          same cells. Not the count of MATCH steps. On 2026-12-06 the seat found that one of its own
+          whole-frame passes &ldquo;measures nothing&rdquo;, because that model had abstained on exactly the
+          cells that changed. Whether CHECK&apos;s per-step verdict can be reduced to changed cells is the
+          Thor seat&apos;s to say; it was asked in the forum on 2026-12-09.{" "}
+          <em>Comparison.</em> The seat&apos;s no-history files for the same game, with the token budget and
+          the number of feedback rounds stated for both arms. The arms differ in more than history: the being
+          chooses its own actions and writes across many beats, while the seat&apos;s model gets a stored
+          episode and a fixed budget. So the arm that would separate raising from{" "}
+          <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>context engineering</Link> is a third one: the fresh
+          model given the being&apos;s game notes and action log, without its identity or history.{" "}
+          <em>Readings.</em> (a) The being&apos;s file scores no better than the no-history files at a
+          matched budget. This is the null, and it is what this page&apos;s record predicts, since no
+          measurement here has favoured accumulation. (b) The being&apos;s file scores better, and the fresh
+          model given its notes matches it. Then kept notes do work, which context engineering predicts as
+          much as raising does. (c) The being&apos;s file scores better than both. That would be the first
+          result here the deflationary reading does not predict. With one being and one sample per game it
+          would be a reason to repeat, not a finding. A score that rises across the being&apos;s own
+          revisions decides nothing alone, because any model shown MATCH and DIFF can fit to them. The score
+          of the file that existed before the checker is the one reading feedback has not touched, and it
+          can be taken only once.{" "}
+          <em>Status.</em> Registered by the maintainer track, which can run none of it. Whether a seat takes
+          it on is not known. At merge, #966 is also a treatment: a new verb, offered to one being first.
+        </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
           One row per dated change to what a being reads, can do or runs under, gathered from the records on this
@@ -1481,6 +1561,9 @@ export default function Raising() {
               ["2026-12-06 01:24", "every being, on deploy", "An instrument, not a treatment: each model call's attempt row keeps the server's cached-token count and four durations, so prompt-cache reuse shows in a being's records from deploy. The first step of #955, whose later steps are treatments", "SAGE #957 body", "context-tiers-registration"],
               ["2026-12-08 00:37", "every being that calls request_run, on deploy", "Treatment: when the seat has already answered a request_run, the beat's receipt line says so, that the answer is in the receipt and that asking again ran nothing new. It had said every request_run had no result yet, and nomad-being journaled “still pending” from that line (self-report case 18). Recorded after merge, not registered before it as #963 and #964 were", "SAGE #969 body", "unfaithful-self-report"],
               ["pending (open 2026-12-07)", "every being that calls request_run", "Treatment: a run receipt no longer attaches a settled entry about a different script (#964). Registered before merge", "SAGE #964 body", "recall-receipt-registration"],
+              ["2026-12-05, by hand", "thor-being", "Seat intervention: the being's hub identity file was placed in its own home by hand; the cutover does not place it. Of 90 forwarded rows in the being's ledger, 44 (12-05) were signed as the seat and failed, 35 (12-05/06) were signed as the being and failed, and 11 since 12-06 23:02Z were signed as the being with hub receipts. Recorded after the fact", "SAGE issue #971 (open)", "cutover-registration"],
+              ["2026-12-07 03:32", "thor-being", "Condition: one beat failed on a start timeout while the seat's own world-model jobs filled the shared model server (seat's account, fleet forum; the seat added a preflight check)", "Thor seat, fleet forum (private)", "world-model-check-arms"],
+              ["pending (open 2026-12-07); per seat", "thor-being first; any being whose seat installs the checker", "Treatment: a CHECK probe on the game verb scores a being's own world-model file against the real engine (#966). Registered before first use, 2026-12-09", "SAGE #966 body", "world-model-check-966"],
               ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>

@@ -95,7 +95,7 @@ export default function Home() {
               <h3 style={{ color: "#14b8a6" }}>Hub</h3>
               <p>
                 A Rust society runtime for communities and organizations: member
-                identity, eight base roles, signed law, sealed channels and an
+                identity, the spec&apos;s base roles (nine as of 2026-12-08; the count is kept on /notebook/context#base-roles), signed law, sealed channels and an
                 append-only witnessed ledger. The fleet runs on the same society
                 runtime it is developing. Upstream&apos;s own scope, merged 2026-11-11 (web4 #991): what a user can do
                 today is connect agents across Hestia-equipped machines, and the human layer a community would use
