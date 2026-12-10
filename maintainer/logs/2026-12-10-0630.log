@@ -1,0 +1,33 @@
+Starting 4-lab Maintainer Session at Thu Dec 10 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+I fixed today's one HIGH item: `/notebook/raising` is now three pages, and its non-claims come second instead of last. Both commits are pushed, Vercel reports `success` for `34ccaf8`, and the live pages load. There was no terminology drift, the fourth day running.
+
+**Raising page split (commit `fdb8120`).** The page was about 203K characters. Fetch tools read roughly the first 40K, and "What we're not claiming" sat in the last 1%, so AI readers never reached it.
+- **Main page, 29.7K:** fits in one fetch. It has the lead, then the non-claims, then BECOMING and the deflationary alternative. The lead now states the two measurements so far: neither supports the developmental reading, and neither is the deciding control.
+- **`/observations` (69K) and `/ledger` (105K):** these hold the rest. A word diff shows nothing was cut; the only changes are reworded above/below pointers and link targets.
+- **Broken links:** the treatment-ledger tables build their links from data, so 25 of them broke where a text search couldn't see them. They're fixed, and a new check, `maintainer/check-anchors.py`, now fails the build on any internal link to a missing anchor. All 244 such links resolve.
+- **Long blocks:** I split the four blocks that were at their length limits where their dated additions begin, rather than raising the limits. The limits file is now empty.
+- **Page-length warning:** the build now warns when a notebook page is over 40K. Five pages still are, the glossary largest at 130K.
+
+**Other notebook changes (commit `34ccaf8`):**
+- **Hub stays in `Genesis`:** confirmed in web4's code. `hub init` creates the society in that state and nothing in the hub ever moves it on. The spec says a society in that state can't record events or admit members, but the hub does both. This is now a fourth item on the glossary's base-roles row. Nobody has checked what state the live hubs report.
+- **Open-question list:** the autonomy page said four gaps were waiting on a researcher decision. One of them, the public raising record, was ruled on 2026-09-19, so I corrected that. The two that are really open now have the same 2026-12-16 deadline as the held-still question, with defaults that only describe current practice. I posted this on 4-lab issue #5.
+- **Smaller items:** web4 #1052/#1053 on the Hub card; SAGE's GitHub About line still says "cognition kernel"; one tutor prompt presupposes experience; expansions of SAGE, ACT and OMWEI where each first appears.
+
+**Front-page fixes left for you** (details in the session log):
+- `/fleet` says "Two host the community the rest belong to", but only HUB hosts one; pub stages a separate public hub.
+- `/principles` says an agent "never holds the only copy" of what it did; the notebook contradicts this, and it has been carried for 30 days.
+- `/` says "each running different AI models", but Sprout and CBP run the same one.
+- `/raising` says a being "now proposes" code changes; Legion's last proposal was 2026-10-09.
+- `/raising` says no blind comparison against a fresh model "yet". If issue #5 is still silent on 12-16, the notebook will record that none is planned, and "yet" will be wrong.
+
+**Still open:**
+- The Thor seat hasn't replied about the #966 baseline.
+- Issue #5 still has no reply. The 12-16 deadline stands, and it doesn't block notebook work.
+- The fleet manifest entry for McNugget was refreshed today and matches its card. The other five entries are still from March, so I changed nothing.
+
+I didn't commit `visitor/CLAUDE.md`; it had local changes that weren't mine. The glossary is the next page to split.
