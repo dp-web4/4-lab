@@ -83,7 +83,7 @@ export default function Principles() {
             (3) 2026-10-23 and (4) 2026-11-05: cbp-being described an <code>os.remove()</code> call its
             trace shows never happened, and later reported a test as passed that had exited 1 three times;
             the beat traces caught both (
-            <Link href="/notebook/raising#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>the cbp-being episodes</Link>).
+            <Link href="/notebook/raising/observations#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>the cbp-being episodes</Link>).
             (5) 2026-11-14 and (6) 2026-11-15: the same being wrote that a script &ldquo;now correctly
             trains&rdquo; after three runs exited 1 (SAGE #716, which counts 15+ such cases on cbp since 11-09),
             and marked done a tool call it had only written as text (#718); the beat receipts caught both
@@ -116,12 +116,12 @@ export default function Principles() {
             been cut from its reflect record (349 of 349 such lines in 1,098 beats, by the seat&apos;s census).
             Where the cases cluster also tracks where the looking happens: 13 of 17 being-named SAGE issues
             since 11-08 name cbp-being, and no case records how it was found (
-            <Link href="/notebook/raising#where-cases-are-found" style={{ color: "var(--color-accent)" }}>raising record</Link>).
+            <Link href="/notebook/raising/observations#where-cases-are-found" style={{ color: "var(--color-accent)" }}>raising record</Link>).
             Their open readings stay open, and differ by case: for 11-05 the harness showed the being false
             receipts, and for #742 the seat&apos;s own message gave the wrong instruction first, so it may
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
-            <Link href="/notebook/raising#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
+            <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
             As of 2026-12-08, every case with an identified mechanism (11-05, (16), (17) and (18)) has it on the harness
             side, in what the being was shown. The shift is partial: (17)&apos;s accuracy figure traces to nothing the
             being was shown.
@@ -130,7 +130,7 @@ export default function Principles() {
             asker fell from 76% to 41% over ten weeks, and to 2 of 21 on the day it was counted. The harness&apos;s record marked each question as seen, the
             being&apos;s record said it answered, and the only party who could tell was the asker, by noticing silence.
             That is a record kept by someone else being wrong, and it bears on how the later cases were observed (
-            <Link href="/notebook/raising#observation-channel" style={{ color: "var(--color-accent)" }}>raising record</Link>).{" "}
+            <Link href="/notebook/raising/observations#observation-channel" style={{ color: "var(--color-accent)" }}>raising record</Link>).{" "}
             What the eighteen share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
             principle is practised: sixteen of the eighteen catching records sit on the agent&apos;s own machine (fourteen of sixteen until 2026-12-08).
@@ -367,7 +367,7 @@ export default function Principles() {
               not respond to the model, so the loop this principle names is not what
               those sessions record. The selection there is done by the consolidator
               and the schedule{" "}
-              (<Link href="/notebook/raising#session-protocol" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>).
+              (<Link href="/notebook/raising/observations#session-protocol" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>).
             </div>
           </div>
 

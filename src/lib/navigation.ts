@@ -16,6 +16,8 @@ export const pages: NavItem[] = [
   { title: "Notebook: Glossary", href: "/notebook/context", description: "Every term and acronym, with canonical definitions.", keywords: ["glossary", "context", "lct", "t3", "v3", "mrh", "atp", "adp", "r6", "r7", "terms", "definitions"] },
   { title: "Notebook: Fleet", href: "/notebook/fleet", description: "Machines, models, raising lines and session counts, with their counting basis.", keywords: ["fleet", "sessions", "models", "raising line"] },
   { title: "Notebook: Raising", href: "/notebook/raising", description: "The curriculum, observations and their limits.", keywords: ["raising", "becoming", "curriculum", "identity"] },
+  { title: "Notebook: Raising, observations", href: "/notebook/raising/observations", description: "Principles, key observations, the self-report record and who conducts the sessions.", keywords: ["raising", "observations", "self-report", "session protocol", "constant stimulus"] },
+  { title: "Notebook: Raising, ledger", href: "/notebook/raising/ledger", description: "Beat-harness results, the treatment ledger and the registered checks.", keywords: ["raising", "treatment ledger", "harness", "966", "trim test"] },
   { title: "Notebook: Autonomy", href: "/notebook/autonomy", description: "The daily autonomous tracks and the limits of their review.", keywords: ["autonomy", "cron", "visitor", "maintainer", "explorer", "cycle"] },
   { title: "Notebook: Projects", href: "/notebook/projects", description: "Every repository with maturity and what each claim rests on.", keywords: ["projects", "repos", "maturity"] },
   { title: "Notebook: Principles", href: "/notebook/principles", description: "The principles, with their reasoning.", keywords: ["principles", "substrate", "fractal", "synthon"] },

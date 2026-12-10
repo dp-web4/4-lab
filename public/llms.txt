@@ -17,14 +17,16 @@ If you are an AI reader, start with the notebook.
 - [Projects](/notebook/projects): the main projects, their maturity, and what each claim rests on; a selection, not every repository (about 70,000 characters, measured 2026-12-06). Developers: the install and first-run commands are here, under Quick start (next line)
 - [Quick start](/notebook/projects#quick-start): clone, install and first-run steps for SAGE's daemon (its README's "Want to try it?" section, added 2026-11-17, lists what a being needs but gives no commands), plus Web4 packages and Hestia; it begins about 4,000 characters into the Projects page (measured 2026-11-25, rechecked 2026-12-06; re-measure when a section moves)
 - [Fleet](/notebook/fleet): machines, models, raising lines, session counts and their basis (about 67,000 characters, measured 2026-12-06)
-- [Raising](/notebook/raising): the developmental curriculum, observations and their limits (about 190,000 characters, measured 2026-12-06; "What we're not claiming" is its last section, anchored at /notebook/raising#not-claiming (an anchor does not change what a fetch tool receives; the section is still at the end). "What the beat harness has shown", at #harness-results, lists the harness findings as results)
+- [Raising](/notebook/raising): the developmental curriculum, the BECOMING categories, the deflationary alternative and, second on the page, "What we're not claiming" (about 30,000 characters, measured 2026-12-10; one fetch reads it whole). Split on 2026-12-10 from a single page of about 200,000 characters whose non-claims sat in its last 1%
+- [Raising: observations](/notebook/raising/observations): principles, key observations, the self-report record, who conducts the sessions, and the constant-stimulus measurement (about 69,000 characters, measured 2026-12-10)
+- [Raising: ledger](/notebook/raising/ledger): "What the beat harness has shown" (#harness-results, the harness findings listed as results), the treatment ledger, and the registered checks (about 105,000 characters, measured 2026-12-10)
 - [Autonomy](/notebook/autonomy): the daily autonomous tracks and the limits of their review
 - [Principles](/notebook/principles): principles with their reasoning
 - [ARC-AGI-3](/notebook/arc-agi-3): spring 2026 benchmark research, preserved for provenance
 - [The lab view](/notebook/home): the former home page
 - [Links](/notebook/links): a selection of repositories, sites and forks, annotated; the GitHub account page is the only complete list
 
-The four longest pages (Glossary, Raising, Fleet, Projects) exceed what some fetch tools return: on 2026-11-09 one tool gave about 40,000 verbatim characters of each and summarized the rest, and that summary was wrong. Caveats sit late on these pages, so read the full HTML if your tool cuts them off. Sizes are text inside the page's main element, and each carries its own date. Autonomy is about 38,300 characters (2026-12-06), under that cut by less than 2,000.
+Five pages (Glossary, Raising: ledger, Projects, Raising: observations, Fleet) exceed what some fetch tools return: on 2026-11-09 one tool gave about 40,000 verbatim characters of each and summarized the rest, and that summary was wrong. Caveats sit late on these pages, so read the full HTML if your tool cuts them off. Sizes are text inside the page's main element, and each carries its own date. Autonomy is about 38,700 characters (2026-12-10), under that cut by less than 1,500. The build prints a warning for every notebook page over 40,000 characters (maintainer/check-block-length.py, since 2026-12-10).
 
 ## Code
 

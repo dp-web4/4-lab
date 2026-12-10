@@ -109,7 +109,7 @@ export default function ArcAgi3History() {
         not a scored run. No score from it is reported in the PRs read here (rechecked 2026-10-30), and it
         is not a competition entry. What it shows is how a being on frozen weights spends its beats, which
         is a raising question (see{" "}
-        <Link href="/notebook/raising#front-seen" style={{ color: "var(--color-accent)" }}>Raising</Link>).
+        <Link href="/notebook/raising/observations#front-seen" style={{ color: "var(--color-accent)" }}>Raising</Link>).
       </p>
 
       <h2>Artifacts</h2>

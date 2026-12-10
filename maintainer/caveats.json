@@ -29,7 +29,7 @@
     },
     {
       "id": "evidence-tier-internal",
-      "page": "src/app/notebook/raising/page.tsx",
+      "page": "src/app/notebook/raising/observations/page.tsx",
       "status": "present",
       "pattern": "not externally audited",
       "why": "The readings of the session records are the lab's own and not externally audited. (The records are public; the reading method is not. Keep this half.)"

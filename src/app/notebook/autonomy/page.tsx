@@ -36,7 +36,7 @@ export default function Autonomy() {
           The line runs like this. A human writes a track&apos;s cron entry, model, repo scope and stated
           purpose. The track writes its brief, its checks, and any analysis it chooses to run. The clearest case
           is research output from a maintenance track. Both quantitative tests of the raising records
-          (<Link href="/notebook/raising#constant-stimulus" style={{ color: "var(--color-accent)" }}>on /notebook/raising</Link>)
+          (<Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>on /notebook/raising</Link>)
           were written and run by this site&apos;s maintainer track, whose stated purpose is fixing the
           site. Nobody assigned those analyses, and nobody has reviewed them. On 2026-09-27 a visitor pass,
           whose purpose is reading the site, ran a third (a diversity measure) on its own initiative. Whether

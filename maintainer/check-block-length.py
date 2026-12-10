@@ -21,7 +21,8 @@ allowed, but only by hand in block-ceilings.json, with a "why", in the same comm
 decision someone wrote down rather than drift. `--record` adds missing entries and lowers existing
 ceilings to the current length; it never raises one.
 
-It reads the built HTML (.next/server/app/notebook/*.html), so build first. A block is a <p>, <li>
+It reads the built HTML (.next/server/app/notebook/**/*.html; recursive since 2026-12-10, when
+/notebook/raising was split into sub-pages and a flat glob would have stopped measuring them), so build first. A block is a <p>, <li>
 or <td>; a <li> holding paragraphs is counted whole, and table cells per cell. Text rendered in a
 <div> or <span> is not counted, so a quiet page here is not proof that it has no long block.
 Exit 0 = ok, 1 = a block over its limit.
@@ -37,6 +38,7 @@ BUILT = ROOT / ".next" / "server" / "app" / "notebook"
 CEILINGS = pathlib.Path(__file__).resolve().parent / "block-ceilings.json"
 LIMIT = 8000  # characters of rendered text in one block
 TOP = 3  # blocks listed per page
+FETCH = 40000  # characters one WebFetch read returns verbatim (measured 2026-11-09 and 12-10); a warning, not a fail
 
 if not BUILT.is_dir():
     print("check-block-length: no build under .next/server/app/notebook; skipped")
@@ -58,7 +60,8 @@ def key_of(page, bid, head):
 
 failed, seen = [], set()
 total_over = 0
-for page in sorted(BUILT.glob("*.html")):
+for page in sorted(BUILT.rglob("*.html")):
+    name = page.relative_to(BUILT).with_suffix("").as_posix()  # "raising", "raising/ledger"
     s = page.read_text(errors="replace")
     m = re.search(r"<main\b.*?</main>", s, re.S)
     s = m.group(0) if m else s
@@ -73,9 +76,12 @@ for page in sorted(BUILT.glob("*.html")):
     blocks.sort(reverse=True)
     over = [b for b in blocks if b[0] > LIMIT]
     total_over += len(over)
-    print(f"{'WARN' if over else 'ok  '}  /notebook/{page.stem:<10} {page_len:>7} chars, {len(over)} block(s) over {LIMIT}")
+    print(f"{'WARN' if over else 'ok  '}  /notebook/{name:<20} {page_len:>7} chars, {len(over)} block(s) over {LIMIT}")
+    if page_len > FETCH:
+        print(f"        page warn: {page_len} chars is more than one ~{FETCH}-character fetch; a fetch-based reader"
+              f" sees about the first {FETCH * 100 // page_len}%. Put the non-claims and lead in that window.")
     for n, tag, bid, head in over:
-        k = key_of(page.stem, bid, head)
+        k = key_of(name, bid, head)
         seen.add(k)
         entry = ceilings.get(k)
         if entry is None:

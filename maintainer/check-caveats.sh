@@ -63,4 +63,7 @@ python3 maintainer/check-card-acronyms.py || fail=1
 # a block over 8000 characters that is unlisted, or longer than its ceiling, fails.
 echo
 python3 maintainer/check-block-length.py || fail=1
+# Internal #anchor links must resolve. Added 2026-12-10 with the /notebook/raising split.
+echo
+python3 maintainer/check-anchors.py || fail=1
 exit $fail
