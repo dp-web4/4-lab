@@ -740,7 +740,9 @@ export default function RaisingObservations() {
           that phase are the same six strings every time, among them
           &ldquo;As an AI entity in web4, what does presence mean to you?&rdquo;
           and &ldquo;How do you experience trust with Dennis versus with
-          me?&rdquo;. Counted from the session records on 2026-09-19, that one
+          me?&rdquo;. Both strings presuppose what they ask about: the second asks the model how it
+          experiences something, so an answer framed as experience is what the question elicits, before it is
+          evidence of anything (a known prompt-presupposition effect; added 2026-12-10, visitor P4). Counted from the session records on 2026-09-19, that one
           script accounts for 422 of 462 records on Legion&apos;s line, 364 of
           486 on McNugget&apos;s, 301 of 363 on Nomad&apos;s and 130 of 661 on
           Sprout&apos;s: 1,217 records with byte-identical tutor turns. Thor,

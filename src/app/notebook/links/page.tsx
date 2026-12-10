@@ -61,7 +61,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4/SAGE"
             title="SAGE"
-            description="Situation-Aware Governance Engine — research environment for persistent local AI (beings) under identity, memory, learned state, tools and Hestia-governed action, per its own docs of 2026-09-26; the 12-step Python cognition loop is upstream's 2025 design, retained as history. The deployed Rust daemon is an inference-and-metabolism gateway."
+            description="Situation-Aware Governance Engine — research environment for persistent local AI (beings) under identity, memory, learned state, tools and Hestia-governed action, per its own docs of 2026-09-26; the 12-step Python cognition loop is upstream's 2025 design, retained as history. The deployed Rust daemon is an inference-and-metabolism gateway. The repository&apos;s GitHub About line still uses the 2025 framing: &lsquo;A cognition kernel that wraps a frozen LLM in a persistent identity + trust + governance loop&rsquo; (read 2026-12-10). That is repository settings, not the docs, and the fix is upstream."
           />
           <ExternalLink
             href="https://github.com/dp-web4/SAGE/blob/main/sage/docs/SWE_SAGE.md"
