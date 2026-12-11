@@ -7,6 +7,13 @@ and 25 of those pointed at anchors that had moved to another page. A browser doe
 missing fragment; it opens the top of the page. So this reads the built HTML (build first): for each
 href="<path>#<id>" (or "#<id>") on a site page, the target page must exist and carry id="<id>".
 External links are skipped. Exit 0 = all resolve, 1 = a broken anchor.
+
+Since 2026-12-11 it also reads pointers written as text. The visitor track found about a dozen prose
+pointers ("see /notebook/raising") citing sections the 12-10 split had moved to a sub-page: every
+hyperlinked anchor had moved correctly, and no checker read the prose. Glossary rows are plain strings,
+so they cannot hold a link; they now point with "/notebook/<page>#<id>" in the text, and any such
+path-with-fragment in a page's rendered text is checked the same way. A bare "/notebook/raising" with no
+fragment is still unchecked: a page-level pointer says nothing about which section it cites.
 """
 import html
 import pathlib
@@ -38,8 +45,22 @@ for route, s in sorted(pages.items()):
             broken.append(f"  {route}: links to {target}#{frag}, and {target} is not a built page")
         elif frag not in ids[target]:
             broken.append(f"  {route}: links to {target}#{frag}, and {target} has no id=\"{frag}\"")
+def visible_text(page):
+    page = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", page, flags=re.S)
+    return html.unescape(re.sub(r"<[^>]+>", " ", page))
+
+
+t = 0
+for route, s in sorted(pages.items()):
+    for m in re.finditer(r"(?<![\w/.:])(/notebook(?:/[a-z0-9-]+)*)#([a-z0-9][a-z0-9-]*)", visible_text(s)):
+        target, frag = m.group(1), m.group(2)
+        t += 1
+        if target not in ids:
+            broken.append(f"  {route}: text points to {target}#{frag}, and {target} is not a built page")
+        elif frag not in ids[target]:
+            broken.append(f"  {route}: text points to {target}#{frag}, and {target} has no id=\"{frag}\"")
 if broken:
-    print(f"check-anchors: FAIL, {len(broken)} of {n} internal anchor links do not resolve:")
+    print(f"check-anchors: FAIL, {len(broken)} of {n} linked and {t} text anchors do not resolve:")
     print("\n".join(broken))
     sys.exit(1)
-print(f"check-anchors: {n} internal anchor links across {len(pages)} pages, all resolve")
+print(f"check-anchors: {n} internal anchor links and {t} text anchor pointers across {len(pages)} pages, all resolve")

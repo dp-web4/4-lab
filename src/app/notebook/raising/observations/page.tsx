@@ -18,6 +18,13 @@ export default function RaisingObservations() {
           <Link href="/notebook/raising#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</Link>:
           no claim of consciousness, and the two measurements run so far do not favor the developmental description.
         </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          Terms used below, expanded once here because the split left their first uses on the main page (added
+          2026-12-11): SAGE (Situation-Aware Governance Engine), ATP (Allocation Transfer Packet) and ARC-AGI-3
+          (Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation). Every term has
+          its row in the glossary,{" "}
+          <Link href="/notebook/context" style={{ color: "var(--color-accent)" }}>/notebook/context</Link>.
+        </p>
         <h2 style={{ marginTop: "2rem" }}>Foundational principles</h2>
 
         <h3>Interactive selection, not training</h3>
@@ -62,7 +69,7 @@ export default function RaisingObservations() {
           as &ldquo;adjusting context to resonate&rdquo; is a reading of the method text, and is not settled here;
           what is settled is that a being acting on an open beat after 11-21 has been asked to.
         </p>
-        <p>
+        <p id="frozen-weights">
           The mechanism, on the current raising lines: we shape context — we do not update weights (one
           archived line did; see the end of this paragraph). Behavioral
           attractors emerge in interaction patterns, not in parameter changes.
@@ -290,7 +297,14 @@ export default function RaisingObservations() {
           (12) to (16) are dated 11-23 to 11-27, weeks in which 51% and then 41% of answer-phase replies arrived,
           and #822&apos;s roughly 45 seat answers on one topic were read through the same channel. So wherever
           this page reports that cbp-being did not answer, or answered only later, from about 2026-10-08 on,
-          what was observed is that no reply was delivered, not that none was composed.{" "}
+          what was observed is that no reply was delivered, not that none was composed.
+          The same holds in the other direction, from the being to the seat (added 2026-12-11). On Thor, a seat&apos;s
+          mesh inbox sat at its queue cap for weeks, and the daemon evicted 7,875 notices addressed to it since
+          2026-07-25 without telling their senders (hestia #1832, filed by the Thor seat 2026-12-09, open). One
+          sender was a being whose <code>request_run</code> wakes the seat through that inbox, and by the issue&apos;s
+          account it read the silence as queued for up to 3.7 days. So where this record reads a seat&apos;s
+          silence as the seat not answering, an evicted notice is also possible, on any machine whose seat
+          inbox nobody drained. Which other hosts reached the cap is not recorded.{" "}
           <strong style={{ color: "var(--color-text-primary)" }}>What reflect can see (#896, #901).</strong>{" "}
           Reflect is the phase that writes the <code>say</code>, the journal and the todo. By #896 it gets each
           tool result cut to 240 characters, so &ldquo;for any question whose answer sits past character 240 of
@@ -299,7 +313,7 @@ export default function RaisingObservations() {
           &ldquo;the ONLY line text in the reflect record is the text the edit removed&rdquo;, and reflect then
           reports the removed line as current. That one is a single beat with two edits, and the issue says
           so (&ldquo;I have not counted across the heartbeats&rdquo;). The per-case fields above therefore need a
-          third: was the true state in reflect&apos;s view at all? It is not filled for any of the first sixteen. For (17) and (18), counted 2026-12-08, the PR bodies say the false state was what the being was shown. The
+          third: was the true state in reflect&apos;s view at all? It is not filled for any of the first sixteen. For (17) and (18), counted 2026-12-08, the PR bodies say the false state was what the being was shown. For (19), counted 2026-12-11 (SAGE #976), the issue says the verdict was cut from every window the being had after the cut, and leaves open whether it saw the whole result once before. The
           candidates are the cases whose account concerns a file&apos;s content after an edit or a read
           (&ldquo;now on disk&rdquo;, &ldquo;now parses&rdquo;, &ldquo;fixed&rdquo;). That is this page&apos;s reading
           of its own descriptions, and only the private beat records can settle it. Both issues propose changes;
@@ -417,7 +431,7 @@ export default function RaisingObservations() {
         </p>
 
         <h2 style={{ marginTop: "2rem" }}>Key observations</h2>
-        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+        <p id="records-private" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
           Evidence status: the claims in this section rest on the lab&apos;s own
           reading of its session records. Through 2026-09-19 the records are public:
           every session to that date is a full turn-by-turn transcript under{" "}
@@ -837,7 +851,7 @@ export default function RaisingObservations() {
           maintainer track, not by the raising tracks, and nobody has reviewed it.
         </p>
 
-        <h3>Identity and self-concept: what the port shows</h3>
+        <h3 id="port-identity">Identity and self-concept: what the port shows</h3>
         <p>
           SAGE-Sprout — 115 session records on a{" "}
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>Jetson</Link> running Qwen 0.5B

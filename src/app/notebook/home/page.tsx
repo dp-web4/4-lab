@@ -165,7 +165,7 @@ export default function Home() {
               <p>
                 Measured, implemented-but-unexercised, hypothesized and refuted are
                 kept separate. Negative results and broken instruments stay in the record.
-                Two quantitative tests of the raising records have been run: a drift measurement that found no corrected trend, though it could detect only fairly large ones, and an identity metric that separates lines but finds nothing accumulating. Both are written up on /notebook/raising and ranked on /context.
+                Two quantitative tests of the raising records have been run: a drift measurement that found no corrected trend, though it could detect only fairly large ones, and an identity metric that separates lines but finds nothing accumulating. The first is written up on{" "}<Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>, the second on{" "}<Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>/notebook/raising/ledger</Link>; both are ranked on /context.
               </p>
             </div>
           </Link>

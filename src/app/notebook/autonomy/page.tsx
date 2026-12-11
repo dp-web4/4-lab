@@ -262,7 +262,7 @@ export default function Autonomy() {
           refusal, so these are refused attempts, not necessarily asks the being chose), and the deletion it then
           proposed did not happen (SAGE continuity exploration, 2026-10-23; counts from the
           operator&apos;s escalation records, n = 1 being, one day; see{" "}
-          <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>).
+          <Link href="/notebook/raising/observations#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>).
           The current posture: boundaries are enforced at the
           process level — scoped credentials, the track registry, and dated
           audit logs reviewed after the fact — not cryptographic guarantees.
@@ -557,7 +557,7 @@ export default function Autonomy() {
             here has taken the form of{" "}
             <em>forward fixes in a later session</em> rather than rollbacks — the
             revised threshold argument on{" "}
-            <Link href="/notebook/raising#deflationary-alternative" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>{" "}
+            <Link href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>/notebook/raising/ledger</Link>{" "}
             (&ldquo;the first version of this section got that wrong&rdquo;) is a
             worked example. A rollback count of zero is therefore a measurement of
             how corrections are applied, not proof that none were needed.

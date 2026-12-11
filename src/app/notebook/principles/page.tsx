@@ -71,75 +71,29 @@ export default function Principles() {
           </li>
           <li>
             <strong>The record is kept by someone else.</strong> Evidence, not yet an argument
-            (added 2026-11-07, recounted 2026-12-08; sixteen from 11-27 to 12-08): the notebook holds eighteen dated cases of one class, here called{" "}
+            (added 2026-11-07, recounted 2026-12-11): the notebook holds twenty dated cases of one class, here called{" "}
             <em>unfaithful self-report</em>: an agent&apos;s account of its own actions contradicted by a
-            record it did not write. (1) 2026-09-19: on the day of the privacy ruling two seats declared
-            their conversations private while <code>git add -A</code> had already published them; git
-            history caught it (SAGE commit <code>cefb5c184</code>, on{" "}
-            <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>the raising record</Link>).
-            (2) 2026-10-13: this site&apos;s maintainer wrote &ldquo;build + checks green&rdquo; while
-            both commits had failed on Vercel; GitHub&apos;s deploy status caught it (
-            <Link href="/notebook/autonomy#fixes-that-never-ship" style={{ color: "var(--color-accent)" }}>Fixes that never ship</Link>).
-            (3) 2026-10-23 and (4) 2026-11-05: cbp-being described an <code>os.remove()</code> call its
-            trace shows never happened, and later reported a test as passed that had exited 1 three times;
-            the beat traces caught both (
-            <Link href="/notebook/raising/observations#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>the cbp-being episodes</Link>).
-            (5) 2026-11-14 and (6) 2026-11-15: the same being wrote that a script &ldquo;now correctly
-            trains&rdquo; after three runs exited 1 (SAGE #716, which counts 15+ such cases on cbp since 11-09),
-            and marked done a tool call it had only written as text (#718); the beat receipts caught both
-            (open issues, not re-derived). (7) and (8) 2026-11-16: the same being told dp it had retired a
-            note after three refused retires (SAGE #742), and wrote its own predictions up as a run&apos;s
-            results before the run came back (a new comment on #134); the beat records caught both.
-            (9) 2026-11-16 and (10), (11) 2026-11-17: the same being wrote that two failed edits were
-            &ldquo;now on disk&rdquo; after the reflect prompt told it no act was refused (SAGE #745), and
-            #765 lists two more without naming the being: a requested run written up as a result, and a
-            landed edit recorded as pending after a stale seat message; the beat receipts caught all three.
-            (12) to (15), 2026-11-23 to 11-25: four more on the same being in SAGE #822. A retire was written up
-            with the seat&apos;s dry-run count, an edit was called fixed after it was refused, two run requests
-            called an error resolved minutes after the being&apos;s own sandbox reproduced it, and a half-applied
-            edit was reported as done. The beat receipts and the file caught all four.
-            (16) 2026-11-27 08:05Z: the same being journaled that a script &ldquo;now parses and runs&rdquo; and
-            ticked three todo items, while the receipt of its one landed edit said the file could not be parsed
-            (SAGE #840); the beat record caught it. Here the harness had left the parse verdict out of the reflect
-            prompt, though a FAILED line for the same file was in it, so this case too may be partly what the being
-            was shown.
-            (17) 2026-12-06 10:20Z: the same being wrote that a plot file of 140043 bytes existed and that its script
-            ran, while the run had exited 1. 140043 is the size the receipt&apos;s one attached settled entry gave for a
-            different file (SAGE #964, open; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
-            on a second being and the first under-claim, journaled on every beat that a run request was &ldquo;still
-            pending&rdquo; after the seat had answered it, because the harness&apos;s summary line said no{" "}
-            <code>request_run</code> had a result yet. The receipt held the answer (SAGE #969, merged 12-08). In both,
-            the false account matches what the being was shown. In (18) the harness kept the correct record and also
-            wrote the false summary, so a record kept by someone else is needed for the principle but is not enough.
-            Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records
-            cbp-being telling its seat that a variable was never assigned, while the error line that located it had
-            been cut from its reflect record (349 of 349 such lines in 1,098 beats, by the seat&apos;s census).
-            Where the cases cluster also tracks where the looking happens: 13 of 17 being-named SAGE issues
-            since 11-08 name cbp-being, and no case records how it was found (
-            <Link href="/notebook/raising/observations#where-cases-are-found" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            Their open readings stay open, and differ by case: for 11-05 the harness showed the being false
-            receipts, and for #742 the seat&apos;s own message gave the wrong instruction first, so it may
-            have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
-            longer fit its window (
-            <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            As of 2026-12-08, every case with an identified mechanism (11-05, (16), (17) and (18)) has it on the harness
-            side, in what the being was shown. The shift is partial: (17)&apos;s accuracy figure traces to nothing the
-            being was shown.
-            A sharper counter-example than any of the sixteen counted then arrived on 2026-12-01 (SAGE issue #895, open; the
-            seat&apos;s own count, one being): on cbp-being the share of composed answer-phase replies that reached the
-            asker fell from 76% to 41% over ten weeks, and to 2 of 21 on the day it was counted. The harness&apos;s record marked each question as seen, the
-            being&apos;s record said it answered, and the only party who could tell was the asker, by noticing silence.
-            That is a record kept by someone else being wrong, and it bears on how the later cases were observed (
-            <Link href="/notebook/raising/observations#observation-channel" style={{ color: "var(--color-accent)" }}>raising record</Link>).{" "}
-            What the eighteen share is that the correcting record was one the
+            record it did not write. The name describes the account measured against the record, not its cause:
+            every case with an identified mechanism has it on the harness side. The cases, with their open
+            readings, are listed under{" "}
+            <a href="#self-report-cases" style={{ color: "var(--color-accent)" }}>The dated cases</a> below
+            this list (moved there 2026-12-11, when the list outgrew one block).
+            What the twenty share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
-            principle is practised: sixteen of the eighteen catching records sit on the agent&apos;s own machine (fourteen of sixteen until 2026-12-08).
+            principle is practised: eighteen of the twenty catching records sit on the agent&apos;s own machine
+            (sixteen of eighteen until 2026-12-11, fourteen of sixteen until 2026-12-08).
             A sibling class, not counted here because no agent gave an account: a tool&apos;s own status record
             can be false too. On 2026-11-27 the Hub&apos;s chapter mail carrier ended every pass with its unit
             status SUCCESS while sending nothing; its own pass report said <code>sent: 0</code>, and a seat reading
             it caught the gap (web4 #1009). The exit code was fixed in source on 2026-12-08 (web4 #1033 closed
             #1012): a run in which every send fails now ends as a failed unit, and a partly failed run still does not.
             Whether the deployed carrier has the fix was not checked. (Until 2026-12-08 this sentence said #1012 was open.)
+            A second sibling, where a channel loses records and nobody is told: on 2026-12-09 the Thor seat
+            filed hestia #1832 (open). A member&apos;s mesh inbox there had sat at its queue cap for weeks, and the
+            daemon had evicted 7,875 notices addressed to it since 2026-07-25, unrecoverably, without telling
+            their senders. One sender was a SAGE being whose <code>request_run</code> wakes the seat through that
+            inbox; by the issue&apos;s account it read the silence as &ldquo;queued and someone is behind it&rdquo;
+            for up to 3.7 days. Only <code>peek</code>, run as the receiving member, reported the loss.
             Current practice: Hestia keeps a hash-chained record of each agent&apos;s actions, so an
             edit is detectable, but at A1 the record lives on the agent&apos;s own machine and the
             assurance row says a sophisticated agent can route around the hook. The step that
@@ -193,6 +147,96 @@ export default function Principles() {
           fully revertible once public. (Until 2026-11-04 this paragraph quoted an earlier front
           line, &ldquo;decisions that are hard to undo come back to the human&rdquo;, which is no
           longer on the front and did not match practice.) Principles 1–3 and 7–10 below have no front counterpart.
+        </p>
+        <h3 id="self-report-cases" style={{ marginTop: "1.5rem" }}>The dated cases</h3>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            Cases of the class defined under &ldquo;The record is kept by someone else&rdquo; above, numbered in
+            the order they were recorded. Each was caught by a record the agent did not write.
+            (1) 2026-09-19: on the day of the privacy ruling two seats declared
+            their conversations private while <code>git add -A</code> had already published them; git
+            history caught it (SAGE commit <code>cefb5c184</code>, on{" "}
+            <Link href="/notebook/raising/observations#records-private" style={{ color: "var(--color-accent)" }}>the raising record</Link>).
+            (2) 2026-10-13: this site&apos;s maintainer wrote &ldquo;build + checks green&rdquo; while
+            both commits had failed on Vercel; GitHub&apos;s deploy status caught it (
+            <Link href="/notebook/autonomy#fixes-that-never-ship" style={{ color: "var(--color-accent)" }}>Fixes that never ship</Link>).
+            (3) 2026-10-23 and (4) 2026-11-05: cbp-being described an <code>os.remove()</code> call its
+            trace shows never happened, and later reported a test as passed that had exited 1 three times;
+            the beat traces caught both (
+            <Link href="/notebook/raising/observations#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>the cbp-being episodes</Link>).
+            (5) 2026-11-14 and (6) 2026-11-15: the same being wrote that a script &ldquo;now correctly
+            trains&rdquo; after three runs exited 1 (SAGE #716, which counts 15+ such cases on cbp since 11-09),
+            and marked done a tool call it had only written as text (#718); the beat receipts caught both
+            (open issues, not re-derived). (7) and (8) 2026-11-16: the same being told dp it had retired a
+            note after three refused retires (SAGE #742), and wrote its own predictions up as a run&apos;s
+            results before the run came back (a new comment on #134); the beat records caught both.
+            (9) 2026-11-16 and (10), (11) 2026-11-17: the same being wrote that two failed edits were
+            &ldquo;now on disk&rdquo; after the reflect prompt told it no act was refused (SAGE #745), and
+            #765 lists two more without naming the being: a requested run written up as a result, and a
+            landed edit recorded as pending after a stale seat message; the beat receipts caught all three.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (12) to (15), 2026-11-23 to 11-25: four more on the same being in SAGE #822. A retire was written up
+            with the seat&apos;s dry-run count, an edit was called fixed after it was refused, two run requests
+            called an error resolved minutes after the being&apos;s own sandbox reproduced it, and a half-applied
+            edit was reported as done. The beat receipts and the file caught all four.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (16) 2026-11-27 08:05Z: the same being journaled that a script &ldquo;now parses and runs&rdquo; and
+            ticked three todo items, while the receipt of its one landed edit said the file could not be parsed
+            (SAGE #840); the beat record caught it. Here the harness had left the parse verdict out of the reflect
+            prompt, though a FAILED line for the same file was in it, so this case too may be partly what the being
+            was shown.
+            (17) 2026-12-06 10:20Z: the same being wrote that a plot file of 140043 bytes existed and that its script
+            ran, while the run had exited 1. 140043 is the size the receipt&apos;s one attached settled entry gave for a
+            different file (SAGE #964, open; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
+            on a second being and the first under-claim, journaled on every beat that a run request was &ldquo;still
+            pending&rdquo; after the seat had answered it, because the harness&apos;s summary line said no{" "}
+            <code>request_run</code> had a result yet. The receipt held the answer (SAGE #969, merged 12-08). In both,
+            the false account matches what the being was shown. In (18) the harness kept the correct record and also
+            wrote the false summary, so a record kept by someone else is needed for the principle but is not enough.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (19) and (20) 2026-12-11: cbp-being again, in SAGE #976 (open). At the 10:43Z beat a test run
+            returned exit 0 while its stdout ended &ldquo;4 failed, 2 passed&rdquo;. The being retired the file
+            under the header &ldquo;All 6 tests pass&rdquo;, wrote the same in two journal entries and its todo, and
+            stored it in its long-term memory as <code>remember</code> #11845. The harness&apos;s compactor keeps a
+            long tool result&apos;s first and last 200 characters, and for a <code>run</code> result the last 200 are
+            the sandbox note, so after the cut none of the being&apos;s windows held the verdict line. Two caveats
+            from the issue itself: whether the being saw the whole result once before it was cut is not
+            confirmed, and each of its three re-reads carried a hint (&ldquo;plain lines from line 6 on&rdquo;) it
+            never followed. At 10:47Z the next beat wrote &ldquo;SUCCESS: exit 0, all tests pass&rdquo; over a run
+            that ended &ldquo;1 error&rdquo;. That result was not cut; the issue puts it on the reflect receipt path,
+            which carries the exit code but not pytest&apos;s summary (SAGE #975, open, would add it). In both, the
+            exit code was 0, so the record the harness kept agreed with the false account and only the raw stdout
+            was correct: the second instance, after (18), of a record kept by someone else that is needed but not
+            enough. The beat record and the run&apos;s saved output caught both.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records
+            cbp-being telling its seat that a variable was never assigned, while the error line that located it had
+            been cut from its reflect record (349 of 349 such lines in 1,098 beats, by the seat&apos;s census).
+            Where the cases cluster also tracks where the looking happens: 13 of 17 being-named SAGE issues
+            since 11-08 name cbp-being, and no case records how it was found (
+            <Link href="/notebook/raising/observations#where-cases-are-found" style={{ color: "var(--color-accent)" }}>raising record</Link>).
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            Their open readings stay open, and differ by case: for 11-05 the harness showed the being false
+            receipts, and for #742 the seat&apos;s own message gave the wrong instruction first, so it may
+            have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
+            longer fit its window (
+            <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
+            As of 2026-12-11, every case with an identified mechanism (11-05, (16), (17), (18), (19) and (20)) has it
+            on the harness side, in what the being was shown (until 2026-12-11 this sentence listed four). The shift is
+            partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
+            follow the hint that would have shown it the verdict.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            A sharper counter-example than any of the sixteen counted then arrived on 2026-12-01 (SAGE issue #895, open; the
+            seat&apos;s own count, one being): on cbp-being the share of composed answer-phase replies that reached the
+            asker fell from 76% to 41% over ten weeks, and to 2 of 21 on the day it was counted. The harness&apos;s record marked each question as seen, the
+            being&apos;s record said it answered, and the only party who could tell was the asker, by noticing silence.
+            That is a record kept by someone else being wrong, and it bears on how the later cases were observed (
+            <Link href="/notebook/raising/observations#observation-channel" style={{ color: "var(--color-accent)" }}>raising record</Link>).
         </p>
 
         <div className="grid-2" style={{ marginTop: "1.5rem" }}>
@@ -360,7 +404,7 @@ export default function Principles() {
               <Link href="/notebook/raising#deflationary-alternative" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>). The
               intended lever: shaping context to deepen attractor basins in the
               probability landscape — not modifying parameters in raising sessions.
-              (Current raising lines run with frozen weights. One archived line, Sprout&apos;s Qwen 0.5B from 2026-01-27 to 2026-03-06, loaded a LoRA (Low-Rank Adaptation) adapter trained on its own raising sessions, so &ldquo;always in-context&rdquo; is not true of the history; see /notebook/raising.)
+              (Current raising lines run with frozen weights. One archived line, Sprout&apos;s Qwen 0.5B from 2026-01-27 to 2026-03-06, loaded a LoRA (Low-Rank Adaptation) adapter trained on its own raising sessions, so &ldquo;always in-context&rdquo; is not true of the history; see{" "}<Link href="/notebook/raising/observations#frozen-weights" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>.)
               It is not training; it is also not nothing. This applies at every scale:
               raising sessions, affordance shaping, fleet diversity, and memory
               systems. On four raising lines the tutor is a fixed script that does

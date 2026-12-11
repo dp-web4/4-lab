@@ -387,7 +387,7 @@ export default function Fleet() {
           which is the number the portability claim actually rests on. Those 115 were not all run on frozen
           weights: by session number, 45 of them, sessions 46–113 from 2026-01-27 to 02-22, loaded a LoRA adapter
           trained on the line&apos;s own raising exchanges; see{" "}
-          <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>. The last two before the
+          <Link href="/notebook/raising/observations#frozen-weights" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>. The last two before the
           port did not, and TinyLlama on CBP loaded none. So part of the pre-port behavior was in weights, and the
           port left those weights behind. If the line still looked recognizable afterwards, that leans toward the
           state-file hypothesis below, but &ldquo;recognizable&rdquo; was never measured, so it settles nothing.) This is the kind of
@@ -407,7 +407,7 @@ export default function Fleet() {
           does not explain came from TinyLlama alone, 42 minutes apart on the first evening, with the
           identity file unchanged apart from its session count. Sampling variation in one
           small model can produce that; it is not evidence of a drift across the port (details on{" "}
-          <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>; until 2026-09-16 this
+          <Link href="/notebook/raising/observations#port-identity" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>; until 2026-09-16 this
           paragraph said the self-description drifted while the inputs did not). Across longer spans the
           identity record is rewritten after every session by a Claude consolidator, so whether a line&apos;s
           inputs held steady is unchecked. The working hypothesis we took from it, which none of this tests:

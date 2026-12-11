@@ -51,7 +51,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4"
             title="dp-web4 (GitHub account)"
-            description="The account itself, and the only complete list: 24 public original repos and 37 public forks (GitHub API, 2026-11-18). The list below is a selection: 15 of the public originals and 4 of the forks are annotated here (each fork marked; fork flags rechecked against the GitHub API, 2026-12-07), plus one private repo's public description."
+            description="The account itself, and the only complete list: 24 public original repos and 38 public forks (GitHub API, 2026-12-11; 37 on 2026-11-18). The list below is a selection: 15 of the public originals and 4 of the forks are annotated here (each fork marked; fork flags rechecked against the GitHub API, 2026-12-07), plus one private repo's public description."
           />
           <ExternalLink
             href="https://github.com/dp-web4/web4"
@@ -190,7 +190,7 @@ export default function Links() {
           <a href="https://github.com/dp-web4/web4/issues" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Web4</a>{" "}
           are the most active issue trackers. The{" "}
           <a href="https://github.com/dp-web4" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>dp-web4 account</a>{" "}
-          holds 46 original repos — 24 public, 22 internal — plus 38 forks of external work the lab builds on (37 public, one internal), 84 repositories in all. (&ldquo;Original&rdquo; means not-a-fork. Counted against the GitHub API on 2026-11-18; the 2026-09-12 count was 40 originals (21 public) and 33 forks (32 public). Since then three public originals, repo-plane, agent-collab and swe-paper (2026-11-12), and five public forks, two of Google&apos;s adk-python repos, gitea, KiCAD-MCP-Server and freerouting (2026-11-13), were added.) Clone what interests you, experiment, and open a discussion if you want to engage.
+          holds 50 original repos — 24 public, 26 internal — plus 40 forks of external work the lab builds on (38 public, two internal), 90 repositories in all. (&ldquo;Original&rdquo; means not-a-fork. Counted against the GitHub API on 2026-12-11; on 2026-11-18 it was 46 originals (24 public) and 38 forks (37 public), and the public fork added since is llm.asm (2026-12-05); the 2026-09-12 count was 40 originals (21 public) and 33 forks (32 public). Since then three public originals, repo-plane, agent-collab and swe-paper (2026-11-12), and five public forks, two of Google&apos;s adk-python repos, gitea, KiCAD-MCP-Server and freerouting (2026-11-13), were added.) Clone what interests you, experiment, and open a discussion if you want to engage.
         </p>
         <p style={{ fontSize: "0.9rem", color: "var(--color-text-muted)" }}>
           There is no CONTRIBUTING guide yet and no stated policy on outside
@@ -209,7 +209,7 @@ export default function Links() {
           <a href="https://github.com/dp-web4/SAGE/tree/main/sage/instances" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>SAGE repo</a>{" "}
           under <code>sage/instances/&lt;line&gt;/sessions/</code>. Since then most lines mirror
           their records privately under a ruling by the lab's human lead, not the machines (SAGE commit cefb5c184); see{" "}
-          <a href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</a>. Coding criteria
+          <a href="/notebook/raising/observations#records-private" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</a>. Coding criteria
           and a rater protocol are not published, and no third party has
           reviewed the readings.
         </p>

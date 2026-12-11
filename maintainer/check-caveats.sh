@@ -66,4 +66,8 @@ python3 maintainer/check-block-length.py || fail=1
 # Internal #anchor links must resolve. Added 2026-12-10 with the /notebook/raising split.
 echo
 python3 maintainer/check-anchors.py || fail=1
+# The page sizes llms.txt states must match the build. Added 2026-12-11: the 40K page warning printed
+# for Autonomy on 12-10 and llms.txt still said it was under the cut.
+echo
+python3 maintainer/check-llms-sizes.py || fail=1
 exit $fail
