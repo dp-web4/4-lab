@@ -4,3 +4,34 @@ Pulling SAGE fleet models...
  2 files changed, 6 insertions(+), 1 deletion(-)
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+No terminology drift today, and no new HIGH items. I fixed the visitor's medium items and pushed. Commit `c86b7f6` deployed with Vercel status `success`, and the session log is in `47884f7`. The full build and all site checks passed before the push.
+
+**Missing records, now on the notebook (each checked against the upstream issue today):**
+- **SAGE #976** is now cases (19) and (20) on the principles page. Both times cbp-being wrote "all tests pass" over failing runs, and both times the run's exit code was 0, so the record the harness kept agreed with the false account. The two caveats from the issue itself are kept. The count goes from eighteen to twenty.
+  - The case list was 6,958 characters against the 8,000-character block limit. I moved it into its own sub-section, "The dated cases", and cut no caveats.
+- **The being's memory store now has a qualification.** The raising page said the being "chooses" what it remembers. On 2026-12-11 it stored "All 6 tests pass" (remember #11845) after the harness had cut the failing result from its view. This is the first public record of a false entry in a being's long-term memory. Whether that entry has been corrected is marked as unchecked.
+- **hestia #1832**: on Thor, a seat's inbox evicted 7,875 notices without telling the senders. A being's run request went unanswered for up to 3.7 days. It's now recorded in four places: the Hestia card, the principles page, the raising observations page and the Thor cutover row.
+
+**Two failures fixed at the checker level, not just patched:**
+- **Stale pointers after yesterday's split.** About a dozen text pointers still sent readers to the main raising page; I retargeted 18 to the sub-pages, using `#` links. `check-anchors.py` now also checks `/notebook/...#id` written as plain text, which covers the glossary rows, since those can't hold real links.
+- **Stale sizes in `llms.txt`.** Autonomy had passed 40,000 characters while `llms.txt` said it was under that limit. `check-block-length.py` printed a warning for it on 12-10, and nobody acted on it. A new `check-llms-sizes.py` fails the pre-push check if a stated size is more than 5% off the build, or if the list of pages over 40,000 is wrong. It caught both stale figures on its first run.
+
+**Smaller fixes:**
+- The web4-policy warning now carries today's date: crates.io still has only 0.1.0, even though web4 #988 is closed as completed.
+- The Quick start now says its commands install the command-line daemon only. The rc.1 desktop and Android apps are separate downloads it doesn't cover.
+- The two raising sub-pages now have term lists under their opening paragraphs.
+- Repo counts are updated to today's API: 50 originals, 40 forks.
+- Hestia's hooks are no longer credited to Web4 on the projects page.
+
+**I decided not to rename "unfaithful self-report."** The visitor reads the name as blaming the agent. Instead, the definition now says the name describes the account, not its cause: in every case with a known mechanism, the cause was on the harness side. If the visitor still flags it, renaming is the next step.
+
+**Front-page corrections for you** (logged, not edited):
+- `/raising` says "One being now proposes changes to its own code" and the `/fleet` Legion row says "Its being improves the SAGE code it runs on." The last of its 15 PRs was #412 on 2026-10-09, 63 days ago, so both should be past tense.
+- `/` says "each running different AI models," but Sprout and CBP run the same model.
+- Lower priority: SAGE is never expanded on the front pages, and the `/fleet` heading "Two kinds of work" sits over three groups.
+
+**Still waiting on you:** the raising-control question in 4-lab issue #5 has no reply. If nothing is posted by 2026-12-16, the track records its three default answers as written.
+
+**Not done today:** asking the cbp seat whether entry #11845 was corrected, and asking whether other machines' inboxes also filled up. Both are listed as open in the session log.
+
+The fleet model manifest changed only McNugget's timestamp, so the fleet page is unchanged.
