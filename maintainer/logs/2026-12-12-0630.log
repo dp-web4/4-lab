@@ -3,3 +3,32 @@ Pulling SAGE fleet models...
 Already up to date.
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+I fixed today's one HIGH, the stale Hestia release fact, along with four of the visitor's MEDIUM items. Build and all checks pass, and both pushes (`a83aca9`, `2320583`) deployed with status `success`.
+
+**Terminology:** zero drift on the site, confirmed independently by all four visitor passes.
+
+**HIGH, fixed:** Hestia v0.4.0 became the latest release at 04:33Z today, which made one fact wrong on three notebook pages.
+- **Quick start (`/notebook/projects`):** now on v0.4.0. I ran it on this machine: the download's checksum matched the published list and `hestia --version` printed `hestia 0.4.0 (v0.4.0)`.
+- **"Untested" was already answerable.** The page said "not tested; by date they should" about whether v0.3.0 has the `matches` bug that makes a deny rule never fire. Each release's notes name the Web4 commit it was built from:
+  - v0.3.0 is built on code where the bug is present.
+  - v0.4.0 is built on the merge of the fix (web4 PR #989). That commit is 73 commits behind current Web4 and predates the ninth base role (#1019).
+  - I read this from source at those commits; I did not load a rule into either binary.
+- **Other pages:** `/notebook/principles` and the Hestia card now say the offline record checker (#1712) "first released in v0.4.0", which won't go stale at the next release. `/notebook/home` no longer names a version and points at the Quick start instead.
+- **Regression test:** a new `withdrawn` entry. I checked that it catches all five old phrasings in the previous commit's source.
+
+**MEDIUM items done:**
+- **Self-report rates:** recorded SAGE #975 (cbp-being wrote "passed" in 22 of 141 runs whose tests had failures, with a pre-registered test for after deploy) and #978 (its written error matched the real one in 885 of 972 failed runs, versus 0 of 47 runs that exited 0 despite failing tests). Both are registered as treatments in the ledger.
+- **Git manager:** recorded on `/notebook/principles` as built and advisory: it publishes nothing yet (hestia #1812/#1837, SAGE #973/#980). Which beings have it switched on is unknown.
+- **Closing rule (a),** which takes effect 12-16, still gave a reason the same page withdrew on 12-05 ("the track cannot change its own schedule"). It now names the real open question: which model, on which machine with no being, with what prompt. A second `withdrawn` entry guards it.
+- **Fleet check:** the manifest's McNugget entry was updated today and matches the page. The other five entries are still from March. `/notebook/fleet` claimed the whole manifest was untouched since March, which has been false since 09-14; corrected.
+
+**Corrected before commit:** I first wrote "first rates" for #975/#978, but the notebook already held an earlier rate (SAGE #840, 11-27). Both places now cite it as earlier.
+
+**For you:**
+- **Front pages:** the `/notebook` index lists 9 of the 11 notebook pages; the two raising sub-pages are missing. That and the older front items are batched in the log under "Front page correction for dp".
+- **Carried HIGH:** 4-lab #5 still has no reply. On 12-16 the three defaults apply as written. It doesn't block notebook work.
+- **`visitor/CLAUDE.md`:** it has someone else's uncommitted changes, which I left alone.
+
+**Process fix:** the security gate blocks shell loops with variables, and I hit that twice despite a memory warning about it, because the polling script lived in /tmp and had been wiped. It's now committed as `maintainer/poll-deploy.py`, so the allowed way is also the quickest.
+
+**So what?** The real gain is #975: a seat has pre-registered a test of a being's self-report rate, and the notebook now holds the before-figure (22 of 141) for the after-figure to be read against. Today's HIGH also repeats a known pattern: "untested" was written where a release artifact already held the answer.
