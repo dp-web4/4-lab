@@ -1687,6 +1687,20 @@
       "pattern": "eight base roles|eight base-mandatory roles|one of eight base roles|six of the eight base roles",
       "unless": "until 2026-12-09",
       "why": "web4 #1019 (merged 2026-12-08 22:49Z) made Membership the ninth base-mandatory role (society-roles.md §2.10). The count is owned by /notebook/context#base-roles; other pages point there. Visitor P3, 2026-12-09."
+    },
+    {
+      "id": "hestia-latest-is-v030",
+      "withdrawn": "2026-12-12",
+      "pattern": "latest public release is v0\\.3\\.0|v0\\.3\\.0 is (still )?Latest|source,? but not in a release|in source, not in a release|by date they should",
+      "unless": "until (that day|2026-12-12)",
+      "why": "gh release list -R dp-web4/hestia (2026-12-12): v0.4.0 is Latest, published 2026-12-12 04:33 UTC. Its notes pin Web4 57b7c89b (= web4 #989 merge, Matches fixed); v0.3.0 pins 31990db7 (Matches => false), so 'by date they should' was answerable. GitHub compare v0.4.0...1089717 (hestia #1712 merge) is behind_by 0, so chain-export is in a release. Visitor P1/P2/P3 2026-12-12 HIGH."
+    },
+    {
+      "id": "single-family-blocker-is-schedule",
+      "withdrawn": "2026-12-12",
+      "pattern": "cannot change its own\\s+schedule",
+      "unless": "until 2026-12-12|Nor is schedule all",
+      "why": "/notebook/autonomy#cross-family-blocker-corrected (2026-12-05): a local non-Claude model is on the visitor host's PATH and was run once; the open item is which model on which being-free machine with what prompt. Closing rule (a), due 2026-12-16, still gave the withdrawn schedule reason (visitor P4 2026-12-12)."
     }
   ]
 }

@@ -58,7 +58,7 @@ export default function RaisingObservations() {
           run the loop the name describes has not been traced, so there it is
           untested, not refuted. &ldquo;We don&apos;t create new behaviors&rdquo;
           is a hypothesis too. The scramble control below is what would test it,
-          and the archived Sprout LoRA line did update weights on the model&apos;s
+          and the archived Sprout LoRA (low-rank adaptation: training a small set of added weights) line did update weights on the model&apos;s
           own outputs. One more place where the records and the paragraph part: since 2026-11-21 the posture (<Link href="/notebook/context#being-posture" style={{ color: "var(--color-accent)" }}>glossary</Link>)
           every being reads on every beat names one behavior and asks for it (&ldquo;When nothing seems to be
           asked of you, that is a stall too … pick one&rdquo;; SAGE #688, see{" "}
@@ -246,7 +246,7 @@ export default function RaisingObservations() {
           line. Its table is the first rate rather than a case: over cbp-being&apos;s beats after #716, a reflect
           claimed a .py file &ldquo;parses&rdquo; in 3 of 38 beats whose last receipt said it could not (8%) and in
           84 of 985 whose receipt said it could (9%). The claim does not follow the verdict. The PR says N=38 is small
-          and that this measures the gap, not an effect. (Recorded 2026-11-27; sixteen dated cases.)
+          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; twenty by 2026-12-11, counted on /notebook/principles. Later rates with denominators, SAGE #975 and #978, are there too.)
         </p>
         <p id="where-cases-are-found">
           <strong style={{ color: "var(--color-text-primary)" }}>Where the cases are found (added 2026-11-17).</strong>{" "}

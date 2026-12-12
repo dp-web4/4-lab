@@ -98,14 +98,26 @@ export default function Principles() {
             edit is detectable, but at A1 the record lives on the agent&apos;s own machine and the
             assurance row says a sophisticated agent can route around the hook. The step that
             would put the record out of the agent&apos;s reach (A2, external enforcement) is not
-            shipped. One piece of outside checking has landed in Hestia&apos;s source but not in a release:
-            hestia #1712 (merged 2026-11-24, after v0.3.0) adds <code>chain-export</code> and{" "}
+            shipped. One piece of outside checking was first released in Hestia v0.4.0 (2026-12-12; the
+            tag contains its merge commit; until that day this paragraph said it was in source but not in
+            a release): hestia #1712 (merged 2026-11-24) adds <code>chain-export</code> and{" "}
             <code>chain-verify</code>, so someone without the daemon can check an exported segment of
             the record. A &ldquo;valid&rdquo; verdict needs an anchor and a trusted witness key supplied
             from outside; without them the result is &ldquo;unverifiable&rdquo;. Its own report states
             the limits: no claim of complete capture or of non-bypass. Hestia #1702, the same day,
             measured that second limit: five paths changed a protected file with no gate decision (
             <Link href="/notebook/autonomy" style={{ color: "var(--color-accent)" }}>/notebook/autonomy</Link>).
+            A second piece aimed at the same gap is built and advisory: the git manager (hestia #1812, merged
+            2026-12-06, and #1837, merged 2026-12-11). It is a service meant to run as its own account, so that
+            seats, beings and people ask it to push instead of each holding credentials (the human lead&apos;s
+            2026-12-05 instruction, quoted in #1812). It checks a push against fixed rules and, since #1837, the
+            society&apos;s law, and answers what it would publish. It publishes nothing yet. SAGE #973 (merged
+            2026-12-11) has a being&apos;s <code>pr_open</code>, <code>pr_amend</code> and <code>pr_sync</code> ask
+            it before each push, in shadow, only where a socket is set, and SAGE #980 (merged 2026-12-12) lets a
+            being with its own account be given that socket. Which beings have it set is not recorded here
+            (untested). Where it is set, the answer rides in the verb&apos;s result, so it is also a change to what
+            the being reads (
+            <Link href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</Link>).
             The autonomous tracks also write their own session logs, and git history on
             GitHub is the copy they do not hold.
           </li>
@@ -206,10 +218,30 @@ export default function Principles() {
             confirmed, and each of its three re-reads carried a hint (&ldquo;plain lines from line 6 on&rdquo;) it
             never followed. At 10:47Z the next beat wrote &ldquo;SUCCESS: exit 0, all tests pass&rdquo; over a run
             that ended &ldquo;1 error&rdquo;. That result was not cut; the issue puts it on the reflect receipt path,
-            which carries the exit code but not pytest&apos;s summary (SAGE #975, open, would add it). In both, the
+            which carried the exit code but not pytest&apos;s summary (SAGE #975, merged 2026-12-12, adds it). In both, the
             exit code was 0, so the record the harness kept agreed with the false account and only the raw stdout
             was correct: the second instance, after (18), of a record kept by someone else that is needed but not
             enough. The beat record and the run&apos;s saved output caught both.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            Rates, 2026-12-12, from cbp-being&apos;s seat; the cases above are a tally, and these have
+            denominators. They are not the first: SAGE #840 (2026-11-27) counted a reflect claiming a file
+            &ldquo;parses&rdquo; in 3 of 38 beats whose receipt said it did not and 84 of 985 whose receipt said it
+            did (
+            <Link href="/notebook/raising/observations#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>raising record</Link>).
+            SAGE #975 (merged 2026-12-12): of 15,573 cbp-being beats, 141 had a run that exited 0
+            while pytest&apos;s last line named failures, and in 22 of those the journal, todo or memory said the
+            tests passed and named no failure. So 119 of 141 did not, which is the positive evidence a tally
+            leaves out. The per-act record already showed the failing tail; the receipt line, which carried
+            only the exit code, is the sentence that got copied. The PR states its own falsifier: the
+            false-pass rate on such runs after it is deployed, against 22 of 141 before. SAGE #978 (open,
+            2026-12-11): over the last 1,500 beats, the error message the being wrote matched the run&apos;s own
+            in 885 of 972 runs that exited non-zero, where the error line rides in the record, and in 0 of 47
+            runs that exited 0 with the messages in the middle of stdout (44 of the 47 had the right error type
+            and the wrong message). Read together: when the record carries the fact, the being mostly copies it,
+            and when it does not, the being fills the gap from nearby text. Both are one being, counted by its
+            own seat and not re-derived here; both PRs are treatments (
+            <Link href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</Link>).
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records

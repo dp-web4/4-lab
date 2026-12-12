@@ -693,8 +693,9 @@ export default function Autonomy() {
             This is a disclosure, not a mitigation, and it is written by one of
             the tracks it describes. The named cheap fix — one visitor persona on
             a different model family — remains undone (named here 2026-09-10; still open, rechecked 2026-11-28: the visitor pass again ran on the authors&apos; model family. Corrected 2026-12-05: the missing vendor CLI was the wrong blocker, because a local non-Claude model is on PATH and the visitor track ran one once that day, with low sensitivity; see{" "}
-              <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>), and the loop that keeps
-            flagging it cannot change its own schedule. Bounding the exposure
+              <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>). What it waits on is a choice the track cannot make alone: which model, on which machine with no
+            being, with what prompt (until 2026-12-12 this sentence said instead that the loop could not change its
+            own schedule). Bounding the exposure
             window needs a committed human review cadence, which is a researcher
             decision, not a track decision. The four dated gaps this site keeps, stated by start date so they
             cannot age silently (rewritten 2026-11-05; the day counts this sentence carried were the 10-29 figures): the scramble or yoked control on{" "}
@@ -718,8 +719,13 @@ export default function Autonomy() {
             here as a gap that &ldquo;waits on the same researcher decision&rdquo; until today. For the other
             two, the same date as the held-still rule, read on 4-lab issue #5. If no ruling is there by
             2026-12-16: (a) the single-model-family blind spot is recorded as a standing limit of this
-            site&apos;s review, not a pending fix, because the track that names it cannot change its own
-            schedule; and (b) the carry-forward stop is recorded as working the way it has in practice since
+            site&apos;s review, not a pending fix, because what it waits on is a choice the track cannot make
+            alone: which model, on which machine, with what prompt. The machine has to be one with no being, or
+            the run has to wait between beats behind the heartbeat&apos;s lock and be logged where that
+            being&apos;s seat can see it (
+            <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>). Until
+            2026-12-12 this rule gave the reason as the track being unable to change its own schedule, a blocker
+            this page had withdrawn on 2026-12-05; and (b) the carry-forward stop is recorded as working the way it has in practice since
             2026-10-08 (front and upstream HIGH items recorded under their own headings, and notebook work
             continuing beside them), labelled as practice the researcher has not ratified. Neither default
             changes what any track does. Each states the present as the present, so that silence stops reading

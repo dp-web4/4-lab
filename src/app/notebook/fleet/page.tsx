@@ -86,10 +86,13 @@ export default function Fleet() {
           They are model <em>tags as the fleet runs them</em>, which will not always
           match a vendor&apos;s marketing name. E4B and E2B are Gemma 4&apos;s
           &ldquo;effective 4B&rdquo; and &ldquo;effective 2B&rdquo; edge variants &mdash;
-          named for the memory footprint they run in, not their raw parameter count. Known gap: the shared fleet model
-          manifest in the SAGE repo has not been updated since 2026-03-08, so it
-          currently disagrees with this page — the manifest is the stale side, and
-          reconciling it is an open item on the fleet, not on this site.
+          named for the memory footprint they run in, not their raw parameter count. Known gap: five of the six entries in the shared fleet model
+          manifest in the SAGE repo have not been updated since 2026-03-08, so they
+          disagree with this page. The manifest is the stale side, and
+          reconciling it is an open item on the fleet, not on this site. The sixth, McNugget&apos;s, has been
+          rewritten by its own raising script since 2026-09-14 and matches this page (Gemma 4 12B on ollama,
+          entry dated 2026-12-12, read that day). The manifest lists six machines; HUB and pub are not in it.
+          (Until 2026-12-12 this sentence said the whole manifest was untouched since 2026-03-08.)
         </p>
 
         <h2 style={{ marginTop: "2rem" }}>Machines by pool</h2>

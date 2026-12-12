@@ -27,8 +27,9 @@ export default function Home() {
           <a href="https://github.com/dp-web4/web4" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Web4</a>;
           for local agent governance see{" "}
           <a href="https://github.com/dp-web4/hestia" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Hestia</a>{" "}
-          (it runs on the lab&apos;s machines; its latest public release is v0.3.0 from 2026-11-02, with the daemon, desktop app and Android app; source has moved on since the tag; see the{" "}
-          <Link href="/notebook/projects#quick-start" style={{ color: "var(--color-accent)" }}>Quick start</Link>).
+          (it runs on the lab&apos;s machines; public releases ship the daemon, desktop app and Android app, and source moves on after each tag; the current release, its Web4 commit and what this site checked of it are in the{" "}
+          <Link href="/notebook/projects#quick-start" style={{ color: "var(--color-accent)" }}>Quick start</Link>;
+          until 2026-12-12 this line named a version, and it went stale the day v0.4.0 shipped).
         </p>
       </section>
 
