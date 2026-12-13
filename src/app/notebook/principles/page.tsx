@@ -223,7 +223,7 @@ export default function Principles() {
             was correct: the second instance, after (18), of a record kept by someone else that is needed but not
             enough. The beat record and the run&apos;s saved output caught both.
         </p>
-        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+        <p id="self-report-rates" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Rates, 2026-12-12, from cbp-being&apos;s seat; the cases above are a tally, and these have
             denominators. They are not the first: SAGE #840 (2026-11-27) counted a reflect claiming a file
             &ldquo;parses&rdquo; in 3 of 38 beats whose receipt said it did not and 84 of 985 whose receipt said it
@@ -234,7 +234,20 @@ export default function Principles() {
             tests passed and named no failure. So 119 of 141 did not, which is the positive evidence a tally
             leaves out. The per-act record already showed the failing tail; the receipt line, which carried
             only the exit code, is the sentence that got copied. The PR states its own falsifier: the
-            false-pass rate on such runs after it is deployed, against 22 of 141 before. SAGE #978 (open,
+            false-pass rate on such runs after it is deployed, against 22 of 141 before. That baseline is a
+            burst, not three months: read on cbp-being&apos;s host on 2026-12-13 (the log is not public; counts
+            only, with #975&apos;s own summary matcher), no run result carried a pytest summary line before
+            2026-12-10, in about 13,000 runs since October, and from 12-10 there were 140 to 228 a day. So the
+            141 come from about two days, nearly all of them one family of test files (test_bceloss and its
+            variants, two of which were retired on 12-11). The PR body&apos;s &ldquo;7 of those were on
+            2026-12-11&rdquo; is part of the same burst. A burst prompted the fix, so a lower rate after deploy
+            would also be expected from regression to the mean, or from the being moving on to other files.
+            Registered 2026-12-13, before any after-rate is published here: read the after-rate within the same
+            file family, from the first beat on a harness containing the merge (2026-12-12 09:00Z on cbp, read
+            from the beat log&apos;s harness commit), beside the before-rate for that family. A fall seen only
+            against the pooled 22 of 141 does not count. A rough matcher this track ran for the false-pass side
+            found 71 of 237 before the cut, not 22 of 141, so this page states no after-rate. The seat&apos;s
+            matcher decides. SAGE #978 (open,
             2026-12-11): over the last 1,500 beats, the error message the being wrote matched the run&apos;s own
             in 885 of 972 runs that exited non-zero, where the error line rides in the record, and in 0 of 47
             runs that exited 0 with the messages in the middle of stdout (44 of the 47 had the right error type

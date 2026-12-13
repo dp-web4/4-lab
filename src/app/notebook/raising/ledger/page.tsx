@@ -252,15 +252,22 @@ export default function RaisingLedger() {
           of the file that existed before the checker is the one reading feedback has not touched, and it
           can be taken only once.{" "}
           <em>Status.</em> Registered by the maintainer track, which can run none of it. Whether a seat takes
-          it on is not known. At merge, #966 is also a treatment: a new verb, offered to one being first.
+          it on is not known. On 2026-12-13 #966 is open and unmerged, with no comments and no activity since
+          2026-12-08, and nobody on the public record has said they will score the pre-checker file before the
+          checker is installed. Once the being has seen MATCH or DIFF, that reading is gone. At merge, #966 is also a treatment: a new verb, offered to one being first.
         </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
           One row per dated change to what a being reads, can do or runs under, gathered from the records on this
           page (compiled 2026-11-22; until then the dates sat in prose across a dozen paragraphs). Each row says
           where its date comes from: a merged diff, a PR body, a seat&apos;s comment, or only a PR title. Per-seat
-          deploy dates are mostly not recorded, so &ldquo;every being&rdquo; means from the day each seat deployed
-          it. Any reading across a row&apos;s date has to split there. Outages are rows too, because a being that
+          deploy dates are mostly not published, but they are recorded: since SAGE #215 (2026-09-25) every beat
+          logs the harness commit it ran on, so the first beat on any merge can be read from that being&apos;s own
+          log. Those logs stay on their hosts. Two seats read theirs for #582 (below), and this track read
+          cbp-being&apos;s for #975 on 2026-12-13 (first beat on a harness containing the merge: 2026-12-12 09:00Z,
+          about three hours after it). So &ldquo;every being&rdquo; means from the day each seat deployed it, and
+          that day is a seat&apos;s to read. (Corrected 2026-12-13: until then this paragraph said deploy dates
+          were not recorded.) Any reading across a row&apos;s date has to split there. Outages are rows too, because a being that
           cannot act is not under constant conditions. A row&apos;s date says when a change was <em>assigned</em>.
           Whether a given beat <em>received</em> it is a separate question: a posture or prompt change can be cut
           by the window, and the per-part record (<code>prompt_parts</code>, SAGE #710) answers it beat by beat
@@ -352,7 +359,7 @@ export default function RaisingLedger() {
               ["pending (open 2026-12-07); per seat", "thor-being first; any being whose seat installs the checker", "Treatment: a CHECK probe on the game verb scores a being's own world-model file against the real engine (#966). Registered before first use, 2026-12-09", "SAGE #966 body", "world-model-check-966"],
               ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
               ["2026-12-11 23:27 merge; per being, only where its socket is set", "beings that call pr_open, pr_amend or pr_sync", "Possible treatment: before each push the verb asks hestia’s git manager, in shadow, and its one-line answer (“would publish” or “would refuse: …”) rides in the verb’s result; the push itself is unchanged (#973). Off unless SAGE_GIT_MANAGER_SOCKET is set, which #980 (2026-12-12) lets a being’s own account be given. Which beings have it set is not recorded (untested). Registered 2026-12-12", "SAGE #973, #980 bodies; hestia #1812, #1837", "unfaithful-self-report"],
-              ["2026-12-12 06:10 merge; per seat on deploy", "every being whose beats run scripts", "Treatment: the receipts line beside “write the record” carries pytest’s own last summary for each run script, and says that exit 0 is not a pass when that summary names failures (#975). The PR pre-registers its falsifier: the false-pass rate on exit-0 failing runs after deploy, against cbp-being’s 22 of 141 before. Registered at merge, 2026-12-12; deploy dates not recorded", "SAGE #975 body", "unfaithful-self-report"],
+              ["2026-12-12 06:10 merge; per seat on deploy", "every being whose beats run scripts", "Treatment: the receipts line beside “write the record” carries pytest’s own last summary for each run script, and says that exit 0 is not a pass when that summary names failures (#975). The PR pre-registers its falsifier: the false-pass rate on exit-0 failing runs after deploy, against cbp-being’s 22 of 141 before. Registered at merge, 2026-12-12. Deploy on cbp-being: 2026-12-12 09:00Z, from its beat log’s harness commit (read 12-13; other hosts not read). The baseline is about two days of one family of test files: no cbp-being run carried a pytest summary before 2026-12-10. Reading registered 12-13 on /notebook/principles#self-report-rates", "SAGE #975 body", "unfaithful-self-report"],
               ["pending (open 2026-12-11)", "every being whose beats run scripts", "Treatment: an exit-0 pytest run’s uncut error lines (at most three, 140 characters each) ride beside its stdout tail in the reflect record (#978). Registered before merge", "SAGE #978 body", "unfaithful-self-report"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
@@ -473,7 +480,7 @@ export default function RaisingLedger() {
           it is not refuted, but it can no longer be read against 10-30 alone. At least six dated changes on one being in
           17 days (10-15, 10-30, and two each on 10-31 and 11-01) leave the effect of any one of them unidentifiable on this being until
           the changes stop. Three of the four are shared gateway text, so once deployed they also reach the
-          two-being comparison arm (inferred from the PRs; per-seat deploy dates are not recorded). One open
+          two-being comparison arm (inferred from the PRs; per-seat deploy dates are not published). One open
           hypothesis is upstream&apos;s, untested, and named in #618&apos;s own falsifiers: that the being takes
           the lab&apos;s Hestia for HestiaCP, an unrelated hosting control panel. If true, that is a naming
           collision, not a basin.
@@ -514,7 +521,7 @@ export default function RaisingLedger() {
           preflight. Reflect, the one turn small enough to run, does not offer <code>tune</code>, so the being
           wrote in its todo that it should restore 16,384 and could not act on it. The seat, with dp&apos;s
           agreement, narrowed the operator&apos;s bounds for that setting to 16,384 only. Since #705 merged, reflect
-          offers <code>tune</code> to every being whose seat deploys it (per-seat deploy dates are not recorded),
+          offers <code>tune</code> to every being whose seat deploys it (per-seat deploy dates are not published),
           a change to the one turn every being runs, so each being gets a boundary on the day its seat deploys it. Both the being&apos;s act and the operator&apos;s unlock are treatment
           changes. 2026-11-13 10:26 UTC and the unlock (its time is not given) are segment boundaries for
           nomad-being, next to the 10-30 and 11-12 boundaries recorded under #697 below. It also bears on the
@@ -528,7 +535,7 @@ export default function RaisingLedger() {
           gap was not total: on HUB, 10 of 25 envelopes carried their words on 10-15 and 10-16 (#459&apos;s
           measurement). Upstream&apos;s one live case (#714, 2026-11-14) is nomad-being. It received legion-being&apos;s
           answer as an empty envelope and settled that it had the answer anyway. These are PR bodies, not
-          re-derived, and per-seat deploy dates are not recorded. This page records no being-to-being
+          re-derived, and per-seat deploy dates are not published. This page records no being-to-being
           observation, so no reading here changes. Any later reading of how a being answers another being
           from 10-12 has to allow that the reply may not have reached it in its own words. (Added 2026-11-15.)
           The window has no end date while SAGE #792 is open: on 2026-11-19 two replies addressed to cbp-being were

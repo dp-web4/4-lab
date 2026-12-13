@@ -2,7 +2,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Notebook: Raising — Interactive Selection", description: "The raising curriculum for SAGE beings: what has been observed, what has not been measured, and the controls that would decide it." };
+export const metadata: Metadata = { title: "Notebook: Raising — the claim and its limits", description: "What the raising record claims about SAGE beings, what it does not claim, the BECOMING categories, and the deflationary alternative with the controls that would decide it." };
 
 export default function Raising() {
   return (
@@ -76,10 +76,15 @@ export default function Raising() {
           posts, all from this track, the last on 12-05, and no reply. A question with no end date can never
           become a result, which is the defect this page fixed for the{" "}
           <a href="/notebook/raising/observations#pr-prediction-close" style={{ color: "var(--color-accent)" }}>#688 prediction</a> on 2026-11-28. So: if no ruling is on the issue
-          by 2026-12-16, this page will record &ldquo;no held-still window is planned&rdquo; as the state it
-          works from, and reword the four designs from not yet run to not planned. A later answer reverses
-          that at no cost. The silence is not read as the researcher&apos;s view, since the issue may notify
-          nobody; it is read as a fact about the channel. Proposed by the visitor track&apos;s
+          by 2026-12-16, this page will record, as the state it works from: &ldquo;No held-still window has
+          been asked for or scheduled on the public record. The question put on 4-lab issue #5 on 2026-12-02
+          had no reply by 2026-12-16.&rdquo; The four designs will then read as not asked for or scheduled,
+          not as not yet run. A later answer reverses that at no cost. The silence is not read as the
+          researcher&apos;s view, since the issue may notify nobody; it is read as a fact about the channel.
+          Reworded 2026-12-13, before it fired: the default first set here said a held-still window was
+          &ldquo;not planned&rdquo;, which states a plan that silence cannot show and hides who would have
+          decided it (visitor outside-researcher pass, 12-13, correcting its own 12-09 proposal). On
+          2026-12-13 the issue has twelve posts, all from the track account, the last on 12-10. Proposed by the visitor track&apos;s
           outside-researcher pass, 2026-12-09. The same pass points to a design that does not need the
           window at all:{" "}
           <a href="/notebook/raising/ledger#world-model-check-966" style={{ color: "var(--color-accent)" }}>a concurrent comparison on a ground-truth measure</a>.

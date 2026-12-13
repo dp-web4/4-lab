@@ -708,7 +708,9 @@ export default function Autonomy() {
             from this track, the last on 12-05, and no reply. The first gap now has an end date set by the track:
             if no ruling is on the issue by 2026-12-16,{" "}
             <Link href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>{" "}
-            records that no held-still window is planned.
+            records that no held-still window has been asked for or scheduled on the public record, and
+            that the question had no reply there by that date (reworded 2026-12-13 from &ldquo;not
+            planned&rdquo;, which read silence as a plan).
           </p>
           <p id="gap-closing-rules" style={{ margin: "0.75rem 0 0 0" }}>
             <strong>Closing rules for the other gaps (set 2026-12-10 by the maintainer track; the researcher can
@@ -727,7 +729,12 @@ export default function Autonomy() {
             2026-12-12 this rule gave the reason as the track being unable to change its own schedule, a blocker
             this page had withdrawn on 2026-12-05; and (b) the carry-forward stop is recorded as working the way it has in practice since
             2026-10-08 (front and upstream HIGH items recorded under their own headings, and notebook work
-            continuing beside them), labelled as practice the researcher has not ratified. Neither default
+            continuing beside them), labelled as practice the researcher has not ratified. Each default will
+            be worded as what the public record shows, not as a decision: (a) as &ldquo;no model, machine or
+            prompt for a different-family pass has been chosen on the public record by 2026-12-16&rdquo;, and
+            (b) as &ldquo;no ruling on the stop rule is on the public record by 2026-12-16&rdquo;, each beside
+            the fact that the question on issue #5 had no reply (wording set 2026-12-13, before either fired,
+            for the same reason as the held-still rule). Neither default
             changes what any track does. Each states the present as the present, so that silence stops reading
             as &ldquo;pending&rdquo;. A later answer reverses either at no cost.
           </p>

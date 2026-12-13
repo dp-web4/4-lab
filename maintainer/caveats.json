@@ -1701,6 +1701,20 @@
       "pattern": "cannot change its own\\s+schedule",
       "unless": "until 2026-12-12|Nor is schedule all",
       "why": "/notebook/autonomy#cross-family-blocker-corrected (2026-12-05): a local non-Claude model is on the visitor host's PATH and was run once; the open item is which model on which being-free machine with what prompt. Closing rule (a), due 2026-12-16, still gave the withdrawn schedule reason (visitor P4 2026-12-12)."
+    },
+    {
+      "id": "deploy-dates-not-recorded",
+      "withdrawn": "2026-12-13",
+      "pattern": "deploy dates (are )?(mostly )?not recorded",
+      "unless": "until then this paragraph said",
+      "why": "/notebook/raising/ledger#treatment-ledger intro (2026-12-13): since SAGE #215 (2026-09-25) every beat logs its harness commit, so per-seat deploy dates are recorded on each host; they are not published. Read for cbp-being: #975 first beat on a harness containing the merge 2026-12-12 09:00Z."
+    },
+    {
+      "id": "held-still-not-planned-default",
+      "withdrawn": "2026-12-13",
+      "pattern": "held-still window (is|was|will be) (not )?planned|no held-still window is planned",
+      "unless": "Reworded 2026-12-13|reworded 2026-12-13",
+      "why": "/notebook/raising#held-still-close (2026-12-13, before the 12-16 rule fired): silence on 4-lab issue #5 cannot show a plan; the default reads 'not asked for or scheduled on the public record' (visitor P4 2026-12-13)."
     }
   ]
 }
