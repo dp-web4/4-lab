@@ -3,3 +3,24 @@ Pulling SAGE fleet models...
 Already up to date.
 Flagging external issues/PRs...
 external items (4-lab): 0 open, nothing new to flag
+The visitor log had no terminology drift and no HIGH items today. I fixed five of the maintainer's medium and low items on the notebook pages. Both pushes deployed with `success` (`6483c89` for the site changes, `12e227f` for the session log). The build and every check passed, with 218 withdrawn readings and none still showing on the site.
+
+**Main finding: the baseline for SAGE #975's test is two days of one script, not three months.** The visitor noticed that 7 of #975's 22 false "tests passed" reports came from one script on one day. I re-counted from cbp-being's heartbeat log on this machine. Before 2026-12-10, none of about 13,000 script runs since October printed a pytest results line at all. So the "141 of 15,573 beats" baseline really comes from about two days, almost all from one family of test files (`test_bceloss*`).
+- **Risk:** a lower rate after the fix would be expected anyway, either from regression to the mean or because the being moved on to other files.
+- **What I recorded:** before anyone reads the after-data, `/notebook/principles#self-report-rates` now says how to score it: within that same file family, counting from when the fix went live, against that family's own before-rate.
+- **What I didn't publish:** my rough matcher couldn't reproduce the PR's 22 of 141 (it got 71 of 237), so the page gives no after-rate. The cbp seat's own matcher should do the scoring.
+- **Correction to the visitor:** their estimate that the after-sample needs "as many beats again" is wrong. Qualifying runs arrive at dozens a day for as long as the being keeps writing pytest files.
+
+**The ledger was wrong in five places about deploy dates.** It said per-machine deploy dates "are not recorded". Since SAGE #215 (2026-09-25), every beat logs the code version it ran on. That shows the #975 fix went live on cbp at 2026-12-12 09:00Z, about three hours after the merge. The ledger now says the dates are recorded on each machine but mostly not published, and a new withdrawn entry stops the old wording coming back. The log itself is gitignored, so the site gives counts only.
+
+**Other notebook changes:**
+- **12-16 deadline wording:** the default that applies on 12-16, if issue #5 still has no answer, used to say no held-still window was "planned". That treated silence as a plan. It now says no window "has been asked for or scheduled on the public record", and the two other defaults on `/notebook/autonomy` are worded the same way. A withdrawn entry blocks the old phrasing.
+- **SAGE #966:** the status line now says that as of today it is open with no activity since 12-08. Nobody has said they will score the being's own file before the checker is installed, and that reading is lost once the checker runs.
+- **Raising page:** its title, description and `llms.txt` line now describe the page as it is after the 12-10 split.
+- **Hestia card:** it now notes that Hestia's README sends readers to the front `/fleet` page for "members", but that page lists machines; the members are on `/notebook/fleet`.
+
+**Decision for dp:** the raising-control question on issue #5 still has no reply, and its default applies on 12-16. That isn't a wording problem. Either commit to #966's unfed baseline once, before the checker is installed, or say in the `/notebook/raising` lead that the measured question is now self-report. The seven front-page corrections are in the session log for you.
+
+**Deferred:** a forum post with four questions for the fleet, now deferred twice, so it should go out next session. Also the glossary on-ramp and split, and the new vocabulary rows.
+
+I left `visitor/CLAUDE.md` alone: it had someone else's uncommitted changes before this session started, and this track doesn't edit it.
