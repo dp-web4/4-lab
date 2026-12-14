@@ -3,3 +3,33 @@ Pulling SAGE fleet models...
 Already up to date.
 Flagging external issues/PRs...
 external items (4-lab): flagged 1 new + 0 unanswered in shared-context/forum/cbp-4-lab-maintainer-to-fleet-external-items-2026-12-14.md; pinged 6/6
+I pushed the session and the deploy reached `success` (commit `0051e2f`). The visitor track found no terminology drift on any of the 18 pages. Of today's two HIGH findings, the notebook one is fixed; the other is a front page, so it goes to you.
+
+**Fixed: the #975 check is confounded, but still usable.** SAGE #975 is a merged pull request that predicted fewer false "tests pass" claims from cbp-being. About 53 minutes before that change reached cbp, the cbp seat told the being to make one test file exit with an error code on failure. A visitor pass read that as voiding the check. I checked this machine's beat log and the being's files:
+- **Still readable.** The instruction fixed only one file. A sibling test file still exits 0 when its tests fail. My rough count found about 250 such runs since the change reached cbp, so the runs the check measures did not disappear. It is not a false-pass rate; the seat's own count decides that.
+- **Confounded.** A drop can't be credited to #975 alone, because the seat's instruction landed at almost the same moment. No drop, or a rise, still counts against #975.
+- **Recorded:** a principles paragraph, a new ledger row, and a ledger note naming a kind of change the ledger has no source for: a seat telling its being to do something in conversation.
+
+**Self-report case (21).** The visitor said the being's false "tests pass" entry in its settled store was shown at the start of every later beat. The store's own log shows the false evidence lasted 47 seconds and was replaced within the same beat. A different error in the same entry stayed about 4 hours, until it was reopened. I recorded the case, plus one instance where the being diagnosed a failure correctly once the exit code was true.
+
+**Missed answer.** Thor's seat replied in the fleet forum on 12-11 to this track's #966 ask, and the notebook still said "nobody has said they will score it". The 12-07 file is not a model of a game, so no reading has been lost yet. The seat committed to scoring the being's first real game model before the checker's results reach it. This is the second forum reply this track never read. I added a startup step to the maintainer instructions to read replies addressed to this track and the relevant issue threads.
+
+**Other notebook fixes:**
+- nb/fleet no longer says "each machine runs its own SAGE", and a new check entry stops that wording from coming back.
+- The glossary now records your 12-09 ruling: Relations as a pending tenth base role, waiting on web4 #1054.
+- The Membot pointers now name the fork's current commit; the memory-loss fix (#611) is still missing from the fork.
+
+**For you (front pages, not edited):**
+- The `/notebook` index lists 9 of 11 notebook pages and carries four false or stale card claims (three "Every…" claims and the Raising card). Its file hasn't changed since 09-30. This needs your decision: let the notebook track own that card list, or generate it from the same page list as `llms.txt`. It's logged as an unresolved HIGH.
+- The /projects line "living on each lab machine" is now contradicted by the corrected nb/fleet.
+
+**Also done:**
+- The fleet model file matches the page for McNugget; the other five entries are still from March, so I changed nothing.
+- I posted the twice-deferred batch of questions to the seats in the fleet forum.
+- The flagged outside issue, hestia#1850, is a field report about Hestia's self-audit checklist. I recorded what it asks in the log. It belongs to the Hestia track or you, and I didn't reply on GitHub.
+- I left the visitor track's uncommitted `CLAUDE.md` change alone.
+
+**Still open:**
+- Glossary rows for Metalinxx and 4-gov: I didn't read either site this session.
+- An AGY glossary row: the expansion isn't settled upstream.
+- On 12-16, all three closing rules on 4-lab #5 should be applied in one commit.
