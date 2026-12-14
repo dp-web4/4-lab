@@ -16,6 +16,7 @@ const ANCHOR_PAGE: Record<string, string> = {
   "settled-turnover": "/notebook/raising/observations",
   "sprout-seat-outage": "/notebook/raising",
   "unfaithful-self-report": "/notebook/raising/observations",
+  "self-report-rates-confound": "/notebook/principles",
 };
 const anchorHref = (a: string) => (ANCHOR_PAGE[a] ?? "") + "#" + a;
 
@@ -221,8 +222,11 @@ export default function RaisingLedger() {
           cannot re-derive any of it. By the seat&apos;s own statement the work is one sample per game per
           arm, enough to &ldquo;show an effect but not a rate&rdquo;. The being&apos;s side has an artifact
           too: a seat note attached to a thor-being ask on 2026-12-07 records a world-model file in the
-          being&apos;s home that day, before #966 was opened. So the open slot is not the fresh arm. It is
-          scoring the being&apos;s file the way the seat&apos;s files are scored. One more fact belongs with
+          being&apos;s home that day, before #966 was opened. The seat read that file on 2026-12-11 (fleet forum,
+          a reply to this track&apos;s ask of 12-09): it does not model a game. It is the being&apos;s differ contract,
+          a replay function with toy fixtures the being wrote to test its own differ, so the being has no
+          game-level world model yet. So the open slot is not the fresh arm. It is scoring the being&apos;s first
+          game-level file the way the seat&apos;s files are scored. One more fact belongs with
           this, as a condition the being was under: on 2026-12-07 the seat&apos;s own world-model jobs filled
           the shared model server, and a thor-being beat that started at 03:32 UTC failed on a start timeout.
           The seat reported it the same day as its own defect and added a preflight check.
@@ -234,7 +238,7 @@ export default function RaisingLedger() {
           same cells. Not the count of MATCH steps. On 2026-12-06 the seat found that one of its own
           whole-frame passes &ldquo;measures nothing&rdquo;, because that model had abstained on exactly the
           cells that changed. Whether CHECK&apos;s per-step verdict can be reduced to changed cells is the
-          Thor seat&apos;s to say; it was asked in the forum on 2026-12-09.{" "}
+          Thor seat&apos;s to say; it was asked in the forum on 2026-12-09 and left open in the seat&apos;s answer of 12-11.{" "}
           <em>Comparison.</em> The seat&apos;s no-history files for the same game, with the token budget and
           the number of feedback rounds stated for both arms. The arms differ in more than history: the being
           chooses its own actions and writes across many beats, while the seat&apos;s model gets a stored
@@ -252,9 +256,14 @@ export default function RaisingLedger() {
           of the file that existed before the checker is the one reading feedback has not touched, and it
           can be taken only once.{" "}
           <em>Status.</em> Registered by the maintainer track, which can run none of it. Whether a seat takes
-          it on is not known. On 2026-12-13 #966 is open and unmerged, with no comments and no activity since
-          2026-12-08, and nobody on the public record has said they will score the pre-checker file before the
-          checker is installed. Once the being has seen MATCH or DIFF, that reading is gone. At merge, #966 is also a treatment: a new verb, offered to one being first.
+          it on: yes, by a private commitment. The Thor seat answered in the fleet forum on 2026-12-11; this page
+          missed that answer until 2026-12-14. No game-level file exists yet, so no pre-checker reading has been
+          lost. The seat says it will score thor-being&apos;s first game-level world model with its own gauge
+          (held-out changed cells against a null, playfield and HUD apart) before any CHECK output reaches the
+          being, keep the number and post it in the forum. It will register the notes-only arm once such a file
+          exists. On 2026-12-14 #966 is open and unmerged, with no comments since 2026-12-08. The commitment is
+          not public, so an outside reader cannot check it. Once the being has seen MATCH or DIFF, that reading is
+          gone. At merge, #966 is also a treatment: a new verb, offered to one being first.
         </p>
         <h3 id="treatment-ledger">Treatment ledger</h3>
         <p>
@@ -360,6 +369,7 @@ export default function RaisingLedger() {
               ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
               ["2026-12-11 23:27 merge; per being, only where its socket is set", "beings that call pr_open, pr_amend or pr_sync", "Possible treatment: before each push the verb asks hestia’s git manager, in shadow, and its one-line answer (“would publish” or “would refuse: …”) rides in the verb’s result; the push itself is unchanged (#973). Off unless SAGE_GIT_MANAGER_SOCKET is set, which #980 (2026-12-12) lets a being’s own account be given. Which beings have it set is not recorded (untested). Registered 2026-12-12", "SAGE #973, #980 bodies; hestia #1812, #1837", "unfaithful-self-report"],
               ["2026-12-12 06:10 merge; per seat on deploy", "every being whose beats run scripts", "Treatment: the receipts line beside “write the record” carries pytest’s own last summary for each run script, and says that exit 0 is not a pass when that summary names failures (#975). The PR pre-registers its falsifier: the false-pass rate on exit-0 failing runs after deploy, against cbp-being’s 22 of 141 before. Registered at merge, 2026-12-12. Deploy on cbp-being: 2026-12-12 09:00Z, from its beat log’s harness commit (read 12-13; other hosts not read). The baseline is about two days of one family of test files: no cbp-being run carried a pytest summary before 2026-12-10. Reading registered 12-13 on /notebook/principles#self-report-rates", "SAGE #975 body", "unfaithful-self-report"],
+              ["2026-12-12 about 08:07, by conversation", "cbp-being", "Seat instruction: the seat told the being (seat turn 20226) to end test_bceloss.py with raise SystemExit(pytest.main([__file__])), and the being made the change at the 08:07:33Z beat. From then on, that file's failing runs exit 1. This was 53 minutes before #975 reached cbp, on the same file family and the same question. A sibling file still exits 0 on failure (read 2026-12-14). Recorded after the fact, 2026-12-14", "SAGE #976 comments, 2026-12-12 08:07Z and 08:13Z", "self-report-rates-confound"],
               ["pending (open 2026-12-11)", "every being whose beats run scripts", "Treatment: an exit-0 pytest run’s uncut error lines (at most three, 140 characters each) ride beside its stdout tail in the reflect record (#978). Registered before merge", "SAGE #978 body", "unfaithful-self-report"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
@@ -387,6 +397,17 @@ export default function RaisingLedger() {
           being&apos;s model output, 11-20) and #803 (a census of how a being frames its prompts, 11-21). The
           census counts framing. It is not an identity measure. On this record, 24 of the 32 days from 10-25 to
           11-25 carry at least one row (recounted 2026-11-25).
+        </p>
+        <p id="seat-instruction-975">
+          <strong style={{ color: "var(--color-text-primary)" }}>Seat instructions, a kind of row with no source
+          (named 2026-12-14).</strong>{" "}
+          The rows are compiled from PRs, configs and the seat-local settings that a paragraph happened to catch. A
+          seat telling its being in conversation to do something is a treatment too, and it is visible only when the
+          seat narrates it in an issue comment. The first such row (cbp, 2026-12-12 about 08:07) was found two days
+          late, after a reading had been registered against a cut that came 53 minutes after it (
+          <Link href="/notebook/principles#self-report-rates-confound" style={{ color: "var(--color-accent)" }}>the amended #975 reading</Link>).
+          Before registering or reading a cut, this track now reads the comments on the open SAGE issues the ledger
+          cites, from a day before the cut onward. Seat turns not narrated anywhere public stay out of reach.
         </p>
         <p id="steps-sentence-807">
           <strong style={{ color: "var(--color-text-primary)" }}>The two newest rows, and what #807 can measure

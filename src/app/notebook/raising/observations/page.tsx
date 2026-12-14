@@ -490,9 +490,9 @@ export default function RaisingObservations() {
             <Link href="/notebook/projects" style={{ color: "var(--color-accent)" }}>the Membot card</Link>).
             Upstream membot fixed it on 2026-12-02 (commit a2adb093, &ldquo;save_cartridge: a destination name is
             not a reason to write&rdquo;), after its 2026-11-17 license change. The dp-web4 fork has not taken the fix:
-            at its main, 393ab3b, <code>save_cartridge</code> still refuses only when nothing is mounted <em>and</em> no
+            at its main, 95faa5a (2026-12-08), <code>save_cartridge</code> still refuses only when nothing is mounted <em>and</em> no
             name is given, the condition #611 describes, and CBP&apos;s clone sits on that commit (checked
-            2026-12-07).
+            2026-12-14; the two fork commits since 393ab3b, the main read on 12-07, touch only <code>membot_rest_bridge.py</code>).
             Nobody has counted whether any other being lost memories this way. Recorded 2026-12-07; before
             then this notebook did not mention the loss.
           </li>

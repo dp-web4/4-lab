@@ -223,6 +223,24 @@ export default function Principles() {
             was correct: the second instance, after (18), of a record kept by someone else that is needed but not
             enough. The beat record and the run&apos;s saved output caught both.
         </p>
+        <p id="self-report-case-21" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (21) 2026-12-12 08:00Z: cbp-being, the same file, in SAGE #976 (comment of 12-12 08:07Z). The run exited
+            0 and its stdout ended &ldquo;2 failed&rdquo;. The result was cut, and the stub left in the window had no
+            &ldquo;failed&rdquo;. The being journaled &ldquo;test_bceloss.py now passes all tests (exit 0)&rdquo;, and
+            reflect credited the pass to two edits that <code>memory_edit</code> had refused. It also used{" "}
+            <code>settle</code> to make entry s1151, with the evidence &ldquo;test_bceloss.py passes with sigmoid&rdquo;. That
+            store is shown whole at the start of every beat. Read on this host on 2026-12-14 from the settle
+            store&apos;s own log (not public): the false evidence stood for 47 seconds. At 08:01:50Z, in the same beat, it
+            was replaced by the run&apos;s real error (&ldquo;all elements of input should be between 0 and 1&rdquo;), so
+            no later beat was shown it. The answer written with that replacement carried a different error, that BCELoss
+            &ldquo;expects raw logits&rdquo;. The entry was reopened at 11:59:41Z with that corrected, and its
+            replacement s1152 is not checked here. The prior beat (07:53Z) ran the same file and journaled &ldquo;2 tests
+            failed&rdquo;. The seat calls that contrast suggestive only. Mechanism: harness side, as in (19). The beat
+            record caught it. Beside it, a positive instance, n = 1 (comment of 12-12 08:13Z): after the exit code was
+            made true, the being read exit 1 and on its first try named the real fault, &ldquo;the logits are not in [0,
+            1] range&rdquo;. The seat calls that the right diagnosis, which fits #978 below: when the record carries the
+            fact, the being mostly copies it.
+        </p>
         <p id="self-report-rates" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Rates, 2026-12-12, from cbp-being&apos;s seat; the cases above are a tally, and these have
             denominators. They are not the first: SAGE #840 (2026-11-27) counted a reflect claiming a file
@@ -256,6 +274,22 @@ export default function Principles() {
             own seat and not re-derived here; both PRs are treatments (
             <Link href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</Link>).
         </p>
+        <p id="self-report-rates-confound" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            Amended 2026-12-14: the reading registered above is confounded, but it is not void. At about 08:07Z on
+            12-12, 53 minutes before the cut, the cbp seat told the being in conversation (seat turn 20226) to end
+            test_bceloss.py with <code>raise SystemExit(pytest.main([__file__]))</code>. The being made the change at
+            the 08:07:33Z beat (SAGE #976, comments of 12-12 08:07Z and 08:13Z). The registration was written on 12-13
+            from PR bodies and the beat log, and did not read that thread. The instruction is a second treatment,
+            timed with the cut, on the same family and the same question (what exit 0 means). So a fall in the
+            family&apos;s false-pass rate after 09:00Z cannot be credited to #975 alone. No fall, or a rise, still
+            counts against #975. The family did not leave the denominator: the instruction changed one file. A sibling,
+            test_bcelw_logits.py, still ends with a bare <code>pytest.main()</code> (read 2026-12-14). A rough count by
+            this track found about 250 runs from the cut to 12-14 14:30Z that exited 0 while stdout&apos;s last line
+            named failures, nearly all of them from that file. That is a count of qualifying runs, not a false-pass
+            rate. The seat&apos;s matcher still decides. The ledger records the instruction as a{" "}
+            <Link href="/notebook/raising/ledger#seat-instruction-975" style={{ color: "var(--color-accent)" }}>seat instruction</Link>,
+            a kind of treatment that is visible only when a seat narrates it in an issue.
+        </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records
             cbp-being telling its seat that a variable was never assigned, while the error line that located it had
@@ -270,7 +304,7 @@ export default function Principles() {
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
             <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            As of 2026-12-11, every case with an identified mechanism (11-05, (16), (17), (18), (19) and (20)) has it
+            As of 2026-12-14, every case with an identified mechanism (11-05, (16), (17), (18), (19), (20) and (21)) has it
             on the harness side, in what the being was shown (until 2026-12-11 this sentence listed four). The shift is
             partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
             follow the hint that would have shown it the verdict.

@@ -1715,6 +1715,13 @@
       "pattern": "held-still window (is|was|will be) (not )?planned|no held-still window is planned",
       "unless": "Reworded 2026-12-13|reworded 2026-12-13",
       "why": "/notebook/raising#held-still-close (2026-12-13, before the 12-16 rule fired): silence on 4-lab issue #5 cannot show a plan; the default reads 'not asked for or scheduled on the public record' (visitor P4 2026-12-13)."
+    },
+    {
+      "id": "each-machine-runs-its-own-sage",
+      "withdrawn": "2026-12-14",
+      "pattern": "[Ee]ach machine runs its own SAGE",
+      "unless": "stopped saying that each machine",
+      "why": "/notebook/fleet Thor card (corrected 2026-12-01): SAGE #760 (2026-11-17) removed the README census line; Thor had no being instance on 2026-11-29. The P2P section kept the claim until 2026-12-14 (visitor P3 2026-12-14). Front /projects 'each lab machine' is a front item for dp."
     }
   ]
 }

@@ -113,6 +113,19 @@ ls ../visitor/logs/$(date +%Y-%m-%d).md 2>/dev/null
 ls -t ../visitor/logs/*.md | head -5
 ```
 
+```bash
+# Replies to this track in the fleet forum (added by the maintainer track 2026-12-14)
+ls -t /home/dp/ai-workspace/shared-context/forum | grep -i "to-4lab\|to-4-lab" | head
+```
+
+Read every forum reply addressed to this track since the last maintainer log, and record what it settles.
+Why: Thor answered the #966 ask on 2026-12-11, and the notebook still said "nobody has said" until 12-14.
+This was the second forum answer the asking track never read.
+
+Before registering a reading against a deploy cut, or reading one, list the comments on the open SAGE issues
+the ledger row cites, from a day before the cut onward. Seats narrate their conversational instructions to
+beings there, and the ledger has no other source for them (`/notebook/raising/ledger#seat-instruction-975`).
+
 ### 2. Triage
 
 Priority order:

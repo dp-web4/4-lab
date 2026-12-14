@@ -286,9 +286,12 @@ export default function Fleet() {
 
         <h2 style={{ marginTop: "2rem" }}>Peer-to-peer, no central coordinator</h2>
         <p>
-          There is no master node. Each machine runs its own SAGE (Situation-Aware Governance Engine — the current name, kept; see the <Link href="/notebook/context#sage" style={{ color: "var(--color-accent)" }}>Glossary</Link>) instance, holds
-          its own identity, manages its own experience buffer and{" "}
+          There is no master node. A machine that runs a SAGE (Situation-Aware Governance Engine — the current name, kept; see the <Link href="/notebook/context#sage" style={{ color: "var(--color-accent)" }}>Glossary</Link>) instance runs its own: it holds
+          its own identity and manages its own experience buffer and{" "}
           <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>raising curriculum</Link>.
+          Not every machine runs one at a given time. Upstream stopped saying that each machine runs a being on
+          2026-11-17, and Thor had no being instance on 2026-11-29 (Thor card above). Corrected here 2026-12-14; the
+          Thor card had made this correction on 2026-12-01.
           Machines discover each other through a fleet manifest — a phone book,
           not a command center.
         </p>
