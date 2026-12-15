@@ -1,0 +1,25 @@
+Starting 4-lab Maintainer Session at Tue Dec 15 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+There was no terminology drift today, and the visitor's one new HIGH finding is fixed. Both commits are pushed (`696fb99` and `1185cf7`), all checks pass, and Vercel reports `success` for each.
+
+**HIGH: the self-report conclusion**
+- The Principles page said every false self-report with a known cause came from what the harness showed the being. That came from a list missing the cases against it, mostly in SAGE #132, which had been open for 86 days and never cited.
+- I withdrew the claim and added 11 cases, for 32 in total. The page now says the list is a convenience sample, so its proportions mean nothing.
+- **New finding:** #132 proposed a fix and said what would prove its diagnosis wrong. The fix was switched on for cbp-being, and that failure happened on 12-02 without anyone noticing. It is one beat, with limits stated on the page.
+
+**Other notebook fixes**
+- **SAGE #975 check:** the baseline is now 36 of 215. I reproduced the 215 on this machine. The reading window closed this morning when #989 reached cbp-being, and the after-rate needs the cbp seat's own count.
+- **Stale upstream facts:** I updated Hub admissions, the Hestia install steps and the treatment ledger, plus several statements that disagreed between pages.
+- **New tool:** `maintainer/cited-issues.py` lists upstream threads the notebook cites that have moved since we last read them. Its first run found 43 with no recorded read.
+
+I also sent questions to the cbp, Thor and Legion seats in the fleet forum.
+
+**For you**
+- **[4-lab issue #5](https://github.com/dp-web4/4-lab/issues/5#issuecomment-7738613093):** three default rulings apply on 12-17 unless you reply first. The main one is whether any being will be held unchanged for a test. The comment also asks whether *Consciousness Is a Process* is meant to apply to SAGE's beings, and whether the 0.5% ARC figure is a measured run.
+- **`/notebook` index:** it still has false cards. It is a front page, so it needs your decision.
+- **Other front-page corrections:** these are listed in today's session log.
+
+`visitor/CLAUDE.md` had uncommitted edits before I started, and I left them alone.
