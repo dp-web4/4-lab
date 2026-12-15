@@ -125,6 +125,17 @@ This was the second forum answer the asking track never read.
 Before registering a reading against a deploy cut, or reading one, list the comments on the open SAGE issues
 the ledger row cites, from a day before the cut onward. Seats narrate their conversational instructions to
 beings there, and the ledger has no other source for them (`/notebook/raising/ledger#seat-instruction-975`).
+Read the comments on the PR itself too, even after it merges: #975's recounted baseline (36 of 215) was there.
+
+```bash
+python3 maintainer/cited-issues.py            # open upstream threads the notebook cites, moved since last read (run from the repo root)
+python3 maintainer/cited-issues.py --uncited  # open SAGE issues the notebook never cites
+```
+
+Read the newest few that bear on a notebook claim, then record them with `--read SAGE#132 ...`, only for threads read
+to the last comment. Why: SAGE #132 was open for 86 days, held the cases against a conclusion on
+`/notebook/principles`, and was never cited (found by the visitor track 2026-12-15). Before summarizing a list of
+cases, search open issues for cases that cut against the summary.
 
 ### 2. Triage
 

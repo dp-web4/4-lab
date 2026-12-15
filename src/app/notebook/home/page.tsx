@@ -59,9 +59,9 @@ export default function Home() {
 
         <h2>What is being built</h2>
         <div className="grid-2">
-          <a href="https://github.com/dp-web4/web4" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
+          <div>
             <div className="card" style={{ borderTop: "3px solid #3b82f6" }}>
-              <h3 style={{ color: "#3b82f6" }}>Web4</h3>
+              <h3><a href="https://github.com/dp-web4/web4" target="_blank" rel="noopener noreferrer" style={{ color: "#3b82f6", textDecoration: "none" }}>Web4</a></h3>
               <p>
                 The open trust ontology: persistent identity, contextual trust,
                 scoped authority, witnessed action, machine-readable law and
@@ -72,7 +72,7 @@ export default function Home() {
                 remains draft in places.
               </p>
             </div>
-          </a>
+          </div>
 
           <a href="https://github.com/dp-web4/hestia" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
             <div className="card" style={{ borderTop: "3px solid #f59e0b" }}>
