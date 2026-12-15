@@ -38,7 +38,7 @@ export default function Links() {
           <ExternalLink
             href="https://4-life-ivory.vercel.app"
             title="4-Life"
-            description="Trust-native society research prototype (the repo's own description; the live site titles itself 'The Web4 Onramp' and opens as an educational explainer, with the simulation behind it) — agents, ATP (Allocation Transfer Packet) / ADP (Allocation Discharge Packet), and karma (the simulation's accumulated-standing score for an agent, derived from its past contributions — 4-Life's local stand-in for a T3/V3 reputation record, not a Web4 canonical term). Web4 in miniature."
+            description="Trust-native society research prototype (its README's tagline; GitHub's description field calls it the educational onramp to Web4, and the live site titles itself 'The Web4 Onramp' and opens as an educational explainer, with the simulation behind it) — agents, ATP (Allocation Transfer Packet) / ADP (Allocation Discharge Packet), and karma (the simulation's accumulated-standing score for an agent, derived from its past contributions — 4-Life's local stand-in for a T3/V3 reputation record, not a Web4 canonical term). Web4 in miniature."
           />
         </ul>
 
@@ -176,7 +176,7 @@ export default function Links() {
           — Web4&apos;s published packages, a SAGE instance from clone to running daemon
           (including the <code>ollama pull</code> step). This page
           used to carry a second copy; the two drifted apart, so it now links instead.
-          SAGE is the hands-on starting point — it runs on a single machine, has 2,499 session records in its public git record as of 2026-09-18 as context (2,620 including HUB; per-machine counts on <a href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</a>, the source of record), and is where most fleet behavior originates. Web4 is the starting point for the ontology and its reference implementation. ACT is the Cosmos SDK take on the same trust primitives, but it is stalled and has no published first-run steps, so it is not a third starting point today.
+          The order is the one on /notebook/projects: Web4&apos;s packages and Hestia&apos;s binaries first, SAGE after them as a developer-operated research stack (until 2026-12-15 this paragraph called SAGE the starting point). SAGE runs on a single machine, has 2,499 session records in its public git record as of 2026-09-18 as context (2,620 including HUB; per-machine counts on <a href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</a>, the source of record), and is where most fleet behavior originates. Web4 is the starting point for the ontology and its reference implementation. ACT is the Cosmos SDK take on the same trust primitives, but it is stalled and has no published first-run steps, so it is not a third starting point today.
         </p>
 
         <h3 style={{ fontSize: "0.95rem", marginBottom: "0.4rem" }}>Licenses</h3>
@@ -198,7 +198,8 @@ export default function Links() {
         </p>
 
         <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)" }}>
-          For researchers: no papers or preprints are published yet. A
+          For researchers: no peer-reviewed paper or preprint is published yet. The nearest thing is the
+          competition paper for SWE-SAGE, public in the swe-paper repository since 2026-11-12. A
           Synchronism preprint strategy exists upstream but is unscheduled —
           it gates on the researcher, with no submission target; this page
           previously said &ldquo;in late revision,&rdquo; which the repo does not

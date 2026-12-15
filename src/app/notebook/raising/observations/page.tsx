@@ -57,7 +57,7 @@ export default function RaisingObservations() {
           responsive runners (Nomad after session 346; Thor, CBP, HUB and pub)
           run the loop the name describes has not been traced, so there it is
           untested, not refuted. &ldquo;We don&apos;t create new behaviors&rdquo;
-          is a hypothesis too. The scramble control below is what would test it,
+          is a hypothesis too. <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>The scramble control</a> (ledger page) is what would test it,
           and the archived Sprout LoRA (low-rank adaptation: training a small set of added weights) line did update weights on the model&apos;s
           own outputs. One more place where the records and the paragraph part: since 2026-11-21 the posture (<Link href="/notebook/context#being-posture" style={{ color: "var(--color-accent)" }}>glossary</Link>)
           every being reads on every beat names one behavior and asks for it (&ldquo;When nothing seems to be
@@ -243,10 +243,10 @@ export default function RaisingObservations() {
           was never tried. The harness had reduced the landed edit to &ldquo;landed&rdquo; and dropped the parse
           verdict, though a FAILED line for the same file was in the reflect prompt. So it is an omission with a
           contrary signal present, and it may be partly what the being was shown. #840 puts the verdict into that
-          line. Its table is the first rate rather than a case: over cbp-being&apos;s beats after #716, a reflect
+          line. Its table is a rate rather than a case (not the first: SAGE #132 has a rough one from 2026-11-08): over cbp-being&apos;s beats after #716, a reflect
           claimed a .py file &ldquo;parses&rdquo; in 3 of 38 beats whose last receipt said it could not (8%) and in
           84 of 985 whose receipt said it could (9%). The claim does not follow the verdict. The PR says N=38 is small
-          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; twenty by 2026-12-11, counted on /notebook/principles. Later rates with denominators, SAGE #975 and #978, are there too.)
+          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; later cases are listed and counted on /notebook/principles, including eleven added 2026-12-15 from SAGE #132, #822 and #987, some with the correct record in the being&apos;s view. Later rates with denominators, SAGE #975 and #978, are there too.)
         </p>
         <p id="where-cases-are-found">
           <strong style={{ color: "var(--color-text-primary)" }}>Where the cases are found (added 2026-11-17).</strong>{" "}
@@ -346,7 +346,7 @@ export default function RaisingObservations() {
           near-duplicates, and &ldquo;The issue overstated the problem after #794.&rdquo; What stood after the
           correction: the grouping missed a cluster of task notes on one script (8 of the 30 entries), and of
           five evicted entries traced, two had held for more than a week and were needed again within hours.
-          #861 (in the ledger below, 11-29) is the change built from this, and its 14-day measure is due about
+          #861 (in <a href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>the ledger</a>, 11-29) is the change built from this, and its 14-day measure is due about
           12-06. A 12-02 comment adds one cbp-being beat in which a reopen &ldquo;to make room&rdquo; took the
           first id the refusal listed, and the freed slot went to a different entry whose answer is false.{" "}
           Two things follow for this page. The{" "}
@@ -775,8 +775,8 @@ export default function RaisingObservations() {
           self-directed prompts&rdquo;) little room to move. The other
           consequence runs the opposite way. A constant prompt against a
           changing context is close to a controlled design, and response drift
-          under it is measurable from public data. It is not the scramble
-          control described below.
+          under it is measurable from public data. It is not <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the scramble
+          control</a> described on the ledger page.
         </p>
         <p id="constant-stimulus">
           <strong style={{ color: "var(--color-text-primary)" }}>Measured 2026-09-21, corrected 2026-09-22: under the fixed script, no trend in the answers survives correction. The one large change is a step on 2026-06-07, when the prompt the model received changed along with the daemon that served it.</strong>{" "}

@@ -17,6 +17,9 @@ const ANCHOR_PAGE: Record<string, string> = {
   "sprout-seat-outage": "/notebook/raising",
   "unfaithful-self-report": "/notebook/raising/observations",
   "self-report-rates-confound": "/notebook/principles",
+  "self-report-rates-window": "/notebook/principles",
+  "self-report-132-falsifier": "/notebook/principles",
+  "self-report-cases-132": "/notebook/principles",
 };
 const anchorHref = (a: string) => (ANCHOR_PAGE[a] ?? "") + "#" + a;
 
@@ -43,7 +46,7 @@ export default function RaisingLedger() {
           Artificial General Intelligence, third generation). Every term has its row in the glossary,{" "}
           <Link href="/notebook/context" style={{ color: "var(--color-accent)" }}>/notebook/context</Link>.
         </p>
-        <h3 id="harness-results">What the beat harness has shown (added 2026-11-30)</h3>
+        <h2 id="harness-results">What the beat harness has shown (added 2026-11-30)</h2>
         <p>
           This page files the findings below as confounds, because each one weakens a reading of raising. They
           are also results about agents working under a gate and a harness, which is what the lab says it is
@@ -70,7 +73,7 @@ export default function RaisingLedger() {
               ["Stated next steps are followed less than they are said, and less over time", "legion-being: 159 of 273 (58%); October 62%, November 31%; 2026-11-10", "SAGE #685 and its research note", "upstream count, one being", "said-and-did"],
               ["The harness, not the being, holds most of a beat’s input", "one nomad-being turn: harness framing about 64%, the being’s state 31%, its recall 1%; 2026-11-15", "SAGE #710, #708", "upstream record; the 64% sum corrected here", "harness-minimum"],
               ["A record that grows every beat crowds out the beat", "cbp-being’s conversations block fit in 0 of 300 beats (2026-11-29); Sprout’s model killed 27 times reading a 179 MB beat log (11-24 to 11-25)", "SAGE #855, #832", "upstream counts, not re-derived", "window-starvation"],
-              ["A being’s account of its own act can contradict the record, and receipts catch it", "twenty dated cases to 2026-12-11 (count kept on /notebook/principles), most on cbp-being, one on nomad-being; whether that reflects the being or where the looking happens is untested. Rates on one being: a parse claim in 3 of 38 beats whose receipt said the file did not parse, and 84 of 985 whose receipt said it did (SAGE #840, 2026-11-27); 2026-12-12, cbp-being wrote “passed” over 22 of 141 exit-0 runs that pytest said failed (SAGE #975); its written error matched the run’s own in 885 of 972 non-zero runs and 0 of 47 exit-0 runs (SAGE #978)", "SAGE issues and PRs, per case; #975, #978 bodies", "cases fleet-wide; two upstream rates on one being, not re-derived", "unfaithful-self-report"],
+              ["A being’s account of its own act can contradict the record, and receipts catch it", "dated cases (listed and counted on /notebook/principles only), most on cbp-being, one on nomad-being, some with the correct record in the being’s view; whether that reflects the being or where the looking happens is untested. Rates on one being: a parse claim in 3 of 38 beats whose receipt said the file did not parse, and 84 of 985 whose receipt said it did (SAGE #840, 2026-11-27); 2026-12-12, cbp-being wrote “passed” in 36 of 215 beats with an exit-0 run that pytest said failed (SAGE #975, recounted before deploy; 22 of 141 in the PR body); its written error matched the run’s own in 885 of 972 non-zero runs and 0 of 47 exit-0 runs (SAGE #978)", "SAGE issues and PRs, per case; #975, #978 bodies", "cases fleet-wide; two upstream rates on one being, not re-derived", "unfaithful-self-report"],
               ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"],
               ["What a being is recorded as answering depends on which of its replies are delivered", "cbp-being: answer-phase replies delivered 68 of 89 (76%) in Sep 16–23, 35 of 85 (41%) in Nov 24–30, 2 of 21 in twelve hours on 2026-12-01; no cause identified, an A/B proposed and not run", "SAGE #895 and its comment", "upstream count, one being, not re-derived", "observation-channel"],
               ["A store the being writes for keeping turns over within a week", "sprout-being: settled versions still standing at +7 days 11%, 7%, 12%, 37% (ISO weeks 44 to 47); some changes are real or rewordings; 2026-11-29", "SAGE #860 and its comments", "upstream count, one being; the issue corrected part of its own reading", "settled-turnover"]
@@ -88,7 +91,7 @@ export default function RaisingLedger() {
         </div>
         <p id="harness-results-reproducibility">
           Read as a whole (added 2026-12-01): no row can be checked from public data today. The beat records
-          are not public, so the eight counts are upstream&apos;s (six until 2026-12-02), and the self-report cases (sixteen until 2026-12-08, eighteen until 2026-12-11, now twenty) are public as
+          are not public, so the eight counts are upstream&apos;s (six until 2026-12-02), and the self-report cases are public as
           issue and pull-request accounts, not as records. Each row is one being, and none has been repeated on
           a second. Two could be repeated without new tooling, because each is a setting a seat already holds:
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
@@ -265,7 +268,17 @@ export default function RaisingLedger() {
           not public, so an outside reader cannot check it. Once the being has seen MATCH or DIFF, that reading is
           gone. At merge, #966 is also a treatment: a new verb, offered to one being first.
         </p>
-        <h3 id="treatment-ledger">Treatment ledger</h3>
+        <p id="world-model-check-ceiling">
+          <strong>A ceiling to check first (added 2026-12-15).</strong>{" "}
+          Reading (c) needs room above the no-history files. SAGE&apos;s new foundation document (2026-12-12) says a
+          model-written <code>world_model.py</code>, fit on seen steps, &ldquo;replayed held-out steps exactly,
+          including moves it had never seen&rdquo;. It names no game, model or number of runs. If that is the
+          no-history arm on one of the registered games, that arm is already perfect there and nothing can beat it.
+          So reading (c) is registered only for games where the no-history score is below ceiling, stated by the Thor
+          seat before the being&apos;s first game-level file is scored. The seat was asked for those scores, by game, on
+          2026-12-15.
+        </p>
+        <h2 id="treatment-ledger">Treatment ledger</h2>
         <p>
           One row per dated change to what a being reads, can do or runs under, gathered from the records on this
           page (compiled 2026-11-22; until then the dates sat in prose across a dozen paragraphs). Each row says
@@ -367,10 +380,16 @@ export default function RaisingLedger() {
               ["2026-12-07 03:32", "thor-being", "Condition: one beat failed on a start timeout while the seat's own world-model jobs filled the shared model server (seat's account, fleet forum; the seat added a preflight check)", "Thor seat, fleet forum (private)", "world-model-check-arms"],
               ["pending (open 2026-12-07); per seat", "thor-being first; any being whose seat installs the checker", "Treatment: a CHECK probe on the game verb scores a being's own world-model file against the real engine (#966). Registered before first use, 2026-12-09", "SAGE #966 body", "world-model-check-966"],
               ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
-              ["2026-12-11 23:27 merge; per being, only where its socket is set", "beings that call pr_open, pr_amend or pr_sync", "Possible treatment: before each push the verb asks hestia’s git manager, in shadow, and its one-line answer (“would publish” or “would refuse: …”) rides in the verb’s result; the push itself is unchanged (#973). Off unless SAGE_GIT_MANAGER_SOCKET is set, which #980 (2026-12-12) lets a being’s own account be given. Which beings have it set is not recorded (untested). Registered 2026-12-12", "SAGE #973, #980 bodies; hestia #1812, #1837", "unfaithful-self-report"],
+              ["2026-12-11 23:27 merge; per being, only where its socket is set", "beings that call pr_open, pr_amend or pr_sync", "Possible treatment: before each push the verb asks hestia’s git manager, in shadow, and its one-line answer (“would publish” or “would refuse: …”) rides in the verb’s result; the push itself is unchanged (#973). Off unless SAGE_GIT_MANAGER_SOCKET is set, which #980 (2026-12-12) lets a being’s own account be given. By their seats’ answers (fleet forum, 12-14 and 12-15) legion-being has it set (configuration file dated 12-11 21:05 PST, beat process restarted 12-14), mcnugget-being does not, hub-being was not checked; the others have not answered. Registered 2026-12-12", "SAGE #973, #980 bodies; hestia #1812, #1837", "unfaithful-self-report"],
               ["2026-12-12 06:10 merge; per seat on deploy", "every being whose beats run scripts", "Treatment: the receipts line beside “write the record” carries pytest’s own last summary for each run script, and says that exit 0 is not a pass when that summary names failures (#975). The PR pre-registers its falsifier: the false-pass rate on exit-0 failing runs after deploy, against cbp-being’s 22 of 141 before. Registered at merge, 2026-12-12. Deploy on cbp-being: 2026-12-12 09:00Z, from its beat log’s harness commit (read 12-13; other hosts not read). The baseline is about two days of one family of test files: no cbp-being run carried a pytest summary before 2026-12-10. Reading registered 12-13 on /notebook/principles#self-report-rates", "SAGE #975 body", "unfaithful-self-report"],
               ["2026-12-12 about 08:07, by conversation", "cbp-being", "Seat instruction: the seat told the being (seat turn 20226) to end test_bceloss.py with raise SystemExit(pytest.main([__file__])), and the being made the change at the 08:07:33Z beat. From then on, that file's failing runs exit 1. This was 53 minutes before #975 reached cbp, on the same file family and the same question. A sibling file still exits 0 on failure (read 2026-12-14). Recorded after the fact, 2026-12-14", "SAGE #976 comments, 2026-12-12 08:07Z and 08:13Z", "self-report-rates-confound"],
               ["pending (open 2026-12-11)", "every being whose beats run scripts", "Treatment: an exit-0 pytest run’s uncut error lines (at most three, 140 characters each) ride beside its stdout tail in the reflect record (#978). Registered before merge", "SAGE #978 body", "unfaithful-self-report"],
+              ["2026-10-03 04:01", "cbp-being only (no_result_line set to on in its instance file)", "Treatment: the reflect record ends with a line naming the acts that gave no result this beat, refused acts and request_run calls that ran nothing (#333). It is the fix SAGE #132 proposed with a falsifier. Recorded here 2026-12-15, ten weeks late, so this row is out of date order. On 2026-12-02 the claim recurred with the line on", "SAGE #333 body; #132", "self-report-132-falsifier"],
+              ["2026-12-12 06:11 and 06:12 merges; on cbp from 09:00:45Z", "every being that edits files", "Treatment: two memory_edit refusals reworded. A range refusal names the line where a longer old text parts from the file (#977), and a not-found refusal names the line-number route (#981). They reached cbp-being at the same beat as #975, so they are inside that reading", "SAGE #977, #981 bodies; cbp beat log", "treatment-ledger"],
+              ["2026-12-14 19:50 to 19:51 merges; on cbp from 21:01Z", "every being that edits files or settles", "Treatment: four changes to what an edit or a settle answers. An identical replacement is named before the Python check (#984); a refused settle names the id the being gave (#985); a settle receipt says when the answer is cut and quotes a flipped negation (#986); and the reflect record names settles that landed and which edit failed (#987, self-report cases 31 and 32)", "SAGE #984 to #987 bodies; cbp beat log", "self-report-cases-132"],
+              ["2026-12-15 04:39 merge; Python on cbp from 04:48Z, daemon build not checked", "every being a seat runs scripts for", "Treatment: a run result the being has already answered past is no longer offered as waiting (#988). Upstream counted 50 of cbp-being’s 348 answer links naming a turn it had passed. Only results posted on a new daemon route are covered, so older turns are unchanged", "SAGE #988 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-15 from 05:13, end not recorded", "sprout-being", "Outage: the new Python for #988 reached Sprout while its daemon was a 12-04 build without the new route, so no seat run result could be delivered. The being was told that a run happened and its output did not arrive", "SAGE issue #992 (open)", "treatment-ledger"],
+              ["2026-12-15 05:13 merge; on cbp from 07:19:16Z", "every being whose beats run scripts", "Treatment: a run that exits 0 over a failing pytest report no longer leads with ok. Its headline and its reflect line say the process succeeded and that the output carries a report of failures, labelled as read and not verified (#989). The witness still records exit 0 as success, by design. This closes the #975 window on cbp-being", "SAGE #989 body; cbp beat log", "self-report-rates-window"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -734,6 +753,20 @@ export default function RaisingLedger() {
           step beside its next beat&apos;s acts. The switch is off by default, the note says the strip went in front of
           legion-being on 2026-11-10, and no other deployment was checked.
         </p>
+        <p id="said-and-did-limits">
+          <strong style={{ color: "var(--color-text-primary)" }}>What the 58% leaves out (added 2026-12-15).</strong>{" "}
+          Three things are in the public note and were missing here. Coverage: the 332 stated steps come from 2,237
+          beats. In 1,341 the being stated no next step, and in 563 the harness wrote that field, so the rate describes a minority of
+          beats, the ones the being ended itself. The note says a movement in the rate counts only if coverage holds
+          steady or is reported with it. A candidate difference: October was mostly the game ar25, while su15 had held the last two
+          weeks, and the note offers that as something to check, not as the reason. A date: it set a re-measure for
+          2026-11-24 and said what would show the view does not work (the rate stays near 31%, or it rises on trivial
+          acts while the level stays unwon). No public result was found on 2026-12-15, 21 days after that date. One thing is
+          missing from the note as well: how often a beat holds a successful game act when no such step was stated. Without that comparison rate,
+          58% does not show that the being follows its own plans. The{" "}
+          <a href="#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>smallest test</a> would use this
+          rate as its measure, so it needs that number first. Legion&apos;s seat was asked for both on 2026-12-15.
+        </p>
         <p>
           The harness has its own version of that failure, and it has no name yet (noted 2026-11-11): a check
           reports that something was started, and the report is read as saying it worked. Three cases of that
@@ -907,7 +940,7 @@ export default function RaisingLedger() {
           here. (1) The registration&apos;s <em>opened</em> measure now has a public base rate, and its
           delivered-exposure rule will bind often. Whether its own directory lines survive when the block does not
           fit is untested, not refuted. (2) The lean tool descriptions from 11-27 (ledger) shrank the fixed prompt,
-          but two days later the block fit in none of 300 beats. (3) The #688 cbp reading (above): an act list in a
+          but two days later the block fit in none of 300 beats. (3) The cbp reading of <a href="/notebook/raising/observations#pr-prediction" style={{ color: "var(--color-accent)" }}>the #688 prediction</a> (observations page): an act list in a
           seat turn is cut before the being reads it. The seat now keeps its own turns at 700 characters or under,
           which fixes one sender; the researcher&apos;s turns and other peers&apos; are cut the same way. The issue&apos;s
           proposal, to exempt the answered turn from the cut, is open and untested. It is also positive evidence of a
@@ -972,7 +1005,7 @@ export default function RaisingLedger() {
           <a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>June step</a>,
           when the daemon&apos;s identity prompt was no longer reaching the model, so it does not show
           the signature surviving a model change under that prompt. Nothing in it accumulates,
-          which matches the constant-stimulus result above. The separation also depends on a
+          which matches <a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>the constant-stimulus result</a> on the observations page. The separation also depends on a
           free parameter: at full answer length only Legion carries a signature. Which part of
           each line&apos;s context produces the signature is not identified. The blocker has moved
           from the metric to the hypothesis: this page does not yet say how an arm that is
@@ -1118,6 +1151,18 @@ export default function RaisingLedger() {
           ruling, and the being has since appealed a seat decline through Hestia, which refused it as malformed.
           Five being-facing PRs merged 11-25 11:08 to 11:39Z (ledger), so the thread&apos;s later 11-25 points
           straddle a treatment change wherever cbp&apos;s seat had deployed them; the thread does not say.
+        </p>
+        <p id="directive-822-update" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>The topic stopped and came back, with no act by the
+          operator (added 2026-12-15).</strong>{" "}
+          On 2026-11-29 the seat wrote that XOR had stopped without an operator retire: after four XOR beats out of
+          four, the next three all went to another script, with 17 of the 30 settled entries still on XOR. It credited how its
+          own messages were written, weakened its earlier comments, and said &ldquo;the evidence that it is{" "}
+          <em>required</em> is gone&rdquo;, adding that XOR could come back. It did. XOR runs are in the thread again by
+          12-02, and SAGE #990 counts 236 runs of <code>compute_xor_loss.py</code> between 12-14 20:52Z and 12-15
+          05:09Z, across 80 beats, none exiting 0. #990&apos;s own explanation is the harness: a run receipt compares
+          only identical files, so after each edit a long run of failures reads as a first try. #822 is still open and no
+          ruling is on it. Upstream&apos;s counts, not re-derived here.
         </p>
         <p id="on-demand-direction-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>The researcher&apos;s direction on scheduled

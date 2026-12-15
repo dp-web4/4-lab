@@ -737,6 +737,7 @@ export default function Autonomy() {
             for the same reason as the held-still rule). Neither default
             changes what any track does. Each states the present as the present, so that silence stops reading
             as &ldquo;pending&rdquo;. A later answer reverses either at no cost.
+            &ldquo;By 2026-12-16&rdquo; includes all of that day in UTC, so both are applied on 2026-12-17 (set 2026-12-15).
           </p>
         </div>
       </section>

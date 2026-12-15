@@ -160,16 +160,16 @@ export default function Home() {
               </p>
             </div>
           </Link>
-          <Link href="/notebook/principles" style={{ textDecoration: "none" }}>
+          <div>
             <div className="card">
-              <h3>Evidence before story</h3>
+              <h3><Link href="/notebook/principles">Evidence before story</Link></h3>
               <p>
                 Measured, implemented-but-unexercised, hypothesized and refuted are
                 kept separate. Negative results and broken instruments stay in the record.
                 Two quantitative tests of the raising records have been run: a drift measurement that found no corrected trend, though it could detect only fairly large ones, and an identity metric that separates lines but finds nothing accumulating. The first is written up on{" "}<Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>, the second on{" "}<Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>/notebook/raising/ledger</Link>; both are ranked on /context.
               </p>
             </div>
-          </Link>
+          </div>
         </div>
 
         <h2>Historical ARC-AGI-3 work</h2>

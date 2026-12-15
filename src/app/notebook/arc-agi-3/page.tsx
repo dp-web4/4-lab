@@ -77,7 +77,12 @@ export default function ArcAgi3History() {
         unchanged model can materially change behavior. It is a lesson taken, not yet a result tested.
         No ablation has run the same model without the harness, so the harness&apos;s independent
         contribution is unknown (see{" "}
-        <Link href="/notebook/context#evidence" style={{ color: "var(--color-accent)" }}>/context</Link>). World models, persistent knowledge, explicit
+        <Link href="/notebook/context#evidence" style={{ color: "var(--color-accent)" }}>/context</Link>). Upstream now states a
+        contrast that reads like one (recorded 2026-12-15): SAGE&apos;s foundation document of 2026-12-12 says that &ldquo;when given
+        tools rather than strategies, a frontier model chose to write its own per-game solvers, going from 0.5% to
+        94.85%&rdquo;. It gives no source for the 0.5%, does not say which model or conditions produced it, and does
+        not mention the engine source. No run of the same model without the harness is on record, so this page&apos;s
+        &ldquo;unknown&rdquo; stands. World models, persistent knowledge, explicit
         skills, prediction and verification became concrete engineering objects rather than prompt ideas.
       </p>
       <p>

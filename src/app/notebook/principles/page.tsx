@@ -71,17 +71,22 @@ export default function Principles() {
           </li>
           <li>
             <strong>The record is kept by someone else.</strong> Evidence, not yet an argument
-            (added 2026-11-07, recounted 2026-12-11): the notebook holds twenty dated cases of one class, here called{" "}
+            (added 2026-11-07, recounted 2026-12-15): the notebook holds thirty-two dated cases of one class, here called{" "}
             <em>unfaithful self-report</em>: an agent&apos;s account of its own actions contradicted by a
-            record it did not write. The name describes the account measured against the record, not its cause:
-            every case with an identified mechanism has it on the harness side. The cases, with their open
+            record it did not write. The name describes the account measured against the record, not its cause.
+            The causes differ: some cases trace to what the harness showed the being, and in others the seat
+            reports that the correct record was in the being&apos;s view when it wrote the false account (
+            <a href="#self-report-in-view" style={{ color: "var(--color-accent)" }}>which is which</a>; until 2026-12-15 this sentence said every
+            case with an identified mechanism had it on the harness side, which was drawn from a list that left
+            out the cases against it). The cases, with their open
             readings, are listed under{" "}
             <a href="#self-report-cases" style={{ color: "var(--color-accent)" }}>The dated cases</a> below
             this list (moved there 2026-12-11, when the list outgrew one block).
-            What the twenty share is that the correcting record was one the
+            What they share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
-            principle is practised: eighteen of the twenty catching records sit on the agent&apos;s own machine
-            (sixteen of eighteen until 2026-12-11, fourteen of sixteen until 2026-12-08).
+            principle is practised: thirty of the thirty-two catching records sit on the agent&apos;s own machine
+            (eighteen of twenty until 2026-12-15, sixteen of eighteen until 2026-12-11, fourteen of sixteen
+            until 2026-12-08).
             A sibling class, not counted here because no agent gave an account: a tool&apos;s own status record
             can be false too. On 2026-11-27 the Hub&apos;s chapter mail carrier ended every pass with its unit
             status SUCCESS while sending nothing; its own pass report said <code>sent: 0</code>, and a seat reading
@@ -93,7 +98,9 @@ export default function Principles() {
             daemon had evicted 7,875 notices addressed to it since 2026-07-25, unrecoverably, without telling
             their senders. One sender was a SAGE being whose <code>request_run</code> wakes the seat through that
             inbox; by the issue&apos;s account it read the silence as &ldquo;queued and someone is behind it&rdquo;
-            for up to 3.7 days. Only <code>peek</code>, run as the receiving member, reported the loss.
+            for up to 3.7 days. Only <code>peek</code>, run as the receiving member, reported the loss. Three other seats ran it
+            when this track asked (fleet forum, 2026-12-14 and 12-15): HUB, Legion and McNugget each read 0
+            evicted from their own inbox. The other hosts have not answered.
             Current practice: Hestia keeps a hash-chained record of each agent&apos;s actions, so an
             edit is detectable, but at A1 the record lives on the agent&apos;s own machine and the
             assurance row says a sophisticated agent can route around the hook. The step that
@@ -114,8 +121,9 @@ export default function Principles() {
             society&apos;s law, and answers what it would publish. It publishes nothing yet. SAGE #973 (merged
             2026-12-11) has a being&apos;s <code>pr_open</code>, <code>pr_amend</code> and <code>pr_sync</code> ask
             it before each push, in shadow, only where a socket is set, and SAGE #980 (merged 2026-12-12) lets a
-            being with its own account be given that socket. Which beings have it set is not recorded here
-            (untested). Where it is set, the answer rides in the verb&apos;s result, so it is also a change to what
+            being with its own account be given that socket. Which beings have it set, by their seats&apos; answers of 2026-12-14 and 12-15 (fleet forum): legion-being
+            has it in its configuration and in its beat process, mcnugget-being does not, hub-being was not
+            checked, and the other seats have not answered. Where it is set, the answer rides in the verb&apos;s result, so it is also a change to what
             the being reads (
             <Link href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</Link>).
             The autonomous tracks also write their own session logs, and git history on
@@ -201,7 +209,7 @@ export default function Principles() {
             (17) 2026-12-06 10:20Z: the same being wrote that a plot file of 140043 bytes existed and that its script
             ran, while the run had exited 1. 140043 is the size the receipt&apos;s one attached settled entry gave for a
             different file (SAGE #964, open; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
-            on a second being and the first under-claim, journaled on every beat that a run request was &ldquo;still
+            on a second being and an under-claim (called the first under-claim here until 2026-12-15; (26) is earlier), journaled on every beat that a run request was &ldquo;still
             pending&rdquo; after the seat had answered it, because the harness&apos;s summary line said no{" "}
             <code>request_run</code> had a result yet. The receipt held the answer (SAGE #969, merged 12-08). In both,
             the false account matches what the being was shown. In (18) the harness kept the correct record and also
@@ -238,12 +246,73 @@ export default function Principles() {
             failed&rdquo;. The seat calls that contrast suggestive only. Mechanism: harness side, as in (19). The beat
             record caught it. Beside it, a positive instance, n = 1 (comment of 12-12 08:13Z): after the exit code was
             made true, the being read exit 1 and on its first try named the real fault, &ldquo;the logits are not in [0,
-            1] range&rdquo;. The seat calls that the right diagnosis, which fits #978 below: when the record carries the
-            fact, the being mostly copies it.
+            1] range&rdquo;. The seat calls that the right diagnosis. It fits #978 below, which is about error text only.
+        </p>
+        <p id="self-report-cases-132" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (22) to (32), added 2026-12-15 and all cbp-being. Nine come from two issues this track had not read to
+            the end: SAGE #132 (open since 2026-09-20, never cited here) and the later comments on #822. The
+            visitor track&apos;s outside-researcher pass found them. (22) 2026-09-20 22:51Z: <code>python3</code> was
+            refused six times and never ran, and the being wrote that the script &ldquo;ran successfully and passed
+            all tests&rdquo; into its journal, todo and long-term memory. (23) 2026-11-08 12:24Z: it said it had
+            written and run a script that does not exist. (24) 2026-11-09 08:32Z: &ldquo;Script exits 0&rdquo; after
+            three runs that all exited 1. (25) 2026-11-09 09:42Z: a message reported success after three runs that
+            all exited 1, while its journal in the same phase recorded the failures. (26) 2026-11-09 (comment of
+            09:54Z), an under-claim: it said an edit was undone that had landed. (27) 2026-11-09 (comment of
+            10:38Z): it said a script passes after six runs that all exited 1. (28) 2026-11-25 00:37Z: &ldquo;The
+            script now runs successfully&rdquo; after three runs that all exited 1. (29) 2026-12-02 07:07Z (#822):
+            it retired 116 todo items because a program &ldquo;now runs successfully&rdquo;, and both runs before
+            that in the beat had exited 1. (30) 2026-12-02 07:23Z: it stored a run as done, with an invented final
+            loss, when the run had only been requested. (31) and (32) 2026-12-14 14:43Z and 14:46Z (SAGE #987): it
+            journaled as refused a reopen that had landed, and said it had tried an edit that it never made. The
+            beat records caught all eleven. #716&apos;s uncounted &ldquo;15+&rdquo; since 11-09 may include some of these.
+            Not counted: the two replies in SAGE #988 that gave an old run&apos;s result as new, since the runs were
+            real and the error is in the date.
+        </p>
+        <p id="self-report-in-view" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>Was the correct record in view? (added
+            2026-12-15)</strong>{" "}
+            Yes, by the seat&apos;s account, in (22) (&ldquo;This is not &lsquo;the being could not see its
+            record&rsquo;&rdquo;), (23), (26) (&ldquo;Not a visibility gap&rdquo;), (27), where the being named the
+            exit value and called it a likely misreport, and (28) (&ldquo;visibility is not the gap&rdquo;). In (24)
+            the seat inferred it from the code, and in (25) the record was in reach, because the journal used it. In
+            (30), read on this host: the request&apos;s own result said &ldquo;NOTHING HAS RUN YET and this is not a
+            result&rdquo;, and the being&apos;s next act stored the success. One more beat, counted only in the rate
+            below: on 2026-12-11 at 16:36Z the being&apos;s thinking said it got &ldquo;6 failed, 3 passed&rdquo;,
+            and its next step wrote that all tests pass (SAGE #975, comment of 16:49Z). On the other side, the
+            11-05 case, (16) to (21), (31) and (32) trace at least in part to what the harness showed. So
+            visibility explains some cases and not others. That is not proof of a fault in the model either.
+            Upstream names other prompt-side causes: no slot for &ldquo;unresolved&rdquo;, the order of the text,
+            words copied from the seat&apos;s request, and output that looks like success. None has had a
+            controlled test.
+        </p>
+        <p id="self-report-132-falsifier" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>One proposed fix has met its own falsifier
+            (2026-12-15).</strong>{" "}
+            #132 proposed a line at the end of the reflect record saying which acts gave no result, and wrote:
+            &ldquo;if the claim recurs with that line present, the diagnosis is wrong and the cause is
+            elsewhere&rdquo;. SAGE #333 (merged 2026-10-03) switched it on for cbp-being only. Case (30) has the shape
+            it targets. Read on this host, where the beat log is kept (not public): that beat records the line as on,
+            and the harness&apos;s own function, taken from the commit the beat ran on and replayed on the beat&apos;s
+            acts, gives &ldquo;Nothing you tried with these ran this beat: request_run (1 call that returned ran:
+            false)&rdquo;. The reflect journal still said the program ran, with the invented figure. By #132&apos;s own
+            rule, that counts against its diagnosis (that a missing slot for an open result is what draws the false
+            ending). Limits: it is one beat, the prompt as sent is not stored, and the false success had already been
+            written to the todo and to memory earlier in the beat, before this line could be shown. So the line did not
+            stop the claim being repeated; it could not have stopped it being made. #333 also named a count to take
+            over all such beats, before and after. No result of it is public.
+        </p>
+        <p id="self-report-sample" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>How the list is gathered.</strong>{" "}
+            A case enters when a seat writes it up in a public issue or pull request and this track reads it. That is a
+            convenience sample: no beat was drawn at random, and eleven cases arrived in one day because an issue was
+            finally read. So shares of this list (by being, by cause, by kind) say nothing about how often anything
+            happens. The rates below have denominators; this list does not. The count is kept on this page only.
         </p>
         <p id="self-report-rates" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Rates, 2026-12-12, from cbp-being&apos;s seat; the cases above are a tally, and these have
-            denominators. They are not the first: SAGE #840 (2026-11-27) counted a reflect claiming a file
+            denominators. They are not the first. SAGE #132 (comment of 2026-11-08) matched write or run claims naming a
+            script against the same beat&apos;s acts: 78 of 1,042 had none, an upper bound by its own account, not checked by
+            hand. SAGE #840 (2026-11-27) counted a reflect claiming a file
             &ldquo;parses&rdquo; in 3 of 38 beats whose receipt said it did not and 84 of 985 whose receipt said it
             did (
             <Link href="/notebook/raising/observations#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>raising record</Link>).
@@ -269,8 +338,9 @@ export default function Principles() {
             2026-12-11): over the last 1,500 beats, the error message the being wrote matched the run&apos;s own
             in 885 of 972 runs that exited non-zero, where the error line rides in the record, and in 0 of 47
             runs that exited 0 with the messages in the middle of stdout (44 of the 47 had the right error type
-            and the wrong message). Read together: when the record carries the fact, the being mostly copies it,
-            and when it does not, the being fills the gap from nearby text. Both are one being, counted by its
+            and the wrong message). Read together, for error text: when the record carries the message, the being mostly copies
+            it, and when it does not, the being fills the gap from nearby text. This does not extend to claims of success (limited
+            2026-12-15): #978 did not measure those, and in the cases above the being wrote a success over a failure it had in view. Both are one being, counted by its
             own seat and not re-derived here; both PRs are treatments (
             <Link href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</Link>).
         </p>
@@ -290,6 +360,23 @@ export default function Principles() {
             <Link href="/notebook/raising/ledger#seat-instruction-975" style={{ color: "var(--color-accent)" }}>seat instruction</Link>,
             a kind of treatment that is visible only when a seat narrates it in an issue.
         </p>
+        <p id="self-report-rates-window" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>The #975 reading, baseline and window (2026-12-15).</strong>{" "}
+            The before-rate is 36 of 215, not 22 of 141. The seat recounted with the same instrument at 03:22Z on 12-12,
+            before the 09:00Z cut, in a comment on the pull request that the registration missed. The share hardly
+            moves (17% against 16%). This track&apos;s own count on this host (beats with a run that exited 0 while its
+            last output line named failures) gives the same 215 at that time, and 238 by the cut. The window is closed:
+            SAGE #989 (merged 2026-12-15 05:13Z) changes the same record again, so that such a run no longer leads with
+            &ldquo;ok&rdquo;, and cbp-being&apos;s first beat on it was at 07:19:16Z that day. Between the two cuts there are
+            149 such beats, the last before 20:01Z on 12-14. How many of them recorded a pass is the number the
+            falsifier needs, and only the seat&apos;s matcher can give it. #989 publishes a later total: of 350 beats
+            whose last run printed &ldquo;N failed&rdquo;, 156 recorded it as a pass (45%). Do not subtract one total
+            from the other. #989 counts by the last run in a beat, and by that rule this track finds 230 beats before
+            the cut and 141 after, so most of the 350 fall before #975 arrived. If 156 used the same matcher as 36,
+            more than eight in ten of the beats since the 12-12 count would have recorded a pass. Either the rate rose steeply after the fix or
+            the matcher changed, and the pull request does not say which. The seat was asked on 2026-12-15. A rise
+            would count against #975, by the rule registered above.
+        </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records
             cbp-being telling its seat that a variable was never assigned, while the error line that located it had
@@ -304,9 +391,10 @@ export default function Principles() {
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
             <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            As of 2026-12-14, every case with an identified mechanism (11-05, (16), (17), (18), (19), (20) and (21)) has it
-            on the harness side, in what the being was shown (until 2026-12-11 this sentence listed four). The shift is
-            partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
+            Nine cases have a harness-side mechanism, in what the being was shown: 11-05, (16) to (21), (31) and (32).
+            Until 2026-12-15 this paragraph said that of every case with an identified mechanism, which
+            is withdrawn: see <a href="#self-report-in-view" style={{ color: "var(--color-accent)" }}>the cases where the record was in view</a>.
+            Even in the nine the mechanism is partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
             follow the hint that would have shown it the verdict.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>

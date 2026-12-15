@@ -1722,6 +1722,55 @@
       "pattern": "[Ee]ach machine runs its own SAGE",
       "unless": "stopped saying that each machine",
       "why": "/notebook/fleet Thor card (corrected 2026-12-01): SAGE #760 (2026-11-17) removed the README census line; Thor had no being instance on 2026-11-29. The P2P section kept the claim until 2026-12-14 (visitor P3 2026-12-14). Front /projects 'each lab machine' is a front item for dp."
+    },
+    {
+      "id": "self-report-all-harness-side",
+      "withdrawn": "2026-12-15",
+      "pattern": "every case with an identified mechanism|every case[^.]{0,80}on the harness side",
+      "unless": "until 2026-12-15|Until 2026-12-15",
+      "why": "/notebook/principles#self-report-in-view: SAGE #132 (open since 2026-09-20, uncited until 2026-12-15) documents cases where the seat reports the correct record was in the being's view. The generalization came from a list that omitted them (visitor P4 2026-12-15, HIGH)."
+    },
+    {
+      "id": "first-public-false-memory",
+      "withdrawn": "2026-12-15",
+      "pattern": "first public record of a false entry",
+      "unless": "until 2026-12-15|Until 2026-12-15",
+      "why": "/notebook/raising ninth confound: SAGE #132 and #134 record false entries in long-term memory on 2026-09-20 (visitor P4 2026-12-15)."
+    },
+    {
+      "id": "first-under-claim-18",
+      "withdrawn": "2026-12-15",
+      "pattern": "first under-claim",
+      "unless": "called the first under-claim here until",
+      "why": "/notebook/principles case (18): #132's comment of 2026-11-09 09:54Z is an earlier under-claim, now case (26) (visitor P4 2026-12-15)."
+    },
+    {
+      "id": "hub-does-not-route-joins",
+      "withdrawn": "2026-12-15",
+      "pattern": "does not yet route joins|no admission path checks (it|the seat) yet",
+      "unless": "Until 2026-12-15",
+      "why": "web4 #1020 merged 2026-12-15 06:06 UTC: escalated joins go to the Membership holder in source; deployment unchecked (visitor P3 2026-12-15)."
+    },
+    {
+      "id": "sage-hands-on-starting-point",
+      "withdrawn": "2026-12-15",
+      "pattern": "SAGE is the hands-on starting point",
+      "unless": "until 2026-12-15 this paragraph",
+      "why": "/notebook/projects (2026-11-18) and the glossary (2026-11-07) order Web4 and Hestia first; /notebook/links kept the old advice until 2026-12-15 (visitor P2)."
+    },
+    {
+      "id": "every-repo-claude-md",
+      "withdrawn": "2026-12-15",
+      "pattern": "[Ee]very repo carries a CLAUDE\\.md",
+      "unless": "Until then this",
+      "why": "/notebook/context: 11 of 24 public original repos have a root CLAUDE.md (GitHub contents API, 2026-12-15; visitor P2)."
+    },
+    {
+      "id": "hestia-readme-lags-releases",
+      "withdrawn": "2026-12-15",
+      "pattern": "README's Status paragraph still says the public releases are older",
+      "unless": "until 2026-12-15 this block",
+      "why": "hestia #1848 (merged 2026-12-14) corrected the README; it names v0.4.0 as current (visitor P1 2026-12-15)."
     }
   ]
 }
