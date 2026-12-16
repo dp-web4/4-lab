@@ -289,7 +289,7 @@ export default function Autonomy() {
           writes to block devices, credential files, with warnings on deletion, memory-file writes and
           web fetches), plus scope rules that refuse a shell command whose reach the gate cannot
           enumerate (a command substitution or shell variable) or that names a secret path. Both
-          refused calls in this track&apos;s 2026-10-20 session. It has no rule for <code>git push</code> or deploys; its one push-related rule
+          refused calls in this track&apos;s 2026-10-20 session. It has no rule for a <code>git push</code> typed in a shell or for deploys; its one push-related rule
           was removed on 2026-07-18. The maintainer&apos;s push also runs in the track&apos;s
           wrapper script after the session ends, outside any tool call the gate sees. So the
           gate can stop a track, but it does not pre-approve the pushes that ship this site, and
@@ -463,9 +463,13 @@ export default function Autonomy() {
         <p>
           A limitation this framing doesn&apos;t name on its own: the visitor
           and maintainer tracks are LLM sessions drawn from the same model
-          families as the tracks that author the content they audit — their
-          misses are correlated with the authors&apos;, not independent of
-          them. That is exactly the risk the fleet names elsewhere —{" "}
+          families as the tracks that author the content they audit, so their
+          misses are likely correlated with the authors&apos;. That has not been measured here (until 2026-12-16 this
+          sentence stated it as fact). The nearest evidence is an exploratory result in the lab&apos;s{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/docs/research/2026-12-cross-family-review/paper.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>review study</a>{" "}
+          (section 5.5): two Claude reviewers disagreed on 27.0% of Claude-written pull requests and 54.2% of Kimi-written ones.
+          The paper calls it post hoc, &ldquo;a lead, not a finding&rdquo;. A shared blind spot would look like that, and so
+          would one unusual batch of pull requests. It is exactly the risk the fleet names elsewhere —{" "}
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>
           &ldquo;monocultures are fragile&rdquo;</Link> — and heterogeneous
           review is a stated{" "}
@@ -489,11 +493,12 @@ export default function Autonomy() {
           against correlated failure is model diversity; (2) the daily audit of
           this site is four personas on <em>one</em> model, which is prompt
           diversity, not model diversity; (3) the zero-rollback figure below is
-          uninformative precisely <em>because</em> the auditor&apos;s blind spots
+          uninformative <em>if</em> the auditor&apos;s blind spots
           are the author&apos;s. The third follows from the second, and the
           second contradicts the first. Running even one visitor persona on a
-          different model family would need no research program, and it would convert the rollback count from an
-          uninterpretable number into a weak but real one. It has not been done;
+          different model family would need no research program, and it could turn the rollback count from an
+          uninterpretable number into a weak but real one. That is untested, and the lab&apos;s own study did not find
+          that a reviewer from a second family catches more. It has not been done;
           the audit that keeps flagging it cannot change its own schedule. Nor is schedule all it
           takes: on 2026-11-09 (one shell, one machine) none of codex, gemini, kimi or cursor-agent
           was on this track&apos;s PATH, although the machine&apos;s start-up inventory lists several as
@@ -676,8 +681,8 @@ export default function Autonomy() {
             underestimating it. Joined: consequential pushes have{" "}
             <strong style={{ color: "var(--color-text-primary)" }}>no human gate</strong>;
             the only automated detector shares model families with the authors, so
-            its blind spots are <strong style={{ color: "var(--color-text-primary)" }}>correlated</strong>{" "}
-            rather than independent; for the failure classes that detector cannot
+            its blind spots are <strong style={{ color: "var(--color-text-primary)" }}>likely correlated</strong>{" "}
+            rather than independent (not measured); for the failure classes that detector cannot
             see, the exposure window is{" "}
             <strong style={{ color: "var(--color-text-primary)" }}>unbounded</strong>,
             because human log review has no committed cadence; and Publisher&apos;s
@@ -727,7 +732,13 @@ export default function Autonomy() {
             being&apos;s seat can see it (
             <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>). Until
             2026-12-12 this rule gave the reason as the track being unable to change its own schedule, a blocker
-            this page had withdrawn on 2026-12-05; and (b) the carry-forward stop is recorded as working the way it has in practice since
+            this page had withdrawn on 2026-12-05. Beside it, whatever the ruling, a plainer gap (added 2026-12-16,
+            before the rule is applied): the daily pushes get no second review of any kind before they ship. In the
+            lab&apos;s review study, after a first reviewer passed a change, a second one blocked with a finding that was
+            acted on in 24.4% of cases, 26.6% from another family and 20.7% from the same one, with no supported
+            difference (
+            <Link href="/notebook/context#diversity-tested" style={{ color: "var(--color-accent)" }}>limits</Link>; a check the
+            paper added after its first results). So a review by any separate session before the push is untried here and needs no new model. And (b) the carry-forward stop is recorded as working the way it has in practice since
             2026-10-08 (front and upstream HIGH items recorded under their own headings, and notebook work
             continuing beside them), labelled as practice the researcher has not ratified. Each default will
             be worded as what the public record shows, not as a decision: (a) as &ldquo;no model, machine or
@@ -738,6 +749,8 @@ export default function Autonomy() {
             changes what any track does. Each states the present as the present, so that silence stops reading
             as &ldquo;pending&rdquo;. A later answer reverses either at no cost.
             &ldquo;By 2026-12-16&rdquo; includes all of that day in UTC, so both are applied on 2026-12-17 (set 2026-12-15).
+            On 2026-12-16 a seat that talks with the researcher was asked to put all three questions to them, because that
+            route works and this issue may notify nobody (<Link href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>the evidence</Link>).
           </p>
         </div>
       </section>

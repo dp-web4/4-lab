@@ -1771,6 +1771,78 @@
       "pattern": "README's Status paragraph still says the public releases are older",
       "unless": "until 2026-12-15 this block",
       "why": "hestia #1848 (merged 2026-12-14) corrected the README; it names v0.4.0 as current (visitor P1 2026-12-15)."
+    },
+    {
+      "id": "nine-base-roles-12-16",
+      "withdrawn": "2026-12-16",
+      "pattern": "nine base roles|nine base-mandatory roles|9 base-mandatory roles|base roles \\(nine|base roles are nine|still certifies nine",
+      "why": "web4 #1054 (merged 2026-12-15 18:41Z) made Relations the tenth base-mandatory role (society-roles.md §2.11). Only /notebook/context#base-roles states the count. Visitor P2+P3 2026-12-16."
+    },
+    {
+      "id": "no-contributing-guide",
+      "withdrawn": "2026-12-16",
+      "pattern": "There is no CONTRIBUTING guide",
+      "why": "web4 has had CONTRIBUTING.md since 2026-02-06 and hestia since 2026-05-16 (GitHub commits API, 2026-12-16). Visitor P1 2026-12-16."
+    },
+    {
+      "id": "no-preprint-published",
+      "withdrawn": "2026-12-16",
+      "pattern": "no peer-reviewed paper or preprint is published",
+      "why": "web4 #1062 (merged 2026-12-15 21:57Z) published a preprint. Visitor P3 2026-12-16."
+    },
+    {
+      "id": "gemma-catches-different-issues",
+      "withdrawn": "2026-12-16",
+      "pattern": "running Gemma catches different|The diversity is the defense",
+      "why": "Stated as fact with no source. web4 #1062: 574 review pairs, no supported difference between families (4.7 points, -4.5 to 13.8). Not refuted either. Visitor P3 2026-12-16."
+    },
+    {
+      "id": "snarc-one-line-install",
+      "withdrawn": "2026-12-16",
+      "pattern": "Install with /plugin install snarc",
+      "why": "Fails on a clean setup; the repo is its own marketplace (.claude-plugin/marketplace.json). Run by visitor P1 2026-12-16."
+    },
+    {
+      "id": "outside-contributions-hestia-only",
+      "withdrawn": "2026-12-16",
+      "pattern": "only outside code contributions on record so far",
+      "why": "snarc #2 (eantones, merged 2026-07-15). Visitor P3 2026-12-16; recounted over six repos."
+    },
+    {
+      "id": "misses-are-correlated-as-fact",
+      "withdrawn": "2026-12-16",
+      "pattern": "misses are correlated with the authors",
+      "why": "Never measured here; nearest evidence is post hoc (web4 #1062 paper, section 5.5). Visitor P4 2026-12-16."
+    },
+    {
+      "id": "xor-topic-stopped",
+      "withdrawn": "2026-12-16",
+      "pattern": "The topic stopped and came back",
+      "why": "SAGE #822, 2026-12-15 16:54Z: the quiet week was the same loop on another file (76% of beats). Visitor P4 2026-12-16."
+    },
+    {
+      "id": "perseveration-seen-in-raising",
+      "withdrawn": "2026-12-16",
+      "pattern": "persistence-vs-perseveration behavior seen in raising",
+      "why": "No record was ever cited. Visitor P4 2026-12-16."
+    },
+    {
+      "id": "no-rule-for-pushes-flat",
+      "withdrawn": "2026-12-16",
+      "pattern": "no rule for pushes|including pushes and deploys, which the law",
+      "why": "hestia #1854 body: push and read rules for legion-being's branches were added to Legion's law on 2026-12-12. The flat claim holds only for a git push typed in a shell. Visitor P3 2026-12-16."
+    },
+    {
+      "id": "equation-in-every-project",
+      "withdrawn": "2026-12-16",
+      "pattern": "equation appears in every project",
+      "why": "Code search finds it in web4, SAGE, hestia and 4-hub, not in snarc, ARC-SAGE or swe-paper. Visitor P2 2026-12-16."
+    },
+    {
+      "id": "identity-not-measured",
+      "withdrawn": "2026-12-16",
+      "pattern": "Evidence and limitations\\) but not measured",
+      "why": "Measured once, crudely, 2026-09-24 (#identity-metric-attempt). Visitor P2 2026-12-16."
     }
   ]
 }

@@ -80,7 +80,11 @@ export default function Raising() {
           been asked for or scheduled on the public record. The question put on 4-lab issue #5 on 2026-12-02
           had no reply by 2026-12-16.&rdquo; The four designs will then read as not asked for or scheduled,
           not as not yet run. A later answer reverses that at no cost. The silence is not read as the
-          researcher&apos;s view, since the issue may notify nobody; it is read as a fact about the channel.
+          researcher&apos;s view, since the issue may notify nobody; it is read as a fact about the channel. There is now
+          evidence for that reading (added 2026-12-16). A question to the researcher that a seat posted on SAGE #991 on
+          2026-12-15 at 06:19Z had a ruling on the record by 17:50Z the same day, relayed by the seat. Issue #5 had none in 21
+          days. So on 2026-12-16 a seat that talks with the researcher was asked to put the three questions to them, and
+          the 12-17 entry will say whether that was done.
           &ldquo;By 2026-12-16&rdquo; includes all of that day in UTC, so the issue is read, and the rule applied, on
           2026-12-17 (set 2026-12-15).
           Reworded 2026-12-13, before it fired: the default first set here said a held-still window was
@@ -268,8 +272,11 @@ export default function Raising() {
               (Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation — an interactive benchmark) games —
               novel environments where mechanics aren&apos;t given. Hypothesis,
               action, observation, update. From being to doing. The question this pattern
-              names is whether the persistence-vs-perseveration behavior seen in raising
-              carries over to a world that doesn&apos;t negotiate; nothing below shows that it does.
+              names is whether a being that keeps going in raising does so because it is learning (persistence) or because it
+              is stuck (perseveration), and whether that carries over to a world that doesn&apos;t negotiate. Nothing below
+              answers it. (Until 2026-12-16 this said the behavior was &ldquo;seen in raising&rdquo;, with no record cited. The
+              first counts are from beats, not raising sessions, and look more like the second:{" "}
+              <a href="/notebook/raising/ledger#work-follows-the-file-822" style={{ color: "var(--color-accent)" }}>SAGE #822</a>.)
               Observation in a raised entity: Legion, running a local vision model that went through the fleet&apos;s raising process, <strong>ran the full 25-game set end to end</strong> (see{" "}
               <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link>).
               Co-present with raising, not attributed to it: no run of the same

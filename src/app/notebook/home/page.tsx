@@ -84,7 +84,7 @@ export default function Home() {
                 on Hestia&apos;s own published A0–A4 assurance ladder (A0 observed → A4
                 hardware-attested): the second rung, a cooperative and tamper-evident
                 gate, not adversary-proof containment. (Not class A1 of TCSEC, the 1985 US Trusted Computer System Evaluation Criteria, where A1 is the top class; the A0–A4 row on /context has both.)
-                Upstream&apos;s own scope, merged 2026-11-11 (hestia #1561, headed &ldquo;dp, 2026-11-11&rdquo;): today it gates agents
+                Upstream&apos;s own scope, merged 2026-11-11 (hestia #1561, headed &ldquo;dp, 2026-11-11&rdquo;; dp is the lab&apos;s human lead): today it gates agents
                 &ldquo;only for CLI harnesses&rdquo;, setup &ldquo;is not intuitive&rdquo;, and that is &ldquo;geek/hobbyist use&rdquo;.
                 Quoted in full on the Hestia card in /notebook/projects.
               </p>
@@ -96,12 +96,12 @@ export default function Home() {
               <h3 style={{ color: "#14b8a6" }}>Hub</h3>
               <p>
                 A Rust society runtime for communities and organizations: member
-                identity, the spec&apos;s base roles (nine as of 2026-12-08; the count is kept on /notebook/context#base-roles), signed law, sealed channels and an
+                identity, the spec&apos;s base roles (listed on /notebook/context#base-roles), signed law, sealed channels and an
                 append-only witnessed ledger. The fleet runs on the same society
                 runtime it is developing. Upstream&apos;s own scope, merged 2026-11-11 (web4 #991): what a user can do
                 today is connect agents across Hestia-equipped machines, and the human layer a community would use
                 &ldquo;is planned, its primitives are mostly ready, and none of it is built.&rdquo;
-                On 2026-11-24 committees and events were built and staged on pub for one outside chapter
+                On 2026-11-24 committees and events were built and staged on pub, one of the eight machines, for one outside chapter
                 (web4 #996, #997); nothing public yet records the chapter using them.
               </p>
             </div>

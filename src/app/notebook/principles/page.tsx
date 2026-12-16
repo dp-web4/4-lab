@@ -59,8 +59,8 @@ export default function Principles() {
             Hestia checks an agent&apos;s tool calls against a signed law before they run, at
             assurance profile A1, a cooperative in-process hook (see the{" "}
             <Link href="/notebook/context#assurance-ladder" style={{ color: "var(--color-accent)" }}>A0–A4 row</Link>).
-            Not every action passes through it: the law has no rule for <code>git push</code>{" "}
-            or deploys, so the pushes that ship this site and the fleet&apos;s repos are
+            Not every action passes through it: the law has no rule for a <code>git push</code> typed in a shell{" "}
+            or for deploys, so the pushes that ship this site and the fleet&apos;s repos are
             detect-and-revert, not checked before they act (see{" "}
             <Link href="/notebook/autonomy" style={{ color: "var(--color-accent)" }}>/notebook/autonomy</Link>,
             Operational boundaries). When the law refuses, the front&apos;s &ldquo;a human is pulled
@@ -100,7 +100,9 @@ export default function Principles() {
             inbox; by the issue&apos;s account it read the silence as &ldquo;queued and someone is behind it&rdquo;
             for up to 3.7 days. Only <code>peek</code>, run as the receiving member, reported the loss. Three other seats ran it
             when this track asked (fleet forum, 2026-12-14 and 12-15): HUB, Legion and McNugget each read 0
-            evicted from their own inbox. The other hosts have not answered.
+            evicted from their own inbox. The other hosts have not answered. Loss is also possible on the way out: by
+            hestia #1856 (2026-12-15, open) any connected member can mark another member&apos;s outgoing notice as sent, and
+            the sender is not told. No case of that happening is reported.
             Current practice: Hestia keeps a hash-chained record of each agent&apos;s actions, so an
             edit is detectable, but at A1 the record lives on the agent&apos;s own machine and the
             assurance row says a sophisticated agent can route around the hook. The step that
@@ -118,7 +120,10 @@ export default function Principles() {
             2026-12-06, and #1837, merged 2026-12-11). It is a service meant to run as its own account, so that
             seats, beings and people ask it to push instead of each holding credentials (the human lead&apos;s
             2026-12-05 instruction, quoted in #1812). It checks a push against fixed rules and, since #1837, the
-            society&apos;s law, and answers what it would publish. It publishes nothing yet. SAGE #973 (merged
+            society&apos;s law, and answers what it would publish. It publishes nothing yet. Since hestia #1854 (merged
+            2026-12-15) it also treats a read as a governed act, and that PR says the human lead added push and read rules
+            for legion-being&apos;s branches to Legion&apos;s law on 2026-12-12. So on Legion the law does rule on pushes put to the git
+            manager, and the answer is still advisory. SAGE #973 (merged
             2026-12-11) has a being&apos;s <code>pr_open</code>, <code>pr_amend</code> and <code>pr_sync</code> ask
             it before each push, in shadow, only where a socket is set, and SAGE #980 (merged 2026-12-12) lets a
             being with its own account be given that socket. Which beings have it set, by their seats&apos; answers of 2026-12-14 and 12-15 (fleet forum): legion-being
@@ -151,9 +156,18 @@ export default function Principles() {
             mixed: of 1,785 AI co-author trailers on <code>origin/main</code> of the SAGE, hestia and
             web4 repositories since 2026-09-21 (counted 2026-10-21; trailers, not commits, since squash merges
             carry several), 1,768 name Claude, 15 Codex and 2 Cursor. A session can commit without
-            a trailer, so the non-Claude figures are a lower bound. So
-            &ldquo;different on purpose&rdquo; currently holds for review on the fleet&apos;s code,
-            not for authorship, and not for this site&apos;s own audit.
+            a trailer, so the non-Claude figures are a lower bound. A later count on another basis shows more mixing. The
+            lab&apos;s{" "}
+            <a href="https://github.com/dp-web4/web4/blob/main/docs/research/2026-12-cross-family-review/paper.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>review study</a>{" "}
+            attributes the 1,198 pull requests opened in those three repositories since 2026-09-21 and merged by
+            2026-12-15 to 902 Claude, 156 Kimi, 69 GPT, 24 other and 47 unknown (recounted here from its data). The Kimi
+            ones are nearly all in hestia (152) and from November (138). So &ldquo;different on purpose&rdquo; holds for
+            review on the fleet&apos;s code and partly for authorship in hestia, and not for this site&apos;s own audit.
+            Whether it buys anything is a separate question, and the same study is the lab&apos;s only test of it: pairs of
+            reviewers from different families did not measurably disagree more, or catch more, than pairs from the same
+            family (
+            <Link href="/notebook/context#diversity-tested" style={{ color: "var(--color-accent)" }}>result and limits</Link>). It measured how often reviewers
+            agree, not what their agreement is worth.
           </li>
           <li>
             <strong>Say what is not known.</strong> Reasoning:{" "}
@@ -334,8 +348,8 @@ export default function Principles() {
             from the beat log&apos;s harness commit), beside the before-rate for that family. A fall seen only
             against the pooled 22 of 141 does not count. A rough matcher this track ran for the false-pass side
             found 71 of 237 before the cut, not 22 of 141, so this page states no after-rate. The seat&apos;s
-            matcher decides. SAGE #978 (open,
-            2026-12-11): over the last 1,500 beats, the error message the being wrote matched the run&apos;s own
+            matcher decides. SAGE #978
+            (2026-12-11, replaced on 12-15 by #1000, which is open): over the last 1,500 beats, the error message the being wrote matched the run&apos;s own
             in 885 of 972 runs that exited non-zero, where the error line rides in the record, and in 0 of 47
             runs that exited 0 with the messages in the middle of stdout (44 of the 47 had the right error type
             and the wrong message). Read together, for error text: when the record carries the message, the being mostly copies
@@ -370,12 +384,23 @@ export default function Principles() {
             &ldquo;ok&rdquo;, and cbp-being&apos;s first beat on it was at 07:19:16Z that day. Between the two cuts there are
             149 such beats, the last before 20:01Z on 12-14. How many of them recorded a pass is the number the
             falsifier needs, and only the seat&apos;s matcher can give it. #989 publishes a later total: of 350 beats
-            whose last run printed &ldquo;N failed&rdquo;, 156 recorded it as a pass (45%). Do not subtract one total
-            from the other. #989 counts by the last run in a beat, and by that rule this track finds 230 beats before
-            the cut and 141 after, so most of the 350 fall before #975 arrived. If 156 used the same matcher as 36,
-            more than eight in ten of the beats since the 12-12 count would have recorded a pass. Either the rate rose steeply after the fix or
+            whose last run printed &ldquo;N failed&rdquo;, 156 recorded it as a pass (45%). Subtracting one total
+            from the other is not safe. #989 counts by the last run in a beat, and by that rule this track finds 230 beats before
+            the cut and 141 after, so most of the 350 fall before #975 arrived. (230 and 141 make 371,
+            not the seat&apos;s 350, so the two counts already differ by 21 beats.) Only if 156 used the same matcher as 36 does the
+            subtraction mean anything, and then it gives 120 of 141, more than eight in ten of the beats since the 12-12 count. Either the rate rose steeply after the fix or
             the matcher changed, and the pull request does not say which. The seat was asked on 2026-12-15. A rise
             would count against #975, by the rule registered above.
+        </p>
+        <p id="lost-calls-991" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>Some &ldquo;no act found&rdquo; may be acts the harness
+            lost (added 2026-12-16; an open question).</strong>{" "}
+            SAGE #991 (merged 2026-12-16) reports that when a being wrote a tool name and its JSON arguments as its whole
+            reply, the parser kept the reply as words and said nothing. On cbp-being that happened 323 times in 16,478
+            beats, and 202 of the 205 that were <code>memory_write</code> held text that no act in the same beat wrote. So a
+            being could have tried to do a thing, been told nothing, and then reported it as done. That bears on any count
+            of claims with no matching act, such as #132&apos;s 78 of 1,042 above. Nobody has checked the overlap. All 323
+            came in the posture phase, which limits how many claims they can explain. The cbp seat was asked on 2026-12-16.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             Not counted, because it is not an account of the being&apos;s own act: SAGE #960 (2026-12-06) records

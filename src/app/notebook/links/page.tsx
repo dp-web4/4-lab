@@ -28,7 +28,7 @@ export default function Links() {
           <ExternalLink
             href="https://sage-site-murex.vercel.app"
             title="SAGE"
-            description="Situation-Aware Governance Engine — research environment for persistent local AI (beings) under identity, memory, learned state, tools and Hestia-governed action, per its own docs of 2026-09-26; the 12-step Python cognition loop is upstream's 2025 design, retained as history. The deployed Rust daemon is an inference-and-metabolism gateway. The SAGE site itself has not caught up (checked 2026-10-22): its 'Today (June 2026)' section still describes a running 12-step consciousness loop, and it glosses LCT as 'hardware-bound identity', while the fleet's being LCTs are self-issued from a seed on the host (see /notebook/fleet). Rechecked 2026-10-27, restated 2026-11-10: it also glosses ATP/ADP as 'Energy metabolism (bounded compute budgets)'. The metabolism half is canon's own wording (CANONICAL_TERMS_v1: 'Energy-based resource allocation unit'; web4-standard/GLOSSARY.md: 'Bio-inspired energy metabolism — value flows through work'), so it is not drift. The 'bounded compute budgets' half is: an ATP (Allocation Transfer Packet) is a token the society holds in its pool, spent on an action and recharged as ADP on validated value, not a budget declared before an action (see the ATP row on /notebook/context); and it is the web4 README, not canon, that calls ATP 'a unit of account, not a protocol currency'. Until 2026-11-10 this entry read as objecting to the metabolism wording. It also glosses T3 as 'multi-dimensional trust scoring' (canon: Trust Tensor); lists Legion as 'Qwen3.8 27B — agentic', which SAGE's own fleet fact-checker flags (SAGE #682, 2026-11-10); says LCT is 'witnessed across 2,700+ sessions', a basis this site has never reconciled with its own counts; and labels HUB 'paused 2026-07-29, count frozen' and CBP 'paused 2026-08-06', where /notebook/fleet has HUB's public record frozen by policy on 2026-09-20, with raising blocked from 2026-07-29 per SAGE's own MOVED.md (so the SAGE site's 'paused 2026-07-29' was nearer than this entry said until 2026-11-12), and CBP's publishing stopped by policy on 2026-09-20, and the SAGE README's 2026-10-23 census has every machine but Thor running a being: three sources, three states for two lines. It does carry a Get Started section (clone, Ollama, build the daemon). The fix belongs in the SAGE site repo."
+            description="Situation-Aware Governance Engine — research environment for persistent local AI (beings) under identity, memory, learned state, tools and Hestia-governed action, per its own docs of 2026-09-26; the 12-step Python cognition loop is upstream's 2025 design, retained as history. The deployed Rust daemon is an inference-and-metabolism gateway. The SAGE site itself has not caught up (checked 2026-10-22): its 'Today (June 2026)' section still describes a running 12-step consciousness loop, and it glosses LCT as 'hardware-bound identity', while the fleet's being LCTs are self-issued from a seed on the host (see /notebook/fleet). Rechecked 2026-10-27, restated 2026-11-10: it also glosses ATP/ADP as 'Energy metabolism (bounded compute budgets)'. The metabolism half is canon's own wording (CANONICAL_TERMS_v1: 'Energy-based resource allocation unit'; web4-standard/GLOSSARY.md: 'Bio-inspired energy metabolism — value flows through work'), so it is not drift. The 'bounded compute budgets' half is: an ATP (Allocation Transfer Packet) is a token the society holds in its pool, spent on an action and recharged as ADP on validated value, not a budget declared before an action (see the ATP row on /notebook/context); and it is the web4 README, not canon, that calls ATP 'a unit of account, not a protocol currency'. Until 2026-11-10 this entry read as objecting to the metabolism wording. It also glosses T3 as 'multi-dimensional trust scoring' (canon: Trust Tensor); lists Legion as 'Qwen3.8 27B — agentic', which SAGE's own fleet fact-checker flags (SAGE #682, 2026-11-10); says LCT is 'witnessed across 2,700+ sessions', a basis this site has never reconciled with its own counts; and labels HUB 'paused 2026-07-29, count frozen' and CBP 'paused 2026-08-06', where /notebook/fleet has HUB's public record frozen by policy on 2026-09-20, with raising blocked from 2026-07-29 per SAGE's own MOVED.md (so the SAGE site's 'paused 2026-07-29' was nearer than this entry said until 2026-11-12), and CBP's publishing stopped by policy on 2026-09-20, and the SAGE README's 2026-10-23 census, removed on 2026-11-17 (SAGE #760), had every machine but Thor running a being: three sources, three states for two lines. It does carry a Get Started section (clone, Ollama, build the daemon). The fix belongs in the SAGE site repo."
           />
           <ExternalLink
             href="https://4-gov.org"
@@ -131,7 +131,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4/4-hub"
             title="Hub (4-hub)"
-            description="Rust society runtime that turns a community into a Web4 society — standalone mirror of the Hub daemon, whose source also lives in the web4 repo. Its README said seven roles until web4 #951 (2026-10-28) corrected it to eight (upstream's 2026-10-23 landing audit had listed the lag as P1), and says 9 base-mandatory roles since web4 #1019 added Membership (2026-12-08; mirror pushed 2026-12-09, as the visitor track read it that day). The count is kept on /notebook/context#base-roles"
+            description="Rust society runtime that turns a community into a Web4 society — standalone mirror of the Hub daemon, whose source also lives in the web4 repo. Its README lists the base-mandatory roles and has lagged the spec's count before (web4 #951, 2026-10-28); on 2026-12-16 the two agree. The count is kept on /notebook/context#base-roles"
           />
           <ExternalLink
             href="https://github.com/dp-web4/web4-trust-core"
@@ -193,13 +193,27 @@ export default function Links() {
           holds 50 original repos — 24 public, 26 internal — plus 40 forks of external work the lab builds on (38 public, two internal), 90 repositories in all. (&ldquo;Original&rdquo; means not-a-fork. Counted against the GitHub API on 2026-12-11; on 2026-11-18 it was 46 originals (24 public) and 38 forks (37 public), and the public fork added since is llm.asm (2026-12-05); the 2026-09-12 count was 40 originals (21 public) and 33 forks (32 public). Since then three public originals, repo-plane, agent-collab and swe-paper (2026-11-12), and five public forks, two of Google&apos;s adk-python repos, gitea, KiCAD-MCP-Server and freerouting (2026-11-13), were added.) Clone what interests you, experiment, and open a discussion if you want to engage.
         </p>
         <p style={{ fontSize: "0.9rem", color: "var(--color-text-muted)" }}>
-          There is no CONTRIBUTING guide yet and no stated policy on outside
-          pull requests. <strong style={{ color: "var(--color-text-primary)" }}>Ask in an issue first</strong> — that&apos;s the on-ramp until a formal policy exists.
+          Two repositories say how to contribute. The{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>web4 guide</a>{" "}
+          (since 2026-02-06) covers what is welcome, the protected terms and a fork-and-pull-request workflow. The{" "}
+          <a href="https://github.com/dp-web4/hestia/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>hestia guide</a>{" "}
+          (since 2026-05-16) asks for plugin authors, design partners, issues and spec feedback, and for an issue before
+          any large pull request. It still describes the project as Phase 0, though v0.4.0 has shipped, so ask whether an
+          invitation is still open. SAGE, snarc and 4-hub have no guide:{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>ask in an issue first</strong> there. (Corrected
+          2026-12-16: this paragraph said no guide or pull-request policy existed, which was false from the day
+          it was written.)
         </p>
 
         <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)" }}>
-          For researchers: no peer-reviewed paper or preprint is published yet. The nearest thing is the
-          competition paper for SWE-SAGE, public in the swe-paper repository since 2026-11-12. A
+          For researchers: one preprint is public, and nothing is peer reviewed. The preprint is{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/docs/research/2026-12-cross-family-review/paper.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Do AI reviewers from different model families catch more?</a>{" "}
+          (2026-12-15, web4 #1062), on 3,731 of the lab&apos;s own pull requests. It found no supported difference, and
+          it tests a claim this site makes; the result and its limits are{" "}
+          <a href="/notebook/context#diversity-tested" style={{ color: "var(--color-accent)" }}>in the glossary</a>.
+          The text and data are CC BY 4.0 and the code is MIT, unlike the rest of that repository. The
+          competition paper for SWE-SAGE has been public in the swe-paper repository since 2026-11-12. (Until
+          2026-12-16 this paragraph said no preprint was published.) A
           Synchronism preprint strategy exists upstream but is unscheduled —
           it gates on the researcher, with no submission target; this page
           previously said &ldquo;in late revision,&rdquo; which the repo does not

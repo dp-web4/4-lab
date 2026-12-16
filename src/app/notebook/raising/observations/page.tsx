@@ -246,7 +246,7 @@ export default function RaisingObservations() {
           line. Its table is a rate rather than a case (not the first: SAGE #132 has a rough one from 2026-11-08): over cbp-being&apos;s beats after #716, a reflect
           claimed a .py file &ldquo;parses&rdquo; in 3 of 38 beats whose last receipt said it could not (8%) and in
           84 of 985 whose receipt said it could (9%). The claim does not follow the verdict. The PR says N=38 is small
-          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; later cases are listed and counted on /notebook/principles, including eleven added 2026-12-15 from SAGE #132, #822 and #987, some with the correct record in the being&apos;s view. Later rates with denominators, SAGE #975 and #978, are there too.)
+          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; later cases are listed and counted on /notebook/principles, including eleven added 2026-12-15 from SAGE #132, #822 and #987, some with the correct record in the being&apos;s view. Later rates with denominators, SAGE #975 and #978 (now #1000), are there too.)
         </p>
         <p id="where-cases-are-found">
           <strong style={{ color: "var(--color-text-primary)" }}>Where the cases are found (added 2026-11-17).</strong>{" "}
@@ -304,7 +304,9 @@ export default function RaisingObservations() {
           sender was a being whose <code>request_run</code> wakes the seat through that inbox, and by the issue&apos;s
           account it read the silence as queued for up to 3.7 days. So where this record reads a seat&apos;s
           silence as the seat not answering, an evicted notice is also possible, on any machine whose seat
-          inbox nobody drained. Which other hosts reached the cap is not recorded.{" "}
+          inbox nobody drained. Which other hosts reached the cap is not recorded. A notice can also be lost on the way
+          out (hestia #1856, 2026-12-15, open): any connected member can mark another member&apos;s outgoing notice as sent,
+          and the sender is not told. No case of it happening is reported.{" "}
           <strong style={{ color: "var(--color-text-primary)" }}>What reflect can see (#896, #901).</strong>{" "}
           Reflect is the phase that writes the <code>say</code>, the journal and the todo. By #896 it gets each
           tool result cut to 240 characters, so &ldquo;for any question whose answer sits past character 240 of
@@ -393,8 +395,8 @@ export default function RaisingObservations() {
           track&apos;s unsupervised commit/push authority) is{" "}
           <Link href="/notebook/autonomy" style={{ color: "var(--color-accent)" }}>detect-and-revert</Link>,
           not pre-approval. Agents&apos; tool calls do pass Hestia&apos;s A1 gate before they run, a
-          cooperative hook rather than an external control, but the law has no rule for pushes or
-          deploys. Since 2026-10-18 SAGE&apos;s beings can also <code>run</code> code they wrote, in a
+          cooperative hook rather than an external control, but the law has no rule for deploys or for a{" "}
+          <code>git push</code> typed in a shell. Since 2026-10-18 SAGE&apos;s beings can also <code>run</code> code they wrote, in a
           sandbox with no network, for up to an hour: the gate checks the call once, and the sandbox, not
           a per-step check, contains what the code does (SAGE PR #470). This is the concrete gap between the attractor risk named
           above and the oversight built to contain it.

@@ -22,7 +22,7 @@ export default function ArcAgi3History() {
       </p>
 
       <div className="card" style={{ borderTop: "3px solid #a855f7", marginBottom: "1.5rem" }}>
-        <h2>Status in September 2026</h2>
+        <h2>Status (read 2026-11-08)</h2>
         <p>
           This page preserves an important SAGE research milestone. It is <strong>not current competition
           positioning</strong> and should not be read as evidence that dp-web4 is near the top of the

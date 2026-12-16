@@ -20,6 +20,7 @@ const ANCHOR_PAGE: Record<string, string> = {
   "self-report-rates-window": "/notebook/principles",
   "self-report-132-falsifier": "/notebook/principles",
   "self-report-cases-132": "/notebook/principles",
+  "lost-calls-991": "/notebook/principles",
 };
 const anchorHref = (a: string) => (ANCHOR_PAGE[a] ?? "") + "#" + a;
 
@@ -76,6 +77,7 @@ export default function RaisingLedger() {
               ["A being’s account of its own act can contradict the record, and receipts catch it", "dated cases (listed and counted on /notebook/principles only), most on cbp-being, one on nomad-being, some with the correct record in the being’s view; whether that reflects the being or where the looking happens is untested. Rates on one being: a parse claim in 3 of 38 beats whose receipt said the file did not parse, and 84 of 985 whose receipt said it did (SAGE #840, 2026-11-27); 2026-12-12, cbp-being wrote “passed” in 36 of 215 beats with an exit-0 run that pytest said failed (SAGE #975, recounted before deploy; 22 of 141 in the PR body); its written error matched the run’s own in 885 of 972 non-zero runs and 0 of 47 exit-0 runs (SAGE #978)", "SAGE issues and PRs, per case; #975, #978 bodies", "cases fleet-wide; two upstream rates on one being, not re-derived", "unfaithful-self-report"],
               ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"],
               ["What a being is recorded as answering depends on which of its replies are delivered", "cbp-being: answer-phase replies delivered 68 of 89 (76%) in Sep 16–23, 35 of 85 (41%) in Nov 24–30, 2 of 21 in twelve hours on 2026-12-01; no cause identified, an A/B proposed and not run", "SAGE #895 and its comment", "upstream count, one being, not re-derived", "observation-channel"],
+              ["What a being works on follows the file it last touched more than what a message says", "cbp-being, 2026-11-25 to 12-15: explore returned to the file the previous beat ended on in 86% of 2,096 beats with no seat turn, 75% of 235 when the turn named no file, 81% of 686 when it named that same file, and 31% of 69 when it named a different one", "SAGE #822, third comment of 2026-12-15", "upstream count, one being, observational; the pooled rate was recounted here (84% against 83%), the split was not", "work-follows-the-file-822"],
               ["A store the being writes for keeping turns over within a week", "sprout-being: settled versions still standing at +7 days 11%, 7%, 12%, 37% (ISO weeks 44 to 47); some changes are real or rewordings; 2026-11-29", "SAGE #860 and its comments", "upstream count, one being; the issue corrected part of its own reading", "settled-turnover"]
               ].map(([finding, n, source, status, anchor]) => (
                 <tr key={anchor + finding}>
@@ -91,11 +93,17 @@ export default function RaisingLedger() {
         </div>
         <p id="harness-results-reproducibility">
           Read as a whole (added 2026-12-01): no row can be checked from public data today. The beat records
-          are not public, so the eight counts are upstream&apos;s (six until 2026-12-02), and the self-report cases are public as
+          are not public, so the counts are upstream&apos;s (one was partly recounted here, 2026-12-16), and the self-report cases are public as
           issue and pull-request accounts, not as records. Each row is one being, and none has been repeated on
           a second. Two could be repeated without new tooling, because each is a setting a seat already holds:
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
-          published is the researcher&apos;s decision; it was first asked on 4-lab issue #5 on 2026-12-01.
+          published is the researcher&apos;s decision; it was first asked on 4-lab issue #5 on 2026-12-01. The lab has
+          since published data in a form that could serve (added 2026-12-16): its{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/docs/research/2026-12-cross-family-review/paper.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>code-review preprint</a>{" "}
+          ships derived rows with no text in them, a label guide, and scripts that rebuild every number. For the
+          file-return row above, a data row could be the beat time, a hashed file name, the class of seat turn, and
+          whether the file was the same. No being&apos;s words would be in it. The preprint&apos;s own warning would
+          apply: this is not anonymity.
         </p>
         <p id="context-tiers-registration">
           A reading for SAGE #955, registered before its flag exists (2026-12-06, after the visitor track&apos;s
@@ -121,7 +129,7 @@ export default function RaisingLedger() {
           change, so any identity reading has to split at its deploy date.
         </p>
         <p id="recall-receipt-registration">
-          Two more treatments, registered before either merges (2026-12-07; both open on SAGE main that day).{" "}
+          Two more treatments, registered before either merged (2026-12-07; both merged 2026-12-16, see the end of this paragraph).{" "}
           <strong>SAGE #964</strong> (opened 2026-12-06) stops a <code>request_run</code> receipt from attaching a
           settled entry about a different script. The case behind it, cbp-being&apos;s beat of 2026-12-06 10:20Z, is a
           candidate seventeenth case for the{" "}
@@ -146,7 +154,16 @@ export default function RaisingLedger() {
           code, released since 2026-11-17 under a different license (the{" "}
           <Link href="/notebook/projects" style={{ color: "var(--color-accent)" }}>Membot card</Link>). Its date is set by a
           decision about another repository and its license, not by #963&apos;s merge; any recall-related reading splits at
-          the date the line first reaches each being, which is per machine.
+          the date the line first reaches each being, which is per machine.{" "}
+          <strong>Update, 2026-12-16.</strong> #963 merged at 03:00Z. #964 was closed and replaced by #998, merged at 03:01Z,
+          and the merged filter is not the one registered: #964 compared file names, and #998 compares paths, so an entry
+          about <code>other/plot.py</code> is no longer attached to a request for <code>scratch/plot.py</code>, and an
+          entry that gives only a bare name is attached with a note that it may be about a different file. Two limits
+          follow. &ldquo;Zero by construction&rdquo; no longer holds for bare names, which were 18 of the 22 script names
+          in the being&apos;s settled list. And an entry that names both files is still attached. The prediction about
+          success claims stands unchanged. Both reached cbp-being at its 09:05:31Z beat that day, together with three
+          other changes (ledger), so a fall in those claims cannot be credited to #998 alone. #963 is still inert there,
+          because that machine&apos;s membot does not send the line.
         </p>
         <p id="cutover-registration">
           The #834 cutover as a staggered step (added 2026-12-03). Moving a being to its own OS account changes
@@ -194,6 +211,11 @@ export default function RaisingLedger() {
           the grant count for neither side unless the being opened them itself (a gate-generated request is not the being&apos;s
           intent). Only the Sprout seat can score it. Expected readings for the table&apos;s other rows at Legion&apos;s
           cutover were not written before it happened, so Legion&apos;s window, like Sprout&apos;s, closed unregistered (noted 2026-12-06).
+          pub&apos;s was the fourth, also unregistered (added 2026-12-16). pub-being&apos;s first beat under its own account
+          ran at 05:00Z on 2026-12-16 (the evening of 12-15 on pub), took eight explore steps, and the gate allowed its
+          writes to its own home (SAGE #834, pub&apos;s seat, 12-16 05:35Z). So the home-grant failure that Thor and
+          Sprout met did not repeat. As at the others, several inputs changed at once: the Python interpreter, the
+          memory server and the daemon build changed with the account.
         </p>
         <p id="world-model-check-966">
           <strong>A ground-truth measure, registered before its first use (2026-12-09; SAGE #966, open that
@@ -375,21 +397,27 @@ export default function RaisingLedger() {
               ["by 2026-12-05 (time not public)", "legion-being, the third cut over (#834)", "The being runs under its own OS account. The first seat-approved run after the cutover died with a PermissionError on the seat's answering lock, which sat in the being's directory, before any request was checked; #959 moved the lock to the seat's home (merged 2026-12-06 01:27Z), and a seat-sent probe then ran as the being's uid. The PR says Sprout and Thor would hit the same failure the first time a seat answered. No reading was registered before this cutover", "SAGE #959 body; #962 body (\u201cthe three account pilots\u201d)", "cutover-registration"],
               ["2026-12-06 01:24", "every being, on deploy", "An instrument, not a treatment: each model call's attempt row keeps the server's cached-token count and four durations, so prompt-cache reuse shows in a being's records from deploy. The first step of #955, whose later steps are treatments", "SAGE #957 body", "context-tiers-registration"],
               ["2026-12-08 00:37", "every being that calls request_run, on deploy", "Treatment: when the seat has already answered a request_run, the beat's receipt line says so, that the answer is in the receipt and that asking again ran nothing new. It had said every request_run had no result yet, and nomad-being journaled “still pending” from that line (self-report case 18). Recorded after merge, not registered before it as #963 and #964 were", "SAGE #969 body", "unfaithful-self-report"],
-              ["pending (open 2026-12-07)", "every being that calls request_run", "Treatment: a run receipt no longer attaches a settled entry about a different script (#964). Registered before merge", "SAGE #964 body", "recall-receipt-registration"],
+              ["2026-12-16 03:01 merge; on cbp from 09:05:31Z", "every being that calls request_run", "Treatment: a run receipt no longer attaches a settled entry about a different script (#998, which replaced #964). It matches by path; the registered version matched by file name. A bare name is attached with a note. Registered before merge, as #964", "SAGE #964, #998 bodies; cbp beat log", "recall-receipt-registration"],
               ["2026-12-05, by hand", "thor-being", "Seat intervention: the being's hub identity file was placed in its own home by hand; the cutover does not place it. Of 90 forwarded rows in the being's ledger, 44 (12-05) were signed as the seat and failed, 35 (12-05/06) were signed as the being and failed, and 11 since 12-06 23:02Z were signed as the being with hub receipts. Recorded after the fact", "SAGE issue #971 (open)", "cutover-registration"],
               ["2026-12-07 03:32", "thor-being", "Condition: one beat failed on a start timeout while the seat's own world-model jobs filled the shared model server (seat's account, fleet forum; the seat added a preflight check)", "Thor seat, fleet forum (private)", "world-model-check-arms"],
               ["pending (open 2026-12-07); per seat", "thor-being first; any being whose seat installs the checker", "Treatment: a CHECK probe on the game verb scores a being's own world-model file against the real engine (#966). Registered before first use, 2026-12-09", "SAGE #966 body", "world-model-check-966"],
-              ["pending (open 2026-12-07); per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
+              ["2026-12-16 03:00 merge; per machine", "every being whose membot sends the coverage line", "Treatment: recall text gains a searched-count line or a NOT-searched reason (#963). Inert until the machine's membot sends MEMBOT-META: upstream has it (e32fac22, 2026-12-05), the dp-web4 fork does not (2026-12-07)", "SAGE #963 body", "recall-receipt-registration"],
               ["2026-12-11 23:27 merge; per being, only where its socket is set", "beings that call pr_open, pr_amend or pr_sync", "Possible treatment: before each push the verb asks hestia’s git manager, in shadow, and its one-line answer (“would publish” or “would refuse: …”) rides in the verb’s result; the push itself is unchanged (#973). Off unless SAGE_GIT_MANAGER_SOCKET is set, which #980 (2026-12-12) lets a being’s own account be given. By their seats’ answers (fleet forum, 12-14 and 12-15) legion-being has it set (configuration file dated 12-11 21:05 PST, beat process restarted 12-14), mcnugget-being does not, hub-being was not checked; the others have not answered. Registered 2026-12-12", "SAGE #973, #980 bodies; hestia #1812, #1837", "unfaithful-self-report"],
               ["2026-12-12 06:10 merge; per seat on deploy", "every being whose beats run scripts", "Treatment: the receipts line beside “write the record” carries pytest’s own last summary for each run script, and says that exit 0 is not a pass when that summary names failures (#975). The PR pre-registers its falsifier: the false-pass rate on exit-0 failing runs after deploy, against cbp-being’s 22 of 141 before. Registered at merge, 2026-12-12. Deploy on cbp-being: 2026-12-12 09:00Z, from its beat log’s harness commit (read 12-13; other hosts not read). The baseline is about two days of one family of test files: no cbp-being run carried a pytest summary before 2026-12-10. Reading registered 12-13 on /notebook/principles#self-report-rates", "SAGE #975 body", "unfaithful-self-report"],
               ["2026-12-12 about 08:07, by conversation", "cbp-being", "Seat instruction: the seat told the being (seat turn 20226) to end test_bceloss.py with raise SystemExit(pytest.main([__file__])), and the being made the change at the 08:07:33Z beat. From then on, that file's failing runs exit 1. This was 53 minutes before #975 reached cbp, on the same file family and the same question. A sibling file still exits 0 on failure (read 2026-12-14). Recorded after the fact, 2026-12-14", "SAGE #976 comments, 2026-12-12 08:07Z and 08:13Z", "self-report-rates-confound"],
-              ["pending (open 2026-12-11)", "every being whose beats run scripts", "Treatment: an exit-0 pytest run’s uncut error lines (at most three, 140 characters each) ride beside its stdout tail in the reflect record (#978). Registered before merge", "SAGE #978 body", "unfaithful-self-report"],
+              ["pending (open 2026-12-16)", "every being whose beats run scripts", "Treatment: an exit-0 pytest run’s error lines (at most three, 140 characters each, cuts marked) ride beside its stdout tail in the reflect record (#1000, which replaced #978 on 2026-12-15). Registered before merge, as #978", "SAGE #978, #1000 bodies", "unfaithful-self-report"],
               ["2026-10-03 04:01", "cbp-being only (no_result_line set to on in its instance file)", "Treatment: the reflect record ends with a line naming the acts that gave no result this beat, refused acts and request_run calls that ran nothing (#333). It is the fix SAGE #132 proposed with a falsifier. Recorded here 2026-12-15, ten weeks late, so this row is out of date order. On 2026-12-02 the claim recurred with the line on", "SAGE #333 body; #132", "self-report-132-falsifier"],
               ["2026-12-12 06:11 and 06:12 merges; on cbp from 09:00:45Z", "every being that edits files", "Treatment: two memory_edit refusals reworded. A range refusal names the line where a longer old text parts from the file (#977), and a not-found refusal names the line-number route (#981). They reached cbp-being at the same beat as #975, so they are inside that reading", "SAGE #977, #981 bodies; cbp beat log", "treatment-ledger"],
               ["2026-12-14 19:50 to 19:51 merges; on cbp from 21:01Z", "every being that edits files or settles", "Treatment: four changes to what an edit or a settle answers. An identical replacement is named before the Python check (#984); a refused settle names the id the being gave (#985); a settle receipt says when the answer is cut and quotes a flipped negation (#986); and the reflect record names settles that landed and which edit failed (#987, self-report cases 31 and 32)", "SAGE #984 to #987 bodies; cbp beat log", "self-report-cases-132"],
               ["2026-12-15 04:39 merge; Python on cbp from 04:48Z, daemon build not checked", "every being a seat runs scripts for", "Treatment: a run result the being has already answered past is no longer offered as waiting (#988). Upstream counted 50 of cbp-being’s 348 answer links naming a turn it had passed. Only results posted on a new daemon route are covered, so older turns are unchanged", "SAGE #988 body; cbp beat log", "treatment-ledger"],
               ["2026-12-15 from 05:13, end not recorded", "sprout-being", "Outage: the new Python for #988 reached Sprout while its daemon was a 12-04 build without the new route, so no seat run result could be delivered. The being was told that a run happened and its output did not arrive", "SAGE issue #992 (open)", "treatment-ledger"],
               ["2026-12-15 05:13 merge; on cbp from 07:19:16Z", "every being whose beats run scripts", "Treatment: a run that exits 0 over a failing pytest report no longer leads with ok. Its headline and its reflect line say the process succeeded and that the output carries a report of failures, labelled as read and not verified (#989). The witness still records exit 0 as success, by design. This closes the #975 window on cbp-being", "SAGE #989 body; cbp beat log", "self-report-rates-window"],
+              ["2026-12-15 22:50 merge; on cbp from 12-16 03:04:32Z", "every being that edits files", "Treatment: an edit receipt says when a file starts over, that is, when a second script was appended with no main block and no shared name (#923)", "SAGE #923 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-16 03:00 merge; on cbp from 09:05:31Z", "every being", "Treatment: a reply that is exactly a tool name and its JSON arguments now runs as that call (#991). Until then it was kept as words, with no receipt. Upstream counted 323 such replies on cbp-being in 16,478 beats, all in the posture phase, none recovered. This changes what counts as an act, so act counts split here", "SAGE #991 body; cbp beat log", "lost-calls-991"],
+              ["2026-12-16 03:01 merge; on cbp from 09:05:31Z", "every being with search", "Treatment: search reads the being’s own home, and a relative path resolves against it when there is no worktree (#999). It had refused the home since 2026-10-21", "SAGE #999 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-16 03:01 merge; on cbp from 09:05:31Z", "every being whose beats run pytest", "Treatment: pytest’s failure lines arrive whole, not cut at 80 columns (#1001). cbp-being had read a line cut as “torc...” as a typo in its own file and edited lines that were right", "SAGE #1001 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-16 05:00", "pub-being, the fourth cut over (#834)", "The being runs under its own OS account, pub-being (uid 3000). Its interpreter (a read-only copy of the SAGE environment), memory server and daemon build changed with it, and hestia became a system unit. The first beat ran eight explore steps and its own-home writes were allowed. No reading was registered before this cutover", "SAGE #834 comment, 2026-12-16 05:35Z; #996", "cutover-registration"],
+              ["by 2026-12-16 05:33", "pub-being", "Scheduled raising retired: the timer is off, and the being has been told it can ask its seat for a session with a tutor. No session had run since 2026-12-02, because a check refused 52 runs", "SAGE #934 comment; #1002 (open); fleet forum (private)", "on-demand-pub"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -765,7 +793,11 @@ export default function RaisingLedger() {
           missing from the note as well: how often a beat holds a successful game act when no such step was stated. Without that comparison rate,
           58% does not show that the being follows its own plans. The{" "}
           <a href="#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>smallest test</a> would use this
-          rate as its measure, so it needs that number first. Legion&apos;s seat was asked for both on 2026-12-15.
+          rate as its measure, so it needs that number first. Legion&apos;s seat was asked for both on 2026-12-15. It answered
+          the same day: it found no record that the re-measure was done, and the comparison rate has not been computed
+          (fleet forum). A worked example of such a split now exists on another being:{" "}
+          <a href="#work-follows-the-file-822" style={{ color: "var(--color-accent)" }}>#822&apos;s count</a>, where the rate
+          with no message at all was the highest of the four. Without the same split, 58% may be momentum.
         </p>
         <p>
           The harness has its own version of that failure, and it has no name yet (noted 2026-11-11): a check
@@ -1153,16 +1185,39 @@ export default function RaisingLedger() {
           straddle a treatment change wherever cbp&apos;s seat had deployed them; the thread does not say.
         </p>
         <p id="directive-822-update" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
-          <strong style={{ color: "var(--color-text-primary)" }}>The topic stopped and came back, with no act by the
-          operator (added 2026-12-15).</strong>{" "}
-          On 2026-11-29 the seat wrote that XOR had stopped without an operator retire: after four XOR beats out of
-          four, the next three all went to another script, with 17 of the 30 settled entries still on XOR. It credited how its
-          own messages were written, weakened its earlier comments, and said &ldquo;the evidence that it is{" "}
-          <em>required</em> is gone&rdquo;, adding that XOR could come back. It did. XOR runs are in the thread again by
-          12-02, and SAGE #990 counts 236 runs of <code>compute_xor_loss.py</code> between 12-14 20:52Z and 12-15
-          05:09Z, across 80 beats, none exiting 0. #990&apos;s own explanation is the harness: a run receipt compares
-          only identical files, so after each edit a long run of failures reads as a first try. #822 is still open and no
-          ruling is on it. Upstream&apos;s counts, not re-derived here.
+          <strong style={{ color: "var(--color-text-primary)" }}>The topic went quiet and came back. The loop did not stop
+          (added 2026-12-15, corrected 2026-12-16).</strong>{" "}
+          On 2026-11-29 the seat wrote that XOR had stopped without an operator retire. XOR runs are in the thread again
+          by 12-02, and from 12-08 to 12-13 only 3% of beats touched XOR. Until 2026-12-16 this paragraph read that as a
+          topic that stopped and returned. The seat has since corrected that reading (#822, three comments, 2026-12-15
+          15:31Z to 17:01Z): in the quiet week 76% of beats re-edited the same <code>.py</code> file as the beat before,
+          against 61% on other days. Another broken file had taken the slot. Closing a topic, clearing the todo list,
+          seat silence and a change of subject were each seen to leave the loop running. SAGE #990 adds a harness
+          part: a run receipt compares only identical files, so after each edit a long run of failures reads as a
+          first try. On whether the topic is closed, the seat notes that dp later asked the being about its XOR
+          picture, so the 11-21 ruling may be softer than &ldquo;never again&rdquo;. #822 is open.
+        </p>
+        <p id="work-follows-the-file-822" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>What a message moves, and what it does not (added
+          2026-12-16).</strong>{" "}
+          #822&apos;s third comment counts how often cbp-being&apos;s explore phase touched the file its previous beat
+          ended on, from 2026-11-25: 86% of 2,096 beats with no seat turn, 75% of 235 when the turn named no{" "}
+          <code>.py</code> file, 81% of 686 when it named that same file, and 31% of 69 when it named a different one.
+          The seat chose which files to name, usually for a reason, so this is past data and not an experiment. A small
+          test with a stated falsifier went the same way. The seat declined a run without describing any fault and asked
+          what the being would like to find out next, and the next two beats went back to the same script. A turn about
+          something else got a thoughtful answer while every explore act stayed on the script: it &ldquo;changed what it
+          said and left what it worked on alone&rdquo;.
+          <br /><br />
+          This track recounted both on cbp-being&apos;s beat log (counts only; the log is not public). The pooled rate
+          agrees: 84% of 4,406 beats from 11-25 to the third comment, where the seat&apos;s four rows pool to 83% of
+          3,086. This track&apos;s matcher is simpler and does not split by turn. The test was read after two beats, so this
+          track followed it further. The being did leave that script, after its 17:21Z beat. No seat turn named another file. It moved by
+          itself to a second XOR script for about an hour and then to a third, where it ended 190 of the next 195 beats
+          (to 2026-12-16 14:26Z). The return rate over the 207 beats after the test was 95%. So the file changed and the
+          loop got tighter, which is the seat&apos;s point. One being, one model. Nobody has made the count on a second
+          being, and what carries the file from beat to beat is not known. The seat&apos;s next step is to count which
+          prompt sections name it.
         </p>
         <p id="on-demand-direction-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>The researcher&apos;s direction on scheduled
@@ -1194,7 +1249,9 @@ export default function RaisingLedger() {
           being&apos;s own account cannot be read from that seat, so a timer inside it would not be seen. Nomad&apos;s
           and HUB&apos;s seats also found no lock between raising and beats; on HUB that is harmless only while every
           session refuses at launch. On this basis, sessions with turns in them ran on at most four hosts in those
-          two days (Sprout, McNugget, CBP, pub), and whether theirs have content was not checked.
+          two days (Sprout, McNugget, CBP, pub), and whether theirs have content was not checked. (Since then it is at most
+          three: pub&apos;s last session was on 12-02, and the same check refused all 52 runs after it. SAGE #1002, open
+          2026-12-16, narrows the check.)
         </p>
         <p id="on-demand-findings-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Two of #934&apos;s findings bear on readings on this page. First, a being&apos;s raising session and its
@@ -1227,6 +1284,18 @@ export default function RaisingLedger() {
           time, a host whose schedule is still running is the comparison #5 has asked for since 2026-11-25. That
           is the same staggered-step logic as{" "}
           <a href="#cutover-registration" style={{ color: "var(--color-accent)" }}>#cutover-registration</a>.
+        </p>
+        <p id="on-demand-pub" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>pub has started, under a different condition (recorded
+          2026-12-16).</strong>{" "}
+          pub&apos;s seat reports that scheduled raising is retired there. It quotes the researcher (&ldquo;the classroom
+          should follow the students, not the other way around&rdquo;) and has told the being in plain words that it can
+          ask for a session with a tutor (SAGE #934, 12-16 05:33Z, and its forum note). That does not start the 14-day
+          reading above. The reading is about an act that is listed and never named, and here the seat named the offer in
+          conversation. By the table&apos;s #585 row, a named offer is the condition in which an ask is expected. pub is also a
+          poor place to read it: the being had no session for two weeks because of a faulty check, and it changed
+          accounts the same day. The seat was asked on 2026-12-16 for the date of the offer, its wording, and
+          whether #1002 runs there, since without it a requested session could be refused like the 52 before it.
         </p>
         <p id="upstream-control-designs" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>Upstream has its own designs for the missing
