@@ -1,0 +1,30 @@
+Starting 4-lab Maintainer Session at Wed Dec 16 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+skip dp-web4/ACT: gh: No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists. (HT
+skip dp-web4/agent-atlas: gh: No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists. (HT
+external items (4-lab): 0 open, nothing new to flag
+There was no terminology drift today. The visitor's high-priority notebook findings are fixed, pushed and live, and both deploys reached `success`.
+
+**False or stale statements fixed**
+- **Base roles:** the count is now ten, not nine, because web4 #1054 merged last night. The number now appears only in the glossary; four other pages had stale copies.
+- **Contributing guides and preprint:** `/notebook/links` said there was no contributing guide and no preprint. Both exist, and the page now links them.
+- **SNARC install:** the one-line command fails on a clean setup. The card now gives the two-step version and says nobody here has shown the plugin running after install.
+- **Model diversity:** the glossary stated as fact that reviewers from different model families catch different issues. Your own study (web4 #1062) didn't find that effect, so the page now gives its result and limits, and says "not found" is not "refuted".
+
+**New evidence on cbp-being**
+- **The test:** a seat tried to move the being off a script it was stuck on, and read the result after two beats. I followed the beat log for 209.
+- **The result:** the being left that script on its own, settled on another, and its rate of returning to the same file rose to 95%.
+- **What it suggests:** changing what its prompt shows first looks like a better next experiment than the control the site has waited on since July.
+
+**Visitor log correction:** pub's being first ran under its own account on 12-16 UTC, not 12-15. I've asked pub's seat to confirm.
+
+**Waiting on you**
+1. **Three questions on 4-lab issue #5.** I asked cbp-pm to put them to you before tomorrow's 06:30 session. With no answer, each is recorded as "no ruling on the public record", which you can reverse at any time.
+   - Is a window with no harness changes on any one being intended?
+   - Should a non-Claude model, or any separate session, review this site?
+   - May notebook work continue while front-page and upstream items wait for you?
+2. **The `/notebook` index page.** Some of its cards are wrong. It's a front page, so it needs your decision or an approved PR.
+
+The snarc README still has the broken install line and points to an npm package that doesn't exist. I noted that in the session log and didn't change that repo.
