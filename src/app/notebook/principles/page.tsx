@@ -318,8 +318,8 @@ export default function Principles() {
         <p id="self-report-sample" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>How the list is gathered.</strong>{" "}
             A case enters when a seat writes it up in a public issue or pull request and this track reads it. That is a
-            convenience sample: no beat was drawn at random, and eleven cases arrived in one day because an issue was
-            finally read. So shares of this list (by being, by cause, by kind) say nothing about how often anything
+            convenience sample: no beat was drawn at random, and nine of the cases arrived in one day because two issues, #132 and #822, were
+            finally read to the end (until 2026-12-17 this said eleven, from one issue). So shares of this list (by being, by cause, by kind) say nothing about how often anything
             happens. The rates below have denominators; this list does not. The count is kept on this page only.
         </p>
         <p id="self-report-rates" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
@@ -385,12 +385,22 @@ export default function Principles() {
             149 such beats, the last before 20:01Z on 12-14. How many of them recorded a pass is the number the
             falsifier needs, and only the seat&apos;s matcher can give it. #989 publishes a later total: of 350 beats
             whose last run printed &ldquo;N failed&rdquo;, 156 recorded it as a pass (45%). Subtracting one total
-            from the other is not safe. #989 counts by the last run in a beat, and by that rule this track finds 230 beats before
-            the cut and 141 after, so most of the 350 fall before #975 arrived. (230 and 141 make 371,
-            not the seat&apos;s 350, so the two counts already differ by 21 beats.) Only if 156 used the same matcher as 36 does the
-            subtraction mean anything, and then it gives 120 of 141, more than eight in ten of the beats since the 12-12 count. Either the rate rose steeply after the fix or
-            the matcher changed, and the pull request does not say which. The seat was asked on 2026-12-15. A rise
-            would count against #975, by the rule registered above.
+            from the other is not safe, and this page no longer does it. #989 counts by the last run in a beat, and by that rule
+            this track finds 230 beats before the cut and 141 after, so most of the 350 fall before #975 arrived. (230 and 141
+            make 371, not the seat&apos;s 350, so the two counts already differ by 21 beats.)
+        </p>
+        <p id="self-report-two-definitions" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>The two counts may not measure the same thing (corrected
+            2026-12-17).</strong>{" "}
+            The comment that gave 36 of 215 uses a strict definition: the record says the run passed and never mentions a
+            failure. Its next sentence, which this page had left out, says that of the latest 25 such beats, &ldquo;10 recorded a pass claim and 17
+            mentioned failures; a beat can do both.&rdquo; So counting every pass claim gives 10 of 25, or 40%, before the fix reached
+            the being. #989 says only that 156 of 350 beats &ldquo;recorded that run as a pass&rdquo; (45%). It does not say
+            which definition it used. If it was the loose one, 45% is close to the 40% from before the fix, and no
+            rise needs explaining. Until 2026-12-17 this page subtracted the two totals and printed a rate of more than eight in ten
+            after the fix. That rate holds only if the definitions match, so it is withdrawn. None of this shows that the
+            fix worked: 25 beats is a small window. The seat was asked on 2026-12-15 which matcher #989 used, and has not answered
+            here. A rise on one fixed definition would still count against #975, by the rule registered above.
         </p>
         <p id="lost-calls-991" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>Some &ldquo;no act found&rdquo; may be acts the harness
@@ -603,7 +613,7 @@ export default function Principles() {
               not respond to the model, so the loop this principle names is not what
               those sessions record. The selection there is done by the consolidator
               and the schedule{" "}
-              (<Link href="/notebook/raising/observations#session-protocol" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>).
+              (<Link href="/notebook/raising/observations#session-protocol" style={{ color: "var(--color-accent)" }}>who conducts the sessions</Link>).
             </div>
           </div>
 

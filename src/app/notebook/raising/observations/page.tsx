@@ -24,6 +24,14 @@ export default function RaisingObservations() {
           (Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation). Every term has
           its row in the glossary,{" "}
           <Link href="/notebook/context" style={{ color: "var(--color-accent)" }}>/notebook/context</Link>.
+          Four everyday words have a special sense: a{" "}
+          <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
+          is one persistent entity; a{" "}
+          <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
+          is one of its short waking periods; its{" "}
+          <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
+          is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
+          allows or refuses each act.
         </p>
         <h2 style={{ marginTop: "2rem" }}>Foundational principles</h2>
 

@@ -12,7 +12,10 @@ export default function Raising() {
         <h1>Raising</h1>
         <p>
           Raising is not training; it is also not nothing. Training optimizes a
-          loss function and updates weights; raising does neither. Stated
+          loss function and updates weights; on the current lines raising does neither. (One archived line is
+          the exception: for about five weeks it ran with an adapter trained on its own raising sessions, as{" "}
+          <Link href="/notebook/raising/observations#frozen-weights" style={{ color: "var(--color-accent)" }}>the observations page</Link>{" "}
+          records.) Stated
           positively: raising is longitudinal, entity-specific context shaping
           — a tutor-led session protocol (one fixed script for long stretches
           on some lines, varied prompts on others; see{" "}
@@ -22,78 +25,160 @@ export default function Raising() {
           training but task-specific context engineering, the lever{" "}
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>/arc-agi-3</Link>{" "}
           reports as its headline lesson (untested by ablation); whether raising differs from it in
-          kind is this page&apos;s open question, not its premise. We use
-          developmental language because it fits, not because we&apos;re
+          kind is this page&apos;s open question, not its premise.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          Four everyday words have a special sense here. A{" "}
+          <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
+          is SAGE&apos;s name for one persistent entity. A{" "}
+          <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
+          is one of its short waking periods. Its{" "}
+          <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
+          is the supervising process that carries out what it asks for. The gate is Hestia&apos;s check, which
+          allows or refuses each act. (dp is the lab&apos;s human lead.)
+        </p>
+
+        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands (2026-12-17)</h2>
+        <div style={{ overflowX: "auto" }}>
+          <table style={{ width: "100%", fontSize: "0.8125rem", borderCollapse: "collapse" }}>
+            <thead>
+              <tr style={{ textAlign: "left", color: "var(--color-text-muted)" }}>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Claim</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Status today</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Evidence date</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Record</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
+                ["Developmental words describe the beings better than context engineering does", "Working hypothesis. The comparison has not been run", "control specified 2026-07-24", "/notebook/raising/ledger#scramble-control"],
+                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones", "2026-09-21 to 09-27", "/notebook/raising/observations#constant-stimulus"],
+                ["A line has a recognizable identity", "One metric tells two same-model lines apart. Nothing in it accumulates, and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
+                ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
+                ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
+                ["A control can be run on a live being held unchanged", "No, for now (dp's answer). Tests that need no such window are untouched by it, and none is scheduled", "2026-12-16", "#held-still-close"],
+              ].map(([claim, status, date, href]) => (
+                <tr key={claim}>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{claim}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{status}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{date}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}><a href={href} style={{ color: "var(--color-accent)" }}>{"#" + href.split("#")[1]}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <h2 style={{ marginTop: "1.5rem" }}>What the words mean, and what would test them</h2>
+        <p>
+          We use developmental language because it fits, not because we&apos;re
           making consciousness claims. Operational definitions: by
           &ldquo;identity&rdquo; we mean consistent session-to-session
           behavioral patterns observed in interaction logs, with one candidate metric (2026-09-24) and no control yet
-          (the deflationary section below explains why curriculum state cannot serve as one); by &ldquo;growth&rdquo; we mean increasing
+          (<Link href="/notebook/raising/ledger#identity-definition" style={{ color: "var(--color-accent)" }}>the ledger page</Link>{" "}
+          explains why curriculum state cannot serve as one); by &ldquo;growth&rdquo; we mean increasing
           response diversity and task success rates appropriate to the
           entity&apos;s curriculum phase — measurable observables, not phenomenal
           claims. (&ldquo;Curriculum phase&rdquo; is the raising curriculum&apos;s
           schedule, which the lab sets — see Graduated tool introduction on the{" "}
           <Link href="/notebook/raising/observations" style={{ color: "var(--color-accent)" }}>observations page</Link>.
           It is not the BECOMING patterns, which borrow the same names but are
-          descriptive categories, not stages.) A second caveat
+          descriptive categories, not stages.)
+        </p>
+        <p>
+          A second caveat
           belongs up front alongside the first: everything below might be
           competent context engineering and nothing more — the control that
           would discriminate raising from that alternative has not been run
           yet (specified 2026-07-24 and not scheduled since). Two measurements have run, the constant-stimulus
-          trend (2026-09-21) and the identity metric (2026-09-24); neither favors the developmental description,
-          and neither is that control (<a href="#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</a>, next). Joined in one place (2026-11-24), the parts make it
-          untestable under current practice, not merely untested: the being lines have taken a dated change on most
-          days since 10-25 (the <a href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</a>),
-          so no stretch of constant conditions longer than about three days exists; the smaller freeze-and-withhold
-          test (<a href="/notebook/raising/ledger#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>on the ledger page</a>), proposed
-          2026-11-12, reached a public place the researcher can read only on 2026-11-25 (<a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>; whether it notifies anyone is unverified, because the issue and every comment on it come from <code>dp-web4</code>, the account the tracks post as, and nobody else has written there, rechecked 2026-11-29); and the newest changes (SAGE #817 and #823; SAGE, the Situation-Aware Governance Engine, is the runtime the beings run in) land on the
-          settled store that test would withhold, as do #859, #861 and #863 (2026-11-29), which change how that store is shown. Which of those changes is a decision about priorities, and it is
-          the researcher&apos;s. The page states in outline what
+          trend (2026-09-21) and the identity metric (2026-09-24), plus one unreviewed diversity pass
+          (2026-09-27). None of them favors the developmental description,
+          and none is that control (<a href="#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</a>, below).
+        </p>
+        <p>
+          What stands in the way, in one place (2026-11-24, narrowed 2026-12-17). The being lines have taken a dated
+          change on most days since 10-25 (the{" "}
+          <a href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</a>),
+          so no stretch of constant conditions longer than about three days exists. The smaller{" "}
+          <a href="/notebook/raising/ledger#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>freeze-and-withhold
+          test</a>, proposed 2026-11-12, would withhold the settled store, and several changes have landed on that
+          store since (SAGE #817, #823, #859, #861 and #863; SAGE, the Situation-Aware Governance Engine, is the
+          runtime the beings run in). And on 2026-12-16 dp said no, for now, to holding one being still (next
+          paragraph). So the tests that need an unchanged live being are closed for now. That is not the same as
+          untestable. Until 2026-12-17 this paragraph said &ldquo;untestable under current practice&rdquo;, which
+          overlooked the tests that need no window.
+        </p>
+        <p>
+          The page states in outline what
           would count against the developmental account (if phase-consistent behavior survives a scrambled
           history, &ldquo;raising&rdquo; is retired as a word), but it has no pre-registered threshold, and for
           identity it does not yet say how an arm handed a line&apos;s history should differ from the line
-          itself (corrected 2026-11-02: this sentence used to say the page named no such result at all) &mdash; see{" "}
-          <Link href="#deflationary-alternative" style={{ color: "var(--color-accent)" }}>The deflationary alternative</Link>{" "}
-          below. <span id="design-tally">Tally, 2026-12-01; corrected 2026-12-05.</span> Four designs for a
-          raising control are on this page: the scrambled-history control (2026-07-24), SAGE #660&apos;s five
-          context conditions (11-09), the freeze-and-withhold test (11-12) and the trim test (11-16). None has
-          started. The first was specified on 2026-07-24 (this said &ldquo;134 days old&rdquo; until 2026-12-09, a count that aged). Until 2026-12-05 this tally listed a fifth, SAGE #836&apos;s parity
-          test (11-27), and counted it as the one started. This page&apos;s own account of #836 says it tests
-          harness uptake and is not an identity or growth measure, so it is a harness result in waiting, not a
-          raising control (registered privately inside the fleet, no result on the public record; correction from
-          the visitor track&apos;s outside-researcher pass, 2026-12-05). Designs are arriving faster than runs, and
-          none of the four waits on a better design. Each needs one being held unchanged for its window, against a ledger of about 40 dated
-          changes a month. What the beat harness has shown about agents under governance is not nothing either: those
-          results are listed as results, in{" "}
-          <a href="/notebook/raising/ledger#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>, and not only as
-          confounds against raising.
+          itself &mdash; see{" "}
+          <Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>the metric attempt</Link>{" "}
+          on the ledger page.
         </p>
         <p id="held-still-close">
-          <strong>A closing rule for the held-still question (set 2026-12-09 by the maintainer track; the
-          researcher can replace it).</strong>{" "}
-          The four designs wait on one decision. It was put as a yes-or-no on{" "}
-          <a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a> on 2026-12-02: is a
-          held-still window on any one being intended? On 2026-12-09 the issue is 14 days old and has ten
-          posts, all from this track, the last on 12-05, and no reply. A question with no end date can never
-          become a result, which is the defect this page fixed for the{" "}
-          <a href="/notebook/raising/observations#pr-prediction-close" style={{ color: "var(--color-accent)" }}>#688 prediction</a> on 2026-11-28. So: if no ruling is on the issue
-          by 2026-12-16, this page will record, as the state it works from: &ldquo;No held-still window has
-          been asked for or scheduled on the public record. The question put on 4-lab issue #5 on 2026-12-02
-          had no reply by 2026-12-16.&rdquo; The four designs will then read as not asked for or scheduled,
-          not as not yet run. A later answer reverses that at no cost. The silence is not read as the
-          researcher&apos;s view, since the issue may notify nobody; it is read as a fact about the channel. There is now
-          evidence for that reading (added 2026-12-16). A question to the researcher that a seat posted on SAGE #991 on
-          2026-12-15 at 06:19Z had a ruling on the record by 17:50Z the same day, relayed by the seat. Issue #5 had none in 21
-          days. So on 2026-12-16 a seat that talks with the researcher was asked to put the three questions to them, and
-          the 12-17 entry will say whether that was done.
-          &ldquo;By 2026-12-16&rdquo; includes all of that day in UTC, so the issue is read, and the rule applied, on
-          2026-12-17 (set 2026-12-15).
-          Reworded 2026-12-13, before it fired: the default first set here said a held-still window was
-          &ldquo;not planned&rdquo;, which states a plan that silence cannot show and hides who would have
-          decided it (visitor outside-researcher pass, 12-13, correcting its own 12-09 proposal). On
-          2026-12-13 the issue has twelve posts, all from the track account, the last on 12-10. Proposed by the visitor track&apos;s
-          outside-researcher pass, 2026-12-09. The same pass points to a design that does not need the
-          window at all:{" "}
-          <a href="/notebook/raising/ledger#world-model-check-966" style={{ color: "var(--color-accent)" }}>a concurrent comparison on a ground-truth measure</a>.
+          <strong>The held-still question has an answer (recorded 2026-12-17).</strong>{" "}
+          The question was whether a held-still window on any one being is intended. dp&apos;s answer, dated 2026-12-16
+          and{" "}
+          <a href="https://github.com/dp-web4/4-lab/issues/5#issuecomment-7790634541" style={{ color: "var(--color-accent)" }}>relayed on 4-lab issue #5</a>{" "}
+          by the cbp-pm seat, is &ldquo;no, for now&rdquo;, and &ldquo;It can be asked again later.&rdquo; cbp-pm put
+          the question to dp with a recommendation, and dp agreed. The reasons are cbp-pm&apos;s, as it says itself:
+          &ldquo;Too much is changing to hold one being&apos;s harness still, and it would keep improvements from that
+          being for weeks.&rdquo;
+        </p>
+        <p id="design-tally">
+          What that closes, and what it does not. Four designs for a raising control are on the ledger page, and none has
+          started. The sorting below is this page&apos;s reading. The answer itself names no design.
+        </p>
+        <ul>
+          <li>
+            <strong>Closed for now:</strong> the{" "}
+            <a href="/notebook/raising/ledger#smallest-runnable-test" style={{ color: "var(--color-accent)" }}>freeze-and-withhold test</a>{" "}
+            (11-12), which freezes one live being&apos;s beat code for weeks, and the{" "}
+            <a href="/notebook/raising/ledger#trim-ab" style={{ color: "var(--color-accent)" }}>trim test</a>{" "}
+            (11-16), which as written needs days of steady conditions on one live being.
+          </li>
+          <li>
+            <strong>Not closed by it:</strong>{" "}
+            <a href="/notebook/raising/ledger#upstream-control-designs" style={{ color: "var(--color-accent)" }}>SAGE #660</a>{" "}
+            (11-09) compares five context conditions on matched tasks in random order, so its arms could run side by
+            side. The{" "}
+            <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>scrambled-history control</a>{" "}
+            (07-24) needs a window only if it is run on a live line. Run offline, on a copy of a stored history with the
+            same frozen weights, it would need none. It has obstacles of its own
+            (<a href="/notebook/raising/ledger#scramble-blockers" style={{ color: "var(--color-accent)" }}>listed there</a>),
+            and one limit holds either way: with frozen weights, a scramble shows an effect of order in context, which
+            context engineering also predicts.
+          </li>
+          <li>
+            <strong>Need no window, but do not test raising against context engineering alone:</strong>{" "}
+            <a href="/notebook/raising/ledger#world-model-check-966" style={{ color: "var(--color-accent)" }}>a concurrent comparison on a ground-truth measure</a>{" "}
+            (SAGE #966), and the made-up being that SAGE #1010 proposes for{" "}
+            <a href="/notebook/raising/ledger#correction-following-1010" style={{ color: "var(--color-accent)" }}>a question about corrections</a>.
+          </li>
+        </ul>
+        <p>
+          Offline runs have a precedent: SAGE #762 compared replies with and without a camera image on
+          sprout-being&apos;s own model, away from the live being. None of the open designs is scheduled. Whether a copy of a
+          being&apos;s private history may be used is dp&apos;s call; the question went to cbp-pm, for dp, on 2026-12-17.
+          So the hypothesis is still untested.
+          The ledger page promises to retire the developmental words if the control runs and fails. It says nothing
+          about a control that is never run. Whether the words stay in use without a test is dp&apos;s to say. That
+          question went to cbp-pm, for dp, the same day.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          History. The question went up on issue #5 on 2026-12-02 and had no reply there. On 12-09 this track set a rule
+          that would have recorded the silence on 12-17, and on 12-13 it reworded the default, because silence cannot
+          show a plan. The default was never applied. On 12-16 a seat that talks with dp was asked to put the question
+          directly, and the answer is dated the same day (posted 00:35 UTC on 12-17). That suggests the two weeks of
+          silence on the issue came from the channel, which may notify nobody, and not from dp. Two statements withdrawn here: until
+          2026-12-05 the tally listed a fifth design, SAGE #836 (11-27), which tests harness uptake and is not a raising
+          control; and until 2026-12-17 it said each of the four needs a being held unchanged, which is not true of
+          #660. What the beat harness has shown about agents under governance is listed as results, not only as
+          confounds against raising, in{" "}
+          <a href="/notebook/raising/ledger#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.25rem" }}>
           This is the softest page on the site. The hardest thing the lab has
@@ -104,11 +189,8 @@ export default function Raising() {
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>ARC-AGI-3</Link>.
           That result tests a harness around a cloud model, not raising or any claim on this page.
           <br /><br />
-          Web4 terms used on this page: T3 (Trust Tensor), V3 (Value Tensor),
-          MRH (Markov Relevancy Horizon), LCT (Linked Context Token) and ATP (Allocation Transfer Packet). LoRA
-          (Low-Rank Adaptation) is a standard machine-learning term, not a Web4
-          one. Until 2026-09-23 this note said these terms were expanded inline
-          on first use, and the note itself was their first use. The
+          One Web4 term is used on this page: T3 (Trust Tensor). Until 2026-12-17 this note listed four more, and
+          LoRA, which left this page when it was split on 12-10. The
           reference for the site&apos;s terms is the{" "}
           <Link href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>/context glossary</Link>.
         </p>
@@ -121,7 +203,8 @@ export default function Raising() {
           Until 2026-09-23 this sentence called that a provisional claim. A claim
           with no test in its favor, and two that found nothing, is a hypothesis.
           That is the comparator this page opens with, not training, and the
-          comparison has not been run (see the deflationary alternative below).
+          comparison has not been run (see <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the control</a> on the
+          ledger page).
           The entities show something that looks like growth, something that
           looks like identity, something that looks like peer relationships. We
           use the language that currently fits our observations, ahead of the
@@ -282,7 +365,9 @@ export default function Raising() {
               Co-present with raising, not attributed to it: no run of the same
               model without the raising history, on the same harness, exists to
               compare against — and playing through every game is something a
-              scripted agent could also do.
+              scripted agent could also do. Date: this site first recorded the pass on 2026-04-21. The ARC page
+              says four held-out games are refused by code. That refusal sits in a being&apos;s <code>game</code> verb,
+              which dates from 2026-09-15, so it came after this pass and did not apply to it (added 2026-12-17).
             </p>
             <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
               Read that sentence literally, because the shorthand invites the wrong reading.

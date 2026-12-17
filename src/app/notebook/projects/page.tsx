@@ -78,6 +78,15 @@ export default function Projects() {
           install.
         </p>
         <h3 id="quick-start" style={{ fontSize: "0.95rem", margin: "1rem 0 0.4rem" }}>Quick start</h3>
+        <p id="hestia-before-install" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+          Before you go past <code>--version</code> with Hestia, read two sections of its README:{" "}
+          <a href="https://github.com/dp-web4/hestia#before-you-install-what-the-gate-does-not-protect-against" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>what the gate does not protect against</a>{" "}
+          (callers are not authenticated yet, #824; programs under one OS account can act as each other, #954; it stops
+          accidents and not adversaries, #49), then{" "}
+          <a href="https://github.com/dp-web4/hestia#installing-the-daemon" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Installing the daemon</a>.
+          This page has no tested way to show you Hestia refusing a tool call. This site&apos;s tracks have not followed the install
+          past <code>--version</code>.
+        </p>
         <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Ordered by how finished each thing is: Web4's published packages and the Hestia release
 # first, then SAGE (a research stack), then ACT (Agentic Context Tool; stalled). Until 2026-12-04 SAGE came first,
 # against the paragraph above this block.
@@ -153,7 +162,8 @@ curl -L https://github.com/dp-web4/hestia/releases/download/v0.4.0/hestia-v0.4.0
 # installs the Claude Code gate: it edits ~/.claude/settings.json and grants the agent one
 # directory, HESTIA_WORKSPACE, which you must set. The gate also needs bash 4+ and Python's
 # cryptography package; if one is missing it says so and skips the gate. HESTIA_SKIP_HOOK=1
-# skips it on purpose. Don't run it from inside a Claude Code session. Read the section first.
+# skips it on purpose. Don't run it from inside a Claude Code session. Read the section first
+# (both README sections are linked above this block).
 # Source has moved on since the tag: 30 commits on main after v0.4.0 (GitHub compare,
 # 2026-12-12), so what runs on the fleet may still be newer than the release. That is a count
 # of commits, not a check of any machine's installed version. Which Web4 commit a release

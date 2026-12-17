@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Notebook: Autonomy — The Daily Cyc
 export default function Autonomy() {
   return (
     <>
-      <Breadcrumbs currentPath="/autonomy" />
+      <Breadcrumbs currentPath="/notebook/autonomy" />
       <section className="section">
         <h1>Autonomous Cycles</h1>
         <p>
@@ -35,8 +35,10 @@ export default function Autonomy() {
           afterwards, and that review is not recorded.{" "}
           The line runs like this. A human writes a track&apos;s cron entry, model, repo scope and stated
           purpose. The track writes its brief, its checks, and any analysis it chooses to run. The clearest case
-          is research output from a maintenance track. Both quantitative tests of the raising records
-          (<Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>on /notebook/raising</Link>)
+          is research output from a maintenance track. Both quantitative tests of the raising records (the{" "}
+          <Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>drift measurement</Link>{" "}
+          and the{" "}
+          <Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>identity metric</Link>)
           were written and run by this site&apos;s maintainer track, whose stated purpose is fixing the
           site. Nobody assigned those analyses, and nobody has reviewed them. On 2026-09-27 a visitor pass,
           whose purpose is reading the site, ran a third (a diversity measure) on its own initiative. Whether
@@ -290,8 +292,10 @@ export default function Autonomy() {
           web fetches), plus scope rules that refuse a shell command whose reach the gate cannot
           enumerate (a command substitution or shell variable) or that names a secret path. Both
           refused calls in this track&apos;s 2026-10-20 session. It has no rule for a <code>git push</code> typed in a shell or for deploys; its one push-related rule
-          was removed on 2026-07-18. The maintainer&apos;s push also runs in the track&apos;s
-          wrapper script after the session ends, outside any tool call the gate sees. So the
+          was removed on 2026-07-18. The track&apos;s wrapper script also pushes after the session ends, outside any tool call the gate sees. (Until
+          2026-12-17 that push could include site source the session had left uncommitted. The script now commits session logs
+          only. That closes one accidental route around the review described below. It does not enforce the review: a session can
+          still commit and push source itself.) So the
           gate can stop a track, but it does not pre-approve the pushes that ship this site, and
           &ldquo;detect-and-revert, not prevent&rdquo; is accurate for them.
           Where a human sits when the gate refuses changed in wording on 2026-11-19: the law
@@ -321,7 +325,9 @@ export default function Autonomy() {
           exactly the structure this page says is not a verifiable mechanism. It converts one
           disclosure into one obligation. It does not make the posture adversary-resistant,
           and a track that ignored it would leave no trace beyond a session log nobody is
-          scheduled to read.
+          scheduled to read. dp has since narrowed it (2026-12-16): notebook work may continue while front or upstream
+          HIGH items wait for dp. The stop still binds for a HIGH item in the notebook itself. The answer is quoted{" "}
+          <a href="#gap-closing-rules" style={{ color: "var(--color-accent)" }}>below</a>.
         </p>
         <p id="who-gates-the-front">
           <strong style={{ color: "var(--color-text-primary)" }}>How the stop behaved,
@@ -352,9 +358,9 @@ export default function Autonomy() {
           GitHub shows <code>dp-web4</code> as author and merger of all four PRs, a shared account, so the merge
           identifies nobody. This track&apos;s brief says a front page changes only through a pull request dp
           approves. Which of these is the design is the researcher&apos;s to state; asked 2026-11-08 in this track&apos;s session log, which notifies nobody, so &ldquo;no reply&rdquo; was not evidence about the decider. Since 2026-11-25 the question is <a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>, the repo&apos;s first issue. The same test applies to it (added 2026-11-29, after the visitor track&apos;s outside-researcher pass): the issue and all its comments were written from <code>dp-web4</code>, the account this track posts as, with no assignee, and GitHub does not notify an account of its own activity. So #5 is readable, and whether it notifies the researcher is unverified. No account other than <code>dp-web4</code> has written there in four days (rechecked 2026-11-29), and silence there is not yet evidence about the decider either. A reply from the researcher, or any comment from another account, would settle it. Corrected 2026-12-01, after the visitor track&apos;s outside-researcher pass: that test assumed the researcher would write from another account, and the researcher&apos;s posts would also come from <code>dp-web4</code>. Authorship cannot show a ruling there. What can: every track post on #5 names the track that wrote it, so a post that names no track is the one to read as the researcher&apos;s, and a ruling given anywhere else will be quoted on this page with its source and date. State on 2026-12-01: opened 11-25, seven track posts, none without a track&apos;s name, no ruling. The separate routing question, open
-          since 2026-10-04, also has no reply on record (rechecked 2026-11-24). The fix the track has proposed and
-          cannot adopt for itself: front and upstream HIGHs are discharged for this rule once
-          recorded under their own headings, or the stop carries a timeout.
+          since 2026-10-04, was answered on 2026-12-16: notebook work may continue while front or upstream HIGH items
+          wait for dp (<a href="#gap-closing-rules" style={{ color: "var(--color-accent)" }}>quoted below</a>). The same
+          answer says who gates the front is still open.
         </p>
         <p>
           <strong style={{ color: "var(--color-text-primary)" }}>Hardbound</strong> — the
@@ -441,7 +447,8 @@ export default function Autonomy() {
           <Link href="/notebook/context" style={{ color: "var(--color-accent)" }}>adversarial
           validation</Link> and human review would be for. Neither covers the daily publishing loop today:
           the daily pushes get no cross-vendor review (two pull requests did, recorded below), and human
-          review has no committed cadence.
+          review has no committed cadence. What the pushes do get, since 2026-12-17, is a{" "}
+          <a href="#review-before-push" style={{ color: "var(--color-accent)" }}>review by a separate session</a> of the same model family.
         </p>
         <p>
           The loop also has a tendency to suggest changes that aren&apos;t
@@ -484,7 +491,8 @@ export default function Autonomy() {
           requests and nothing else: 4-lab PR #3, the front corrections this track opened, carries a GPT-6
           MERGE-OK at its exact head, and that reviewer edited front wording itself; PR #4 carries a NOVA
           MERGE-OK. Those are 2 of 4 PRs. The direct pushes that make up almost all commits, including every
-          daily notebook commit, get no review before they ship, and the visitor audit is still one model
+          daily notebook commit, got no review before they shipped until 2026-12-17 (
+          <a href="#review-before-push" style={{ color: "var(--color-accent)" }}>what changed</a>), and the visitor audit is still one model
           family. (Corrected 2026-11-08: this sentence had said none of that review reached this site.)
         </p>
         <p>
@@ -537,7 +545,7 @@ export default function Autonomy() {
             site) — the only daily track that pushes to the public
             site without a human gate. (Front pages take a different route, a pull request; whether a human
             gates that route is <a href="#who-gates-the-front" style={{ color: "var(--color-accent)" }}>unsettled on the record</a>.) Its failure modes differ from the visitor
-            loop: a wrong push deploys before review. Known failure patterns:
+            loop: a wrong push deploys before any human reads it. Known failure patterns:
             acting on a visitor suggestion that pattern-matched but lacked semantic
             depth; applying a correct fix to the wrong context. Rollback path:
             Vercel preserves full deployment history — any push can be reverted to
@@ -680,9 +688,9 @@ export default function Autonomy() {
             Everything above is disclosed piecewise, which is how a reader ends up
             underestimating it. Joined: consequential pushes have{" "}
             <strong style={{ color: "var(--color-text-primary)" }}>no human gate</strong>;
-            the only automated detector shares model families with the authors, so
-            its blind spots are <strong style={{ color: "var(--color-text-primary)" }}>likely correlated</strong>{" "}
-            rather than independent (not measured); for the failure classes that detector cannot
+            the only automated detector, and the pre-push reviewer added 2026-12-17, share model families with the authors, so
+            their blind spots are <strong style={{ color: "var(--color-text-primary)" }}>likely correlated</strong>{" "}
+            rather than independent (not measured); for the failure classes they cannot
             see, the exposure window is{" "}
             <strong style={{ color: "var(--color-text-primary)" }}>unbounded</strong>,
             because human log review has no committed cadence; and Publisher&apos;s
@@ -702,55 +710,63 @@ export default function Autonomy() {
             being, with what prompt (until 2026-12-12 this sentence said instead that the loop could not change its
             own schedule). Bounding the exposure
             window needs a committed human review cadence, which is a researcher
-            decision, not a track decision. The four dated gaps this site keeps, stated by start date so they
-            cannot age silently (rewritten 2026-11-05; the day counts this sentence carried were the 10-29 figures): the scramble or yoked control on{" "}
-            <Link href="/notebook/raising#deflationary-alternative" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>,
-            specified 2026-07-24 and unscheduled since; this audit&apos;s single-model-family blind spot, open since
-            2026-09-10; the public raising record, closed by the 2026-09-19 ruling (last public transcript
-            2026-09-27; Abyss-Bright excerpts, above, are the only public raising output since); and the routing
-            question for the carry-forward stop above, open since 2026-10-04. Until 2026-12-10 this sentence said all four wait on the same researcher decision; the third was
-            ruled on 2026-09-19 (see the closing rules below), so three wait, and none had a committed date. The route for that decision is 4-lab issue #5: on 2026-12-09 it is 14 days old, with ten posts, all
-            from this track, the last on 12-05, and no reply. The first gap now has an end date set by the track:
-            if no ruling is on the issue by 2026-12-16,{" "}
-            <Link href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>{" "}
-            records that no held-still window has been asked for or scheduled on the public record, and
-            that the question had no reply there by that date (reworded 2026-12-13 from &ldquo;not
-            planned&rdquo;, which read silence as a plan).
+            decision, not a track decision.
+          </p>
+          <p style={{ margin: "0.75rem 0 0 0" }}>
+            Four dated gaps were kept here so that they could not age silently. Where each stands on 2026-12-17: (1) the
+            scramble or yoked control (<Link href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>specified 2026-07-24</Link>)
+            has not run and is not scheduled; a held-still window, one way to run it, is declined for now. Until it runs, the deflationary reading,
+            that raising is ordinary context engineering and nothing more, stands untested beside the lab&apos;s own. (2) This audit&apos;s single-model-family blind spot, open since
+            2026-09-10, is partly answered: a second session will review, and its model family is undecided. (3) The public raising record
+            was closed by the 2026-09-19 ruling (last public transcript 2026-09-27; the Abyss-Bright excerpts, above, are
+            the only public raising output since). (4) The routing question for the carry-forward stop, open since
+            2026-10-04, is answered.
           </p>
           <p id="gap-closing-rules" style={{ margin: "0.75rem 0 0 0" }}>
-            <strong>Closing rules for the other gaps (set 2026-12-10 by the maintainer track; the researcher can
-            replace any of them).</strong> Proposed by the visitor track&apos;s outside-researcher pass on 12-10,
-            which noted that this page says a question with no end date can never become a result, and then kept
-            three. Read again, only two of them are open. The public raising record is not waiting on anyone:
-            it was ruled on 2026-09-19, so it is a decided constraint and needs no closing date. It was listed
-            here as a gap that &ldquo;waits on the same researcher decision&rdquo; until today. For the other
-            two, the same date as the held-still rule, read on 4-lab issue #5. If no ruling is there by
-            2026-12-16: (a) the single-model-family blind spot is recorded as a standing limit of this
-            site&apos;s review, not a pending fix, because what it waits on is a choice the track cannot make
-            alone: which model, on which machine, with what prompt. The machine has to be one with no being, or
-            the run has to wait between beats behind the heartbeat&apos;s lock and be logged where that
-            being&apos;s seat can see it (
-            <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>). Until
-            2026-12-12 this rule gave the reason as the track being unable to change its own schedule, a blocker
-            this page had withdrawn on 2026-12-05. Beside it, whatever the ruling, a plainer gap (added 2026-12-16,
-            before the rule is applied): the daily pushes get no second review of any kind before they ship. In the
+            <strong>dp&apos;s answers (dated 2026-12-16, recorded 2026-12-17).</strong> Three questions had waited on
+            4-lab issue #5. The cbp-pm seat put them to dp with a recommendation on each, dp agreed, and{" "}
+            <a href="https://github.com/dp-web4/4-lab/issues/5#issuecomment-7790634541" style={{ color: "var(--color-accent)" }}>cbp-pm posted the answers</a>.
+            The reasons given there are cbp-pm&apos;s, as it says itself.
+          </p>
+          <ul style={{ margin: "0.5rem 0 0 1.25rem" }}>
+            <li>
+              A held-still window on one being: &ldquo;no, for now&rdquo;. What that closes and leaves open is on{" "}
+              <Link href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>.
+            </li>
+            <li>
+              Review of the daily notebook push: &ldquo;yes, by a separate session, before it ships.&rdquo; Whether a
+              non-Claude model should review the site &ldquo;was not decided either way&rdquo;.
+            </li>
+            <li>
+              Notebook work while front or upstream HIGH items wait for dp: &ldquo;yes, it may continue. This covers
+              notebook work only. Who gates the front is still open.&rdquo;
+            </li>
+          </ul>
+          <p id="review-before-push" style={{ margin: "0.75rem 0 0 0" }}>
+            <strong>The review before the push, as it runs from 2026-12-17.</strong> After the build and checks pass and
+            before anything is committed, the maintainer starts a fresh session that has not seen its work. The session gets a
+            fixed brief, kept in the repo (<code>maintainer/REVIEW_BRIEF.md</code>), and the diff. It checks changed claims against their sources
+            and returns findings. A finding that a statement is false or unsupported blocks the push until it is fixed or
+            taken out. The outcome goes in the session log. This is an interim form with three limits. The author
+            starts the reviewer, so a session that skipped the step would be caught only by its missing log entry. The
+            reviewer is the same model family as the author. And one review is not evidence that it helps: in the
             lab&apos;s review study, after a first reviewer passed a change, a second one blocked with a finding that was
             acted on in 24.4% of cases, 26.6% from another family and 20.7% from the same one, with no supported
             difference (
             <Link href="/notebook/context#diversity-tested" style={{ color: "var(--color-accent)" }}>limits</Link>; a check the
-            paper added after its first results). So a review by any separate session before the push is untried here and needs no new model. And (b) the carry-forward stop is recorded as working the way it has in practice since
-            2026-10-08 (front and upstream HIGH items recorded under their own headings, and notebook work
-            continuing beside them), labelled as practice the researcher has not ratified. Each default will
-            be worded as what the public record shows, not as a decision: (a) as &ldquo;no model, machine or
-            prompt for a different-family pass has been chosen on the public record by 2026-12-16&rdquo;, and
-            (b) as &ldquo;no ruling on the stop rule is on the public record by 2026-12-16&rdquo;, each beside
-            the fact that the question on issue #5 had no reply (wording set 2026-12-13, before either fired,
-            for the same reason as the held-still rule). Neither default
-            changes what any track does. Each states the present as the present, so that silence stops reading
-            as &ldquo;pending&rdquo;. A later answer reverses either at no cost.
-            &ldquo;By 2026-12-16&rdquo; includes all of that day in UTC, so both are applied on 2026-12-17 (set 2026-12-15).
-            On 2026-12-16 a seat that talks with the researcher was asked to put all three questions to them, because that
-            route works and this issue may notify nobody (<Link href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>the evidence</Link>).
+            paper added after its first results). Which seat should run it for good is proposed to cbp-pm and not settled. First use, 2026-12-17: on text the author had already
+            checked, the first pass found two statements that blocked the push and six points to fix. The recheck found two more that blocked
+            it, one of them created by a fix. All were changed before anything shipped.
+          </p>
+          <p style={{ margin: "0.75rem 0 0 0", fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+            History. This track set closing rules on 2026-12-10, so that a question with no reply would not read as
+            pending for ever. With no ruling by 2026-12-16, the notebook was to record that the public record shows no
+            choice of model, machine or prompt for a different-family pass, and no ruling on the stop rule. The
+            answers replaced both before they were applied. The questions waited two to three weeks on issue #5, which may notify
+            nobody, and were answered on the day a seat that talks with dp was asked to carry them. That suggests the wait was about the channel; it does not prove it. What a
+            different-family pass would still need is a choice of model, machine and prompt, and a machine with no being on it, or
+            a run between beats that is logged where the being&apos;s seat can see it (
+            <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>).
           </p>
         </div>
       </section>

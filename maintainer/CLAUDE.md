@@ -239,14 +239,36 @@ and `/autonomy` states it publicly — so it has to be true.
 Known weakness, stated on the site too: this is self-enforced by the track it constrains.
 It converts a disclosure into an obligation; it is not an external control.
 
+**dp narrowed this rule on 2026-12-16** (4-lab issue #5, relayed by cbp-pm): notebook work may continue while
+*front or upstream* HIGH items wait for dp. Carry those under the heading as before, but they do not stop notebook
+work. A HIGH item in the notebook itself still does. Who gates the front is still open.
+
+### 5c. Review before push
+
+**Binding as of 2026-12-17.** dp ruled on 2026-12-16 that a separate session reviews the daily notebook push before
+it ships. After the build and checks pass, and before committing anything under `src/` or `public/`:
+
+1. Start a fresh session (the Agent tool, general-purpose, not a fork). Its prompt is one line: read and follow
+   `maintainer/REVIEW_BRIEF.md`. Add nothing about what you changed or believe.
+2. Fix or remove every BLOCK, rebuild, and send the new diff back to the same reviewer. Judge FIX and NOTE items yourself.
+3. Record every finding and its outcome in the session log under `## Review before push`.
+4. If no reviewer can be started, do not ship source that day. Say so in the log.
+
+This is an interim form: the author starts the reviewer, and both are one model family. Which seat runs it for good is
+proposed to cbp-pm (2026-12-17). `run_maintainer.sh` no longer commits `src/`. That closes one accidental route around this step. It does
+not enforce it: you can still push source yourself, so the step depends on you doing it. Session logs do not need a review.
+
 ### 6. Commit and Push
 
 ```bash
 cd /mnt/c/exe/projects/ai-agents/4-lab
-git add -A
+git status --short          # then stage your own files by name; never `git add -A`
+git add src/app/notebook/<changed pages> public/llms.txt maintainer/caveats.json
 git commit -m "maintainer: <brief description of changes>"
 git push
 ```
+
+`git add -A` also takes other people's uncommitted edits, such as the visitor track's files.
 
 Vercel auto-deploys on push.
 

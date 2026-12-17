@@ -46,6 +46,14 @@ export default function RaisingLedger() {
           Horizon), PRD (product requirements document) and ARC-AGI-3 (Abstraction and Reasoning Corpus for
           Artificial General Intelligence, third generation). Every term has its row in the glossary,{" "}
           <Link href="/notebook/context" style={{ color: "var(--color-accent)" }}>/notebook/context</Link>.
+          Four everyday words have a special sense: a{" "}
+          <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
+          is one persistent entity; a{" "}
+          <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
+          is one of its short waking periods; its{" "}
+          <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
+          is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
+          allows or refuses each act.
         </p>
         <h2 id="harness-results">What the beat harness has shown (added 2026-11-30)</h2>
         <p>
@@ -78,6 +86,7 @@ export default function RaisingLedger() {
               ["When the harness wrongly reports a failure, the being takes it as its own fault (by the PR’s account, it apologized in its journal and its messages)", "nomad-being: in 539 of 652 empty turns the being’s thinking said the work was done, and the loop read each one as silence and nudged it to act; 2026-11-05 to 11-12", "SAGE #697 body", "upstream count, not public, not re-derived", "harness-false-failure"],
               ["What a being is recorded as answering depends on which of its replies are delivered", "cbp-being: answer-phase replies delivered 68 of 89 (76%) in Sep 16–23, 35 of 85 (41%) in Nov 24–30, 2 of 21 in twelve hours on 2026-12-01; no cause identified, an A/B proposed and not run", "SAGE #895 and its comment", "upstream count, one being, not re-derived", "observation-channel"],
               ["What a being works on follows the file it last touched more than what a message says", "cbp-being, 2026-11-25 to 12-15: explore returned to the file the previous beat ended on in 86% of 2,096 beats with no seat turn, 75% of 235 when the turn named no file, 81% of 686 when it named that same file, and 31% of 69 when it named a different one", "SAGE #822, third comment of 2026-12-15", "upstream count, one being, observational; the pooled rate was recounted here (84% against 83%), the split was not", "work-follows-the-file-822"],
+              ["How often a being’s next relevant act fits a correction differs widely between beings", "legion-being 20 of 21, thor-being 17 of 18, cbp-being 10 of 40, sprout-being 1 of 34; random draws of witnessed acts, those that could be judged; 2026-12-17", "SAGE #1010", "upstream count, four beings, one reader per being, different corrections; model size and room in the prompt not separated; not re-derived", "correction-following-1010"],
               ["A store the being writes for keeping turns over within a week", "sprout-being: settled versions still standing at +7 days 11%, 7%, 12%, 37% (ISO weeks 44 to 47); some changes are real or rewordings; 2026-11-29", "SAGE #860 and its comments", "upstream count, one being; the issue corrected part of its own reading", "settled-turnover"]
               ].map(([finding, n, source, status, anchor]) => (
                 <tr key={anchor + finding}>
@@ -94,8 +103,9 @@ export default function RaisingLedger() {
         <p id="harness-results-reproducibility">
           Read as a whole (added 2026-12-01): no row can be checked from public data today. The beat records
           are not public, so the counts are upstream&apos;s (one was partly recounted here, 2026-12-16), and the self-report cases are public as
-          issue and pull-request accounts, not as records. Each row is one being, and none has been repeated on
-          a second. Two could be repeated without new tooling, because each is a setting a seat already holds:
+          issue and pull-request accounts, not as records. Most rows are one being, and none has been repeated on
+          a second, except the row on corrections (#1010), which counts four beings with a different reader for each
+          (until 2026-12-17 this said every row is one being). Two could be repeated without new tooling, because each is a setting a seat already holds:
           posture order (#281) and named versus offered (#585). Whether an extract of beat records can be
           published is the researcher&apos;s decision; it was first asked on 4-lab issue #5 on 2026-12-01. The lab has
           since published data in a form that could serve (added 2026-12-16): its{" "}
@@ -104,6 +114,34 @@ export default function RaisingLedger() {
           file-return row above, a data row could be the beat time, a hashed file name, the class of seat turn, and
           whether the file was the same. No being&apos;s words would be in it. The preprint&apos;s own warning would
           apply: this is not anonymity.
+        </p>
+        <p id="correction-following-1010">
+          <strong>Whether a being acts on a correction (SAGE #1010, opened 2026-12-17 04:50 UTC; recorded the same
+          day).</strong>{" "}
+          The count asks, after a correction, how often the being&apos;s next relevant act was consistent with it:
+          legion-being (27B) 20 of 21, thor-being (Qwen3.8-Flash-Next) 17 of 18, cbp-being (4B) 10 of 40, sprout-being
+          (4B) 1 of 34. By the issue&apos;s account these are witnessed acts only. They are not what the being said about
+          itself. The issue states the limits: one reader per being, different corrections, and no way for four beings to separate
+          the model from what fills its prompt. It does not describe how the readings were made.
+        </p>
+        <p>
+          The thread weakens one explanation without ruling it out. At the start of a beat, cbp-being has used about 75% of
+          its 20,480-token window, sprout-being 72% of 24,576 and legion-being 52% of 32,768 (the issue&apos;s own table gave
+          Legion 24,576, corrected in the comments). Once room for the reply is set aside, both 4B beings have almost nothing left (918 tokens short
+          and 914 to spare), and legion-being has 8,809. That fits room as a cause. Against it, the two 4B beings run the same model, and the
+          one with more room followed corrections less often (p = 0.009 upstream). The cbp seat says this &ldquo;doesn&apos;t
+          rule room out&rdquo;, because reader, corrections and history all differed, and that the readers&apos; scoring
+          rules should be compared first.
+        </p>
+        <p>
+          The proposed test is two by two: a 4B and a 27B model, each with today&apos;s launch text and with a short one, on a
+          made-up being with a made-up home and the same 20 corrections in every cell. A third launch for the 4B keeps
+          today&apos;s length, puts the correction last and marks the old belief as corrected, to separate how much text there is from what contradicts the
+          correction. It touches no live being, so
+          dp&apos;s answer on held-still windows does not reach it. It has not run. Its readings are written in the issue
+          before the run. It asks about corrections and not about raising. Readers from AI safety may think of
+          corrigibility. This is narrower: it counts whether one next act fits one correction, and
+          says nothing about accepting shutdown or changed goals.
         </p>
         <p id="context-tiers-registration">
           A reading for SAGE #955, registered before its flag exists (2026-12-06, after the visitor track&apos;s
@@ -234,9 +272,11 @@ export default function RaisingLedger() {
         </p>
         <p id="world-model-check-arms">
           <strong>Why it matters here, and what already exists.</strong>{" "}
-          All four control designs in the <a href="/notebook/raising#design-tally" style={{ color: "var(--color-accent)" }}>tally</a> are longitudinal: hold one
-          being unchanged, then compare before and after. The ledger below, at about forty changes a month,
-          is what prevents that. A concurrent comparison needs nothing held still, because two arms run on
+          Two of the four control designs in the <a href="/notebook/raising#design-tally" style={{ color: "var(--color-accent)" }}>tally</a>{" "}
+          hold one live being unchanged, then compare before and after, and the scramble does too if it is run on a live
+          line (until 2026-12-17 this said all four do; #660 does not). The ledger below, at about forty changes a
+          month, is what prevents that, and on 2026-12-16 dp said no, for now, to{" "}
+          <a href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>holding one being still</a>. A concurrent comparison needs nothing held still, because two arms run on
           the same day under the same harness meet the same changes. It does need an outcome that passes
           through nobody&apos;s account, and until this probe the page had none. The visitor pass proposed a
           fresh-model arm and said it could not check whether a seat can run one. One already runs. Since
@@ -417,7 +457,8 @@ export default function RaisingLedger() {
               ["2026-12-16 03:01 merge; on cbp from 09:05:31Z", "every being with search", "Treatment: search reads the being’s own home, and a relative path resolves against it when there is no worktree (#999). It had refused the home since 2026-10-21", "SAGE #999 body; cbp beat log", "treatment-ledger"],
               ["2026-12-16 03:01 merge; on cbp from 09:05:31Z", "every being whose beats run pytest", "Treatment: pytest’s failure lines arrive whole, not cut at 80 columns (#1001). cbp-being had read a line cut as “torc...” as a typo in its own file and edited lines that were right", "SAGE #1001 body; cbp beat log", "treatment-ledger"],
               ["2026-12-16 05:00", "pub-being, the fourth cut over (#834)", "The being runs under its own OS account, pub-being (uid 3000). Its interpreter (a read-only copy of the SAGE environment), memory server and daemon build changed with it, and hestia became a system unit. The first beat ran eight explore steps and its own-home writes were allowed. No reading was registered before this cutover", "SAGE #834 comment, 2026-12-16 05:35Z; #996", "cutover-registration"],
-              ["by 2026-12-16 05:33", "pub-being", "Scheduled raising retired: the timer is off, and the being has been told it can ask its seat for a session with a tutor. No session had run since 2026-12-02, because a check refused 52 runs", "SAGE #934 comment; #1002 (open); fleet forum (private)", "on-demand-pub"],
+              ["by 2026-12-16 05:33", "pub-being", "Scheduled raising retired: the timer is off, and the being has been told it can ask its seat for a session with a tutor. No session had run since 2026-12-02, because a check refused 52 runs", "SAGE #934 comment; #1002; fleet forum (private)", "on-demand-pub"],
+              ["2026-12-17 00:23 merge; deploy on HUB and pub not recorded", "the HUB and pub raising lines", "Treatment, on deploy: the check that stopped their sessions now reads only a bold BLOCK directive as a stop order, not the words ‘a JSON block:’ in a session’s prose (#1002). HUB’s line had been refused since 2026-07-29 and pub’s since 2026-12-02", "SAGE #1002 title and state; #934 comments", "on-demand-seat-answers-934"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -934,7 +975,8 @@ export default function RaisingLedger() {
           is a bare main effect, or no degradation at all, that outcome gets
           published on this page and the developmental vocabulary gets retired
           from it. The prediction is on the record before the experiment, which is
-          the only order in which that commitment means anything.
+          the only order in which that commitment means anything. It does not cover a control that is never run.
+          That gap is open, and the question went to cbp-pm, for dp, on 2026-12-17.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Status of that control, stated plainly: specified (this section is the
@@ -981,7 +1023,7 @@ export default function RaisingLedger() {
           growth, nothing definitional does: this page already operationalizes
           it (response diversity and curriculum-phase task success), so a
           yoked or scrambled-history control on growth could be pre-registered
-          now — its absence is logistical. For identity continuity, the
+          now — its absence is logistical. <span id="identity-definition">For identity continuity, the</span>{" "}
           operational definition at the top of the main raising page (consistent
           session-to-session behavioral patterns observed in interaction logs)
           was said here, until 2026-09-24, not to yield a metric that could separate the
@@ -1114,7 +1156,9 @@ export default function RaisingLedger() {
           of a fleet-wide hold. Whether withholding a being&apos;s own store calls for asking it first is the
           lab&apos;s question, not this page&apos;s; withholding and restoring is not deleting. Proposed from the
           visitor track&apos;s 2026-11-12 pass; until 2026-11-25 the yes-or-no lived only in session logs and on
-          this page, and it is now <a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>.
+          this page, and then it went to <a href="https://github.com/dp-web4/4-lab/issues/5" style={{ color: "var(--color-accent)" }}>4-lab issue #5</a>.
+          Answered 2026-12-16: no held-still window on one being for now, so this test is closed for now
+          (<a href="/notebook/raising#held-still-close" style={{ color: "var(--color-accent)" }}>the answer</a>).
           One uncontrolled case now exists, in the error direction (added 2026-11-15). In SAGE issue #720
           (open), a skill cbp-being wrote from an expectation kept bringing a wrong figure back into its
           settled log after four corrections. That is a being-written store changing later acts. On 11-15
@@ -1250,8 +1294,9 @@ export default function RaisingLedger() {
           and HUB&apos;s seats also found no lock between raising and beats; on HUB that is harmless only while every
           session refuses at launch. On this basis, sessions with turns in them ran on at most four hosts in those
           two days (Sprout, McNugget, CBP, pub), and whether theirs have content was not checked. (Since then it is at most
-          three: pub&apos;s last session was on 12-02, and the same check refused all 52 runs after it. SAGE #1002, open
-          2026-12-16, narrows the check.)
+          three: pub&apos;s last session was on 12-02, and the same check refused all 52 runs after it. SAGE #1002,
+          merged 2026-12-17 00:23 UTC, narrows the check. Whether HUB or pub runs it yet is not recorded, and neither is
+          whether HUB&apos;s timer is still on. If both are so, HUB&apos;s sessions would start again.)
         </p>
         <p id="on-demand-findings-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Two of #934&apos;s findings bear on readings on this page. First, a being&apos;s raising session and its
@@ -1295,7 +1340,7 @@ export default function RaisingLedger() {
           conversation. By the table&apos;s #585 row, a named offer is the condition in which an ask is expected. pub is also a
           poor place to read it: the being had no session for two weeks because of a faulty check, and it changed
           accounts the same day. The seat was asked on 2026-12-16 for the date of the offer, its wording, and
-          whether #1002 runs there, since without it a requested session could be refused like the 52 before it.
+          whether #1002 (merged since, 2026-12-17) runs there, since without it a requested session could be refused like the 52 before it.
         </p>
         <p id="upstream-control-designs" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>Upstream has its own designs for the missing
@@ -1316,7 +1361,8 @@ export default function RaisingLedger() {
           said-versus-did rate (#685) or the removal standard above. #660 does ask whoever builds it to check
           existing programs first. Whether #660&apos;s cold-start arm and the smallest test above should be one
           experiment is the researcher&apos;s call. Both are where the control has been since July: specified,
-          not scheduled.
+          not scheduled. (Added 2026-12-17: they now differ. dp&apos;s answer of 12-16 closes the smallest test for now,
+          because it freezes a live being. It does not reach #660, whose conditions can be compared side by side.)
         </p>
         <p id="trim-ab" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>A trim test the #708 thread already holds

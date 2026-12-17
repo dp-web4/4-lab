@@ -89,7 +89,7 @@ Follow the workflow in CLAUDE.md:
 2. Search all source files for the drifted terms — there may be instances the visitor missed.
 3. Review remaining friction items and implement HIGH severity fixes.
 4. Test: cd .. && npm run build && bash maintainer/check-caveats.sh (both must pass; the second checks protected caveats, withdrawn readings AND damaged rendered text against the fresh build)
-5. Commit and push, then confirm the deploy: gh api repos/dp-web4/4-lab/commits/<sha>/status --jq .state must reach success.
+5. Have a separate session review the diff before you commit (CLAUDE.md step 5c), and settle every BLOCK. Then commit and push, and confirm the deploy: gh api repos/dp-web4/4-lab/commits/<sha>/status --jq .state must reach success.
 6. Write your session log to logs/$DATE.md
 
 Terminology drift is your highest priority. Fix it before anything else.
@@ -99,9 +99,15 @@ echo "Maintainer session complete. Log: $LOG_FILE"
 
 # Commit and push results
 cd "$PROJECT_DIR"
-git add maintainer/logs/ maintainer/external-flagged.json src/ 2>/dev/null || true
-if ! git diff --cached --quiet 2>/dev/null; then
-    git commit -m "maintainer: session $DATE" 2>/dev/null || true
+# src/ is left out on purpose (2026-12-17): site source ships only after a separate session has reviewed it
+# (CLAUDE.md step 5c), and a push from here would go around that.
+git add maintainer/logs/ maintainer/external-flagged.json 2>/dev/null || true
+if ! git diff --quiet HEAD -- src public 2>/dev/null; then
+    echo "WARNING: uncommitted site source left in the tree; not shipped, because it may not have been reviewed" | tee -a "$LOG_FILE"
+fi
+# The commit names its paths too, so anything else a session left staged is not swept in.
+if ! git diff --cached --quiet -- maintainer/logs maintainer/external-flagged.json 2>/dev/null; then
+    git commit -m "maintainer: session $DATE" -- maintainer/logs maintainer/external-flagged.json 2>/dev/null || true
     if git push origin HEAD; then
         echo "pushed $(git rev-parse --short HEAD)"
     else

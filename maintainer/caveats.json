@@ -1843,6 +1843,78 @@
       "withdrawn": "2026-12-16",
       "pattern": "Evidence and limitations\\) but not measured",
       "why": "Measured once, crudely, 2026-09-24 (#identity-metric-attempt). Visitor P2 2026-12-16."
+    },
+    {
+      "id": "issue5-unanswered",
+      "withdrawn": "2026-12-17",
+      "pattern": "had no reply by 2026-12-16|the same researcher decision; the third was",
+      "why": "4-lab #5 was answered (dated 2026-12-16, posted 2026-12-17 00:35Z, relayed by cbp-pm). The closing-rule defaults were never applied."
+    },
+    {
+      "id": "four-designs-need-window",
+      "withdrawn": "2026-12-17",
+      "pattern": "Each needs one being held unchanged|All four control designs in the",
+      "why": "SAGE #660 compares conditions on matched tasks and needs no held-still being. Visitor P4 2026-12-17."
+    },
+    {
+      "id": "untestable-under-current-practice",
+      "withdrawn": "2026-12-17",
+      "pattern": "make it\\s+untestable under current practice",
+      "why": "Overlooked offline and concurrent tests. Visitor P4 2026-12-17."
+    },
+    {
+      "id": "designs-on-this-page",
+      "withdrawn": "2026-12-17",
+      "pattern": "raising control are on this page",
+      "why": "Since the 12-10 split the four designs are on the ledger page. Visitor P2 2026-12-17."
+    },
+    {
+      "id": "threat-by-construction",
+      "withdrawn": "2026-12-17",
+      "pattern": "Defended, by construction",
+      "why": "The defense needs authenticated callers; hestia #824 and #954 are open. Visitor P3 2026-12-17."
+    },
+    {
+      "id": "no-adversarial-testing",
+      "withdrawn": "2026-12-17",
+      "pattern": "No adversarial testing has been\\s+run",
+      "why": "The lab has measured some of it by its own probes and a cooperative trial: hestia #49 (22 denials on codex), #954 (probe as sprout-being), #1702 (five bypass routes). No independent adversary has tested it, and the pages should say that instead. Visitor P3 2026-12-17."
+    },
+    {
+      "id": "975-eight-in-ten",
+      "withdrawn": "2026-12-17",
+      "pattern": "120 of 141",
+      "why": "Subtracts counts that may use different definitions; the same #975 comment gives 10 of 25 on the loose one. Visitor P4 2026-12-17."
+    },
+    {
+      "id": "each-machine-runs-sage",
+      "withdrawn": "2026-12-17",
+      "pattern": "Each fleet machine runs at least one SAGE",
+      "why": "/notebook/fleet corrected this on 2026-12-14. Visitor P2 2026-12-17."
+    },
+    {
+      "id": "synthon-observed",
+      "withdrawn": "2026-12-17",
+      "pattern": "phenomenon observed across raising sessions",
+      "why": "Principles says the site records no fleet-level pattern beyond its parts. One simulation is the only result. Visitor P4 2026-12-17."
+    },
+    {
+      "id": "equation-all-repos",
+      "withdrawn": "2026-12-17",
+      "pattern": "restored across all repos",
+      "why": "Four repos carry the equation; three searched do not. Visitor P2 2026-12-17."
+    },
+    {
+      "id": "daily-push-no-review",
+      "withdrawn": "2026-12-17",
+      "pattern": "the daily pushes get no second review|daily notebook commit, get no review",
+      "why": "dp, 2026-12-16: a separate session reviews the push before it ships. In use from 2026-12-17."
+    },
+    {
+      "id": "eleven-cases-one-issue",
+      "withdrawn": "2026-12-17",
+      "pattern": "eleven cases arrived in one day",
+      "why": "Nine, from two issues (#132, #822). Visitor P2 2026-12-17."
     }
   ]
 }
