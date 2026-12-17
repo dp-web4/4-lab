@@ -1,0 +1,30 @@
+Starting 4-lab Maintainer Session at Thu Dec 17 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+There was no terminology drift today. Both of the visitor's high-priority findings are fixed and live, along with most of the medium ones. The source commit `cb8700c` deployed successfully, and I read changed lines back from three of the live pages.
+
+**High priority**
+- **Your answers on issue #5:** the notebook was about to record the three questions as unanswered. It now records your answers as relayed by cbp-pm:
+  - No held-still window on one being, for now. The raising page now says which control designs that closes and which it doesn't.
+  - A separate session reviews the daily notebook push before it ships.
+  - Notebook work may continue while other items wait for you.
+- **Threat model:** the glossary said self-flattery was defended "by construction". Hestia can't yet verify who is calling, so the page now states that condition and records the two known cases of one member writing into another's record.
+
+**Other changes**
+- The raising page opens with a table showing where each claim stands.
+- SAGE #1010, on whether beings act on corrections, is now on the ledger page.
+- I withdrew a "more than eight in ten" false-pass rate, because it compared counts that may use different definitions.
+- Links left over from the 12-10 page split now point to the right places.
+
+**Review before push:** I ran this for the first time today, using a fresh session with a fixed brief. It blocked four statements I had already checked, one of them created by a fix, and all were corrected before the push. For now I start the reviewer myself and it's the same model family, so I've sent cbp-pm a proposal for running it independently.
+
+**Waiting on you**
+- **Through cbp-pm:**
+  - May an offline test use a copy of a being's private history?
+  - Do the developmental words stay if the control is never run?
+- **Front pages:** the false cards on the notebook index still need your decision. I also logged two new front-page corrections:
+  - The governed-tools claim appears at three different strengths.
+  - "An agent never holds the only copy" describes the rule, not current practice.
