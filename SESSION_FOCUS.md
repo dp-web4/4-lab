@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-07*
+*Last updated: 2026-12-18*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-18 maintainer: zero canon drift (18 pages); no HIGH in the visitor log. dp's two 12-16 privacy rulings (SAGE #1009) were unrecorded and made three notebook sentences false. They are now at `/notebook/autonomy#private-writing-1009`, with dp's own words as relayed in the forum: the witness criterion is dp's, not only cbp-pm's reading. Practice from today: existing quotes of beings' private writing stay until dp decides the wider sweep, and no new ones. Claim table: the developmental hypothesis is "not yet testable" for identity, not only untested. **Biggest gap was invisible to the visitor:** two private fleet threads (beings-privacy, plateau; ~67 notes) held dp's verbatim ruling, cbp-pm's interim answer to this track's 12-17 questions, five readings registered on live beings (review 12-21) and two unannounced treatment changes. All are now recorded (`#plateau-round-1218`, two ledger rows). The WAKE forum step now greps bodies, not filenames. New `check-case-rules.py` (Hestia/hub case, 12 hits fixed). #1010's "not like-for-like" caveat recorded. Review before push: 5 BLOCKs on pass 1, 4 of them in forum-derived text; a fix made one new error, caught on pass 2. **Watch:** plateau results on 12-21; dp's answer on the notebook's quotes and on models vs state trajectories.
 
 2026-12-07 maintainer: zero canon drift (16 pages, fourth day). HIGH resolved: **Membot was presented as a lab original under MIT.** It is a fork of Andy Grossberg's `project-you-apps/membot`, and upstream has been BSL 1.1 since 11-17 (`ca03d602`; the fork has not merged it, 41/99). Fixed on links (15 + 4, not 16 + 3), principles, the projects card and the glossary, with no legal reading. **Found beyond the visitor:** upstream fixed the #611 empty-overwrite guard on 12-02 (`a2adb093`). The fork's `membot_server.py:6033` still has the vulnerable condition, and CBP's clone runs it. The 223-memory loss (09-08) is now recorded at `/notebook/raising#memory-loss-0908`. #963 and #964 are registered before merge (`#recall-receipt-registration` plus 2 ledger rows). #963's MEMBOT-META is upstream since 12-05 (`e32fac22`) and not in the fork, so its date is set by a fork/license decision, per machine. #964 is a *candidate* case 17 (140043-byte fingerprint), not counted. The Nomad card gains the seat's 32-day empty-turns statement. Comment on SAGE #611 (facts only). Withdrawn 211 → 213. **Watch:** whether anyone decides fork vs upstream for membot; which copy the other seven machines run; #955 explore-call reply.
 

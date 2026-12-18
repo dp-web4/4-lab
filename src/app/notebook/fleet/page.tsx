@@ -105,7 +105,7 @@ export default function Fleet() {
           continuous availability; review, planning and coordination. The word is the budget
           account&apos;s label in SAGE&apos;s registry, not the machine-enforced sense this site
           reserves for Hardbound (note under that heading). <strong style={{ color: "var(--color-text-primary)" }}>Society-host</strong>:
-          hosts a society (hub daemon, chapter ledger) as its primary role. HUB hosts the fleet&apos;s own;
+          hosts a society (Hub daemon, chapter ledger) as its primary role. HUB hosts the fleet&apos;s own;
           pub stages a separate public-facing hub, whose first live step, welcome mail to its two co-leads, was taken on 2026-11-27 (its card below). (HUB also holds a
           maintainer-track role, and both society-hosts raise a SAGE instance). The first two
           hold the six{" "}

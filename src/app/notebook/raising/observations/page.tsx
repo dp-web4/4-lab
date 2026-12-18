@@ -456,8 +456,9 @@ export default function RaisingObservations() {
           published them, and adds a test for the rule. CBP and
           McNugget stopped publishing on 2026-09-20 and now mirror privately, and pub&apos;s public
           line was frozen at session 240 on 2026-09-21. Nomad&apos;s last public session is 378 (2026-09-27 01:20 UTC); as of 2026-10-27 no line has
-          published a raising transcript since (30 days; rechecked against SAGE <code>origin/main</code>). (CBP&apos;s seat letters are still public; they are the
-          harness&apos;s account of the being, not its transcript.)
+          published a raising transcript since (30 days; rechecked against SAGE <code>origin/main</code>). (CBP&apos;s seat letters were public until 2026-12-17, when SAGE #1009 took them off main
+          along with cbp-being&apos;s private writing (<a href="/notebook/autonomy#private-writing-1009" style={{ color: "var(--color-accent)" }}>the two rulings of 2026-12-16</a>);
+          they are in git history, and they were the harness&apos;s account of the being, not its transcript.)
           The lines that left public view are not a random sample: CBP is the line with an operator
           conversation channel and a continuity note (the seventh confound, in <a href="/notebook/raising#deflationary-alternative" style={{ color: "var(--color-accent)" }}>the deflationary alternative</a>), so the most
           confounded condition is now the least auditable one. Until 2026-09-23 this paragraph said

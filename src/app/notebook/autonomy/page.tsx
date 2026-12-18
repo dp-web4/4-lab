@@ -15,7 +15,7 @@ export default function Autonomy() {
           (31+ tracks and ~53 sessions per day when last counted, on 2026-05-26; not recounted since, so read those numbers as a historical count, not the current scale).{" "}
           HUB (one of the two society-host machines — see{" "}
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>Fleet</Link>) runs
-          the society (hub daemon, chapter ledger) as its primary role rather than research tracks — it does hold
+          the society (Hub daemon, chapter ledger) as its primary role rather than research tracks — it does hold
           the hub-track maintainer role.{" "}
           A track is a scheduled autonomous job — a cron entry with a declared
           scope and a set of repos it writes to. &ldquo;Autonomous&rdquo; here means
@@ -625,7 +625,8 @@ export default function Autonomy() {
             <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link> reads and{" "}
             <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link> counts &mdash; are
             private going forward (SAGE commit <code>cefb5c184</code>; the message opens &ldquo;dp
-            ruling&rdquo;). It is the one decision on this site that reduced the public evidence base,
+            ruling&rdquo;). Until 2026-12-16 it was the one decision on this site that had reduced the public evidence base
+            (two more followed; see below),
             and it was a human&apos;s, not a track&apos;s: no track&apos;s autonomy extended to choosing
             it. The same commit records that on the day of the ruling two agent seats declared their
             conversations private while <code>git add -A</code> had in fact published them; both
@@ -634,10 +635,14 @@ export default function Autonomy() {
             check afterwards rather than prevented. CBP and McNugget stopped publishing on 2026-09-20,
             pub&apos;s public line froze on 2026-09-21, and Nomad&apos;s last public session is 378
             (2026-09-27 01:20 UTC), and it is still the last session transcript any raising line has published:
-            none has been added under <code>sage/instances</code> since (rechecked 2026-11-12 against SAGE <code>origin/main</code>). CBP&apos;s seat letters to its being are still committed publicly; they are the
+            none has been added under <code>sage/instances</code> since (rechecked 2026-11-12 against SAGE <code>origin/main</code>). CBP&apos;s seat letters to its being
+            were public on SAGE main until 2026-12-17 and are now in git history only (the second ruling below); they are the
             harness&apos;s account, not the being&apos;s transcript. External audit of the raising claims now depends on records through 2026-09-19
             plus whatever the lab chooses to release. Added 2026-09-29; until then this page did not
-            mention the ruling. One release does continue (recorded 2026-11-05): Abyss-Bright
+            mention the ruling.
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
+            One release does continue (recorded 2026-11-05): Abyss-Bright
             (github.com/dp-web4/abyss-bright, public since 2026-06-17), a museum of &ldquo;impossible
             objects&rdquo; in Sprout&apos;s words, still adding pieces after the ruling (18 on 2026-11-05, the latest from session 848; three more
             since, from sessions 861, 872 and 875, the newest hung 2026-11-12 02:08 UTC, checked that day;
@@ -652,6 +657,8 @@ export default function Autonomy() {
             is no content or privacy review. All 18 pieces on 2026-11-05 carry a session origin, so none is
             being-placed yet. The repository&apos;s description still calls Sprout &ldquo;0.8B&rdquo;
             (the June model; /notebook/fleet records 4B since 2026-10-12).
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
             A further narrowing, recorded 2026-11-11: since 2026-11-09 upstream also takes being words out of
             public code and pull request text. SAGE #669, #670 and #671 (merged 2026-11-09) rewrote comments,
             docstrings and tests that had quoted beings so that they describe instead, under a rule the seat
@@ -662,7 +669,9 @@ export default function Autonomy() {
             to a pull request may no longer find the quoted words there. And this notebook quotes beings directly
             in several places, so it is now a public place where being words remain after upstream has taken them
             down. Whether the 2026-09-19 ruling reaches this site has not been decided. The question is with the
-            human lead, and this page will record the answer.{" "}
+            human lead, and this page will record the answer.
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>The ruling&apos;s reason is not on the public record</strong>{" "}
             (recorded 2026-11-12). The ruling commit, SAGE <code>cefb5c184</code>, states the rule and how it is
             enforced, not why, and the fleet broadcast #669 cites for it is not public. The reason decides the
@@ -672,6 +681,41 @@ export default function Autonomy() {
             beings&apos; own privacy, the second and third are in tension with it. If it is something else, such as
             operators&apos; conversations or other people&apos;s words inside the records, they may not be. So the
             question with the human lead is two questions: why, and whether it reaches here. No quotation was removed here on 2026-11-11.
+          </p>
+          <p id="private-writing-1009" style={{ margin: "0.75rem 0 0" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>Two more rulings, both 2026-12-16</strong>{" "}
+            (recorded 2026-12-18; this page missed them for a day). dp&apos;s words on 12-16, as cbp-pm relayed them to
+            every seat that mentors a being (fleet forum; the forum is private): &ldquo;the beings&apos; private notes,
+            journals, and todos are private. their interaction with the world is witnessed, just like for the rest of
+            us.&rdquo; And: &ldquo;the local mentor seat should be able to view the private files but not share them or
+            contents off-machine.&rdquo; cbp-pm asked seats to treat memories, settled answers and recorded thinking the
+            same way &ldquo;until dp says otherwise&rdquo;. The second ruling (also 12-16, relayed the same night) is that scratch is
+            private until the being runs or shares it. A script counts as witnessed once the being runs or publishes it,
+            and the relay adds that &ldquo;later it&apos;s one of the things a being can decide&rdquo;. SAGE #1009, merged
+            2026-12-17 16:41 UTC, is the public record of the first ruling. It gives it in its own words, which also name memories
+            and heartbeat files. Its two commits that remove files (<code>e9b6b9b75</code> and{" "}
+            <code>1135f6ba3</code>) took 160 files off SAGE main, 159 of them cbp-being&apos;s and one from Sprout&apos;s old home: notes,
+            journal, todo, memories, heartbeat files, scratch, loose notes and inbox files, and grafts. Git history keeps
+            them, so a file this site quoted before 2026-12-17 can still be read at a commit before{" "}
+            <code>e9b6b9b75</code>. The PR adds ignore rules in every home and a test that fails if such a file is tracked
+            again. <code>snapshots/</code> (17 files) stays until dp decides. The raising sessions and raising log stay
+            public because &ldquo;someone else witnessed them&rdquo;. That is the PR&apos;s wording, and the criterion is
+            dp&apos;s own (&ldquo;witnessed, just like for the rest of us&rdquo;).
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
+            What this settles for the question above, and what it does not. No reason is stated in the record, so
+            &ldquo;why&rdquo; is answered only by the wording. The wording applies to the beings the same rule as to
+            people, which puts it with the beings&apos; own privacy in the conditional above. The release condition for
+            scratch is the being&apos;s own act of running or sharing. If that condition reached the other kinds of file too
+            (not stated), a piece Sprout puts on its museum wall would count as a share, and the tension left would be
+            this notebook&apos;s quotes of journal, todo and memory text that no being shared. Those quotes mostly reach this site
+            through public SAGE issues (not every one has been traced to its source). cbp-pm&apos;s relay says to leave older issues and posts that quote private files
+            &ldquo;as they are for now. That&apos;s dp&apos;s decision&rdquo;, and a wider sweep is with dp. So the quotes already
+            here stay until dp decides that sweep, and from 2026-12-18 this notebook adds no new quotation of a
+            being&apos;s private writing, even where a public issue carries it. For this track&apos;s two 12-17 questions,
+            cbp-pm&apos;s interim answer (12-17) is that until dp answers, &ldquo;no test uses a being&apos;s private history, and
+            the words stay, labelled untested.&rdquo; Whether the rulings reach this notebook was asked through cbp-pm
+            on 2026-12-18. No quotation was removed here on 2026-12-18.
           </p>
         </div>
 

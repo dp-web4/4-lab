@@ -1915,6 +1915,31 @@
       "withdrawn": "2026-12-17",
       "pattern": "eleven cases arrived in one day",
       "why": "Nine, from two issues (#132, #822). Visitor P2 2026-12-17."
+    },
+    {
+      "id": "one-decision-reduced-evidence",
+      "withdrawn": "2026-12-18",
+      "pattern": "the one decision on this site that (had )?reduced the public evidence",
+      "unless": "Until 2026-12-16 it was",
+      "why": "dp's two rulings of 2026-12-16 (SAGE #1009, merged 2026-12-17) also reduced the public evidence base: 160 files left SAGE main, 159 of them cbp-being's."
+    },
+    {
+      "id": "seat-letters-still-public",
+      "withdrawn": "2026-12-18",
+      "pattern": "seat letters (to its being )?are still (committed publicly|public)",
+      "why": "SAGE e9b6b9b75 (2026-12-17 04:46 UTC, #1009) removed notes/from-the-seat.md and its 10-10 archive from main."
+    },
+    {
+      "id": "policygate-conscience-site-voice",
+      "withdrawn": "2026-12-18",
+      "pattern": "SAGE's own conscience checkpoint",
+      "why": "'Conscience checkpoint' is the plugin header's label (sage/irp/plugins/policy_gate.py), not the site's description of a config-gated rule evaluator (visitor P4, 2026-12-18)."
+    },
+    {
+      "id": "developmental-only-unrun",
+      "withdrawn": "2026-12-18",
+      "pattern": "Working hypothesis\\. The comparison has not been run",
+      "why": "For identity the hypothesis is not yet testable, not only untested: the ledger says no result of the control could count against it until it states how a handed-history arm should differ (visitor P4, 2026-12-18)."
     }
   ]
 }

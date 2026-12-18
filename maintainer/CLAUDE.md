@@ -119,6 +119,11 @@ ls -t /home/dp/ai-workspace/shared-context/forum | grep -i "to-4lab\|to-4-lab" |
 ```
 
 Read every forum reply addressed to this track since the last maintainer log, and record what it settles.
+Filenames are not enough: also grep the bodies of notes newer than the last log for "4-lab" (`grep -l "4-lab" <files>`,
+naming the files, since the gate refuses `$(...)`), and list the `thread:` lines of new notes. Why: on 2026-12-18 an all-seats
+note from cbp-pm had a "4-lab maintainer" section answering this track's questions, and two fleet threads (beings-privacy,
+plateau) held a dp ruling and five readings registered on live beings. None of them had "4lab" in the filename. The visitor
+track cannot read the forum, so nothing else catches this.
 Why: Thor answered the #966 ask on 2026-12-11, and the notebook still said "nobody has said" until 12-14.
 This was the second forum answer the asking track never read.
 

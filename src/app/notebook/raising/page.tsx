@@ -38,7 +38,7 @@ export default function Raising() {
           allows or refuses each act. (dp is the lab&apos;s human lead.)
         </p>
 
-        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands (2026-12-17)</h2>
+        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands (2026-12-18)</h2>
         <div style={{ overflowX: "auto" }}>
           <table style={{ width: "100%", fontSize: "0.8125rem", borderCollapse: "collapse" }}>
             <thead>
@@ -52,11 +52,11 @@ export default function Raising() {
             <tbody>
               {[
                 ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
-                ["Developmental words describe the beings better than context engineering does", "Working hypothesis. The comparison has not been run", "control specified 2026-07-24", "/notebook/raising/ledger#scramble-control"],
+                ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones", "2026-09-21 to 09-27", "/notebook/raising/observations#constant-stimulus"],
                 ["A line has a recognizable identity", "One metric tells two same-model lines apart. Nothing in it accumulates, and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
-                ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
+                ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader, with some first attempts redone. Upstream leans only on the gap between the two 4B beings and the larger two. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
                 ["A control can be run on a live being held unchanged", "No, for now (dp's answer). Tests that need no such window are untouched by it, and none is scheduled", "2026-12-16", "#held-still-close"],
               ].map(([claim, status, date, href]) => (
                 <tr key={claim}>
@@ -97,7 +97,7 @@ export default function Raising() {
           and none is that control (<a href="#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</a>, below).
         </p>
         <p>
-          What stands in the way, in one place (2026-11-24, narrowed 2026-12-17). The being lines have taken a dated
+          What stands in the way, in one place (2026-11-24, narrowed 2026-12-17, widened 2026-12-18). The being lines have taken a dated
           change on most days since 10-25 (the{" "}
           <a href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>treatment ledger</a>),
           so no stretch of constant conditions longer than about three days exists. The smaller{" "}
@@ -107,7 +107,20 @@ export default function Raising() {
           runtime the beings run in). And on 2026-12-16 dp said no, for now, to holding one being still (next
           paragraph). So the tests that need an unchanged live being are closed for now. That is not the same as
           untestable. Until 2026-12-17 this paragraph said &ldquo;untestable under current practice&rdquo;, which
-          overlooked the tests that need no window.
+          overlooked the tests that need no window. Two blockers are not about scheduling. First, for identity the
+          hypothesis does not yet say how an arm handed a line&apos;s history should differ from the line that
+          accumulated it, so no result of the control could count against it there (next paragraph). A window would not
+          change that. A question recorded on the ledger bears on it, and in this page&apos;s reading its answer decides
+          what such a control should measure: is &ldquo;raising&rdquo; a claim about models or about state trajectories? It has been{" "}
+          <a href="/notebook/raising/ledger#models-or-trajectories" style={{ color: "var(--color-accent)" }}>open since 2026-11-09</a>,
+          and was sent to cbp-pm for dp on 2026-12-18. Until 2026-12-18 this paragraph listed only the scheduling
+          blockers. Second, the offline scramble control, the window-free test closest to the developmental claim, runs on a
+          line&apos;s session history. No line has published a session since 2026-09-27 (publication stopped under the
+          2026-09-19 ruling, some lines earlier), so only the lab can run it on current data. A version that permutes what
+          the being wrote itself (notes, settled answers) would also need files that left SAGE main on 2026-12-17
+          (<a href="/notebook/autonomy#private-writing-1009" style={{ color: "var(--color-accent)" }}>the rulings</a>).
+          Whether the lab may use a copy of that private writing is with dp (asked 2026-12-17), and until dp answers,
+          cbp-pm&apos;s interim answer is that no test uses a being&apos;s private history.
         </p>
         <p>
           The page states in outline what

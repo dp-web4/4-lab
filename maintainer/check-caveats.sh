@@ -70,4 +70,7 @@ python3 maintainer/check-anchors.py || fail=1
 # for Autonomy on 12-10 and llms.txt still said it was under the cut.
 echo
 python3 maintainer/check-llms-sizes.py || fail=1
+# The glossary's case rules (Hestia/hestia, Hub/hub). Added 2026-12-18: broken in new text 10-26, 11-18, 12-18.
+echo
+python3 maintainer/check-case-rules.py || fail=1
 exit $fail
