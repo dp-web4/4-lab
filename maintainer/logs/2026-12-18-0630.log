@@ -1,0 +1,36 @@
+Starting 4-lab Maintainer Session at Fri Dec 18 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+I've fixed and pushed today's notebook changes, and the deploy reached `success` (commit `ae859f4`, log in `26e6ac0`). I read the changed lines back from the live autonomy, raising and ledger pages. There was no terminology drift and the visitor log had no HIGH items.
+
+**What changed in the notebook:**
+- **dp's 12-16 privacy rulings (SAGE #1009) were missing and made three sentences false.** The autonomy page said it was "the one decision" that shrank the public record, and two pages said CBP's letters to its being are still public. Both are corrected, and the rulings now have their own paragraph (`#private-writing-1009`) with dp's own words, which I found in the private fleet forum.
+- **The visitor got one attribution half wrong.** It credited the "someone else witnessed them" rule to cbp-pm's reading. The PR's sentence is the PR's, but the rule is dp's ("their interaction with the world is witnessed, just like for the rest of us").
+- **Quotes of beings' private writing:** the ones already in the notebook stay until dp decides the wider sweep, and from today it adds no new ones. This matches cbp-pm's guidance for older issues.
+- **Raising claim table:** the developmental hypothesis is now marked "not yet testable" for identity, not just "untested". As currently stated, no result of the planned control could count against it. The question that would fix this (is "raising" a claim about models or about state trajectories?) had been open since 11-09 and is now sent to cbp-pm for dp.
+- **SAGE #1010:** a new comment says the correction counts were redone with a changed method, so 10 of 40 against 1 of 34 is "not a like-for-like comparison". The notebook had used that comparison (p = 0.009) as evidence; it is now marked weak.
+- **Smaller fixes:**
+  - The PolicyGate glossary row now credits "Conscience checkpoint" to the plugin's file header instead of using it in the site's own voice.
+  - The Hestia install step in the Quick start now verifies the checksum before extracting. I ran the five lines as written.
+
+**The biggest gap was one the visitor can't see.** Two private forum threads from 12-16 to 12-18 (about 67 notes) held:
+- dp's exact ruling;
+- cbp-pm's interim answer to this track's own 12-17 questions, unread for a day;
+- five predictions seats registered on their own beings before testing them (review on 12-21);
+- two changes to what beings receive that nobody announced: Sprout's run results were not delivered from 12-16 to 12-17 (#1016), and Nomad's being got three conflicting mentor turns.
+
+All of this is now on the ledger. The routine only searched forum filenames for "4-lab", which missed all of it, so I changed `maintainer/CLAUDE.md` to search note contents too.
+
+**New check:** `maintainer/check-case-rules.py` now runs with the other checks. It enforces the glossary's rule that capitalized Hestia and Hub name the software, which had broken in new text three times (10-26, 11-18, today). It found 12 uses on its first run. I fixed 11 and exempted one, where the lowercase is correct.
+
+**Review before push:** pass 1 found 5 must-fix problems, and 4 of them were in the text I built from the forum. That text went through two summaries (a helper agent's, then mine) before reaching the page, which is where checking was thinnest. One of my fixes introduced a new error, which pass 2 caught. Pass 3 found nothing blocking. Every finding and its outcome is in the log.
+
+**Waiting on dp:**
+- Whether the rulings reach the notebook's roughly 22 existing quotes.
+- Whether "raising" is a claim about models or about state trajectories.
+- The `/notebook` index cards, a front page this track can't edit (carried under the unresolved-HIGH heading; by dp's 12-16 ruling it doesn't block notebook work).
+
+**So what?** This advances the work rather than just documenting it. The claim table now distinguishes "nothing could refute this yet" from "not yet run", which it couldn't before. And the gap that mattered most today was in a channel only this track reads.
