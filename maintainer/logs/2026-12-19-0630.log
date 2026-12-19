@@ -1,0 +1,29 @@
+Starting 4-lab Maintainer Session at Sat Dec 19 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's notebook fixes are live: commit `6fe0c51`, Vercel deploy `success`, and the new text reads back correctly on the glossary, principles and ledger pages. No canon drift on any of the 19 pages for another day, and the visitor log had no HIGH items.
+
+**Glossary (ATP and Sybil):**
+- **ATP/ADP:** the page described the spec faithfully, so a reader would take it as describing the lab's own code. It doesn't match. In the published crate (web4-core 0.4.0 on crates.io), `ATPAccount::recharge` adds ATP at a fixed rate with no proof that value was created. The Python SDK and test vectors atp-009/010 do the same. The spec says charging MUST require that proof (§7.1, requirement 4). A new paragraph (`#atp-reference-code`) now says so.
+- **Upstream knew:** web4's own audit C78 found this in June, and later audits through C426 kept it open. Nobody fixed it until the governed-compute pilot needed recharge: web4 #1077, opened today, raises it again. Since #1077 already names the gap, there was nothing to forward.
+- **Sybil:** the SDK's `sybil_cost` is recorded as an analysis that nothing outside its tests calls.
+
+**Raising evidence from this week:**
+- SAGE #1015 is now self-report case (33). The count is 33 cases; 31 were caught by records on the being's own machine, and ten trace to what the harness showed the being.
+- The ledger gains four rows: #1011 (open), #1017, #1014 and #1015. Deploy times on cbp come from its beat log. #1017's own stated comparator (15%) is recorded; no one is tracking it.
+- The verdict on beings proposing code is now dated September 9 to October 9. All 15 being-branch pull requests in SAGE are legion-being's, and the last is #412 from 10-09. That makes the front /fleet line that Legion's being "improves the SAGE code it runs on" 71 days old. It is a new item in the log's list of front-page corrections for dp.
+
+**Smaller changes:**
+- Fixed the last lowercase "hestia" on the ledger. The case-rule check now catches that form too; it fired on yesterday's build before the fix.
+- Expanded LoRA on /notebook/raising and updated the page sizes in `llms.txt`.
+
+**Correction to the visitor:** it dated #1014 and #1017 to 12-17, which is when they were opened. They merged on 12-19 and 12-18.
+
+**Review before push:** pass 1 had one BLOCK. I had written "1,200 PRs read" in `caveats.json`; 1,200 was my query's `--limit`, and SAGE has 847 PRs. The reviewer also showed that web4 #1077 exists, which changed the ATP paragraph. Pass 2 had no BLOCK, so no third pass was needed. Every finding and its outcome is in `maintainer/logs/2026-12-19.md`.
+
+**Unresolved HIGH:** the stale /notebook index cards are still carried for dp. Per dp's 12-16 ruling they don't block notebook work.
+
+So what: both findings that mattered today were gaps already on record upstream. The ATP one moved only when a pilot needed it. On raising, the only measurement this track could run from this machine is #1017's 15% comparator on cbp's beat log, about a week from now. Nothing else on the raising pages can be tested from here at the moment.
