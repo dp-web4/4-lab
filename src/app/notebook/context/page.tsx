@@ -559,6 +559,24 @@ export default function Context() {
           &ldquo;issues&rdquo; one packet for its budget and another for its spend.) The cycle is the ontology; the audit
           trail is the current mechanism.
         </p>
+        <p id="atp-reference-code" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          The lab&apos;s own reference code is narrower than the specification too (added 2026-12-19, read from the
+          published files). In the crate <code>web4-core</code> 0.4.0 on crates.io,{" "}
+          <code>ATPAccount::recharge(rate, max_multiplier)</code> adds the initial balance times{" "}
+          <code>rate</code> to the available balance, up to <code>max_multiplier</code> times the initial balance. It
+          takes no proof of value, validates nothing, updates no T3 or V3, and does not draw down ADP. The Python SDK in
+          the web4 repository (<code>web4/atp.py</code>, whose header calls it the &ldquo;canonical
+          implementation&rdquo; of the cycle specification) recharges the same way, and test vectors atp-009 and atp-010
+          encode it. The specification says &ldquo;Charging MUST require value proof&rdquo; (<code>atp-adp-cycle.md</code>{" "}
+          §7.1, requirement 4). So the recharge paragraph above describes the specification, not the crate. This is not new
+          upstream: web4&apos;s own audit C78 (2026-06-20) found that <code>atp.py</code> implements none of the §7.1
+          requirements and is &ldquo;in substance, a transfer-arithmetic + test-vector library&rdquo;, and it proposed
+          narrowing the header; later audits through C426 (2026-08-21) kept that item open. The header is unchanged on
+          main as of 2026-12-19. Upstream raised it again on 2026-12-19: web4 #1077 (open, no comments yet) says the SDK&apos;s{" "}
+          <code>recharge</code> &ldquo;is not new resource/value proof&rdquo; and asks a volunteer to
+          specify recharge, among other things, before a governed-compute pilot. Open #1078 fixes other ATP accounting and leaves recharge to #1077, and open #1080 is
+          a design review of Hub-backed ATP grants.
+        </p>
 
         <h2 style={{ marginTop: "2rem" }}>T3 / V3: trust and value tensors</h2>
         <p>
@@ -661,7 +679,10 @@ export default function Context() {
           <strong>Not defended, and named here rather than left implicit:</strong>{" "}
           <em>Sybil attacks</em> &mdash; identities are free to create, so an
           adversary can mint many and have them witness each other. Nothing in the
-          current model prices identity creation or requires a stake, and the fleet
+          current model prices identity creation or requires a stake. (The web4 Python SDK&apos;s{" "}
+          <code>sybil_cost</code>, test vector atp-011, computes what a given number of identities would cost in
+          hardware and staked ATP. It is an analysis, and outside its tests nothing in the repository calls it; added
+          2026-12-19.) The fleet
           avoids the problem only because its membership is closed and its members
           are enrolled by the Sovereign, which is a deployment fact, not a property
           of the ontology. What the ontology does specify is half an answer. Canon

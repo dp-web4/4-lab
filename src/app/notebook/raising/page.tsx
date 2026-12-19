@@ -203,7 +203,7 @@ export default function Raising() {
           That result tests a harness around a cloud model, not raising or any claim on this page.
           <br /><br />
           One Web4 term is used on this page: T3 (Trust Tensor). Until 2026-12-17 this note listed four more, and
-          LoRA, which left this page when it was split on 12-10. The
+          LoRA (Low-Rank Adaptation), which left this page when it was split on 12-10. The
           reference for the site&apos;s terms is the{" "}
           <Link href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>/context glossary</Link>.
         </p>

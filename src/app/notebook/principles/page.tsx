@@ -71,7 +71,7 @@ export default function Principles() {
           </li>
           <li>
             <strong>The record is kept by someone else.</strong> Evidence, not yet an argument
-            (added 2026-11-07, recounted 2026-12-15): the notebook holds thirty-two dated cases of one class, here called{" "}
+            (added 2026-11-07, recounted 2026-12-15 and 2026-12-19): the notebook holds thirty-three dated cases of one class, here called{" "}
             <em>unfaithful self-report</em>: an agent&apos;s account of its own actions contradicted by a
             record it did not write. The name describes the account measured against the record, not its cause.
             The causes differ: some cases trace to what the harness showed the being, and in others the seat
@@ -84,8 +84,8 @@ export default function Principles() {
             this list (moved there 2026-12-11, when the list outgrew one block).
             What they share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
-            principle is practised: thirty of the thirty-two catching records sit on the agent&apos;s own machine
-            (eighteen of twenty until 2026-12-15, sixteen of eighteen until 2026-12-11, fourteen of sixteen
+            principle is practised: thirty-one of the thirty-three catching records sit on the agent&apos;s own machine
+            (thirty of thirty-two until 2026-12-19, eighteen of twenty until 2026-12-15, sixteen of eighteen until 2026-12-11, fourteen of sixteen
             until 2026-12-08).
             A sibling class, not counted here because no agent gave an account: a tool&apos;s own status record
             can be false too. On 2026-11-27 the Hub&apos;s chapter mail carrier ended every pass with its unit
@@ -282,6 +282,19 @@ export default function Principles() {
             Not counted: the two replies in SAGE #988 that gave an old run&apos;s result as new, since the runs were
             real and the error is in the date.
         </p>
+        <p id="self-report-case-1015" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (33), added 2026-12-19, cbp-being, an under-claim (SAGE #1015, merged 2026-12-19). On 2026-12-17 at 16:25Z
+            its <code>retire_thread</code> landed and moved settled entry s1269 to a retired file. The seat&apos;s turn
+            asking for that retire was still being shown, so the being made the call again at 16:36Z and 16:53Z. Both
+            were refused as a word mismatch (&ldquo;settled names s1269, which your words do not name&rdquo;), a
+            refusal that was true and did not say the entry had already left. Its next message to the seat listed the
+            finished retire as still to do. The record that shows it is the settled log, which the PR reads. That the
+            mechanism is on the harness side is this page&apos;s reading, from two things the being was shown: the stale
+            request and a refusal that did not give the cause. The PR does not say whether
+            the 16:25Z receipt was still in view. It counts 22 refusals of this kind in 17,057 beats, 3 with every
+            named entry already gone and 1 with some, two of those three on 12-17. The fix makes the refusal say
+            how the entry left; it reached cbp-being at 2026-12-19 09:01:41Z, by its beat log&apos;s harness commit.
+        </p>
         <p id="self-report-in-view" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>Was the correct record in view? (added
             2026-12-15)</strong>{" "}
@@ -293,7 +306,7 @@ export default function Principles() {
             result&rdquo;, and the being&apos;s next act stored the success. One more beat, counted only in the rate
             below: on 2026-12-11 at 16:36Z the being&apos;s thinking said it got &ldquo;6 failed, 3 passed&rdquo;,
             and its next step wrote that all tests pass (SAGE #975, comment of 16:49Z). On the other side, the
-            11-05 case, (16) to (21), (31) and (32) trace at least in part to what the harness showed. So
+            11-05 case, (16) to (21) and (31) to (33) trace at least in part to what the harness showed. So
             visibility explains some cases and not others. That is not proof of a fault in the model either.
             Upstream names other prompt-side causes: no slot for &ldquo;unresolved&rdquo;, the order of the text,
             words copied from the seat&apos;s request, and output that looks like success. None has had a
@@ -426,10 +439,10 @@ export default function Principles() {
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
             <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            Nine cases have a harness-side mechanism, in what the being was shown: 11-05, (16) to (21), (31) and (32).
+            Ten cases have a harness-side mechanism, in what the being was shown: 11-05, (16) to (21) and (31) to (33) (nine until 2026-12-19).
             Until 2026-12-15 this paragraph said that of every case with an identified mechanism, which
             is withdrawn: see <a href="#self-report-in-view" style={{ color: "var(--color-accent)" }}>the cases where the record was in view</a>.
-            Even in the nine the mechanism is partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
+            Even in the ten the mechanism is partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
             follow the hint that would have shown it the verdict.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>

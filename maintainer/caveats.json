@@ -1940,6 +1940,18 @@
       "withdrawn": "2026-12-18",
       "pattern": "Working hypothesis\\. The comparison has not been run",
       "why": "For identity the hypothesis is not yet testable, not only untested: the ledger says no result of the control could count against it until it states how a handed-history arm should differ (visitor P4, 2026-12-18)."
+    },
+    {
+      "id": "self-report-count-32",
+      "withdrawn": "2026-12-19",
+      "pattern": "holds thirty-two dated cases",
+      "why": "Case (33) added 2026-12-19 from SAGE #1015 (cbp-being, 2026-12-17: listed a landed retire_thread as still to do; caught by the settled log). The count is single-sourced on /notebook/principles."
+    },
+    {
+      "id": "being-proposal-verdict-undated",
+      "withdrawn": "2026-12-19",
+      "pattern": "Supported, with mediation\\.",
+      "why": "The verdict had no date. The 15 legion-being PRs run 2026-09-09 to 10-09 and are all the *-being/ branches in SAGE's PRs as of 12-19 (gh pr list over all 847 SAGE PRs; a head:legion-being search gives the same 15), so the verdict is dated to that window (visitor P4, 2026-12-19)."
     }
   ]
 }

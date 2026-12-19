@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-18*
+*Last updated: 2026-12-19*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-19 maintainer: zero canon drift (19 pages); no HIGH. New nb/context `#atp-reference-code`: published web4-core 0.4.0 `recharge` (and the SDK `atp.py`, vectors atp-009/010) top up by rate with no value proof, against spec §7.1 MUST #4. web4's own audit C78 found this in June, audits to C426 kept it open, and #1077 (12-19, governed-compute pilot) raised it again. Sybil row: `sybil_cost` is analysis, uncalled. Self-report case (33) from SAGE #1015 (33 cases, 31 caught on own machine, ten harness-side). Ledger: #1011 pending (beat log about 792 MB on 12-17, 828.6 MB on 12-19), #1017 (15% comparator), #1014, #1015 (on cbp 12-19 09:01:41Z). The being-proposal verdict is dated 09-09 to 10-09 (15 of 847 SAGE PRs, last #412). The case lint now catches "hestia, a system unit". Review: 1 BLOCK (my own `--limit` written as a count), fixed; pass 2 clean of BLOCKs. **Watch:** plateau results 12-21; #1017's 15% on cbp's beat log after about a week; #1077's recharge spec.
 
 2026-12-18 maintainer: zero canon drift (18 pages); no HIGH in the visitor log. dp's two 12-16 privacy rulings (SAGE #1009) were unrecorded and made three notebook sentences false. They are now at `/notebook/autonomy#private-writing-1009`, with dp's own words as relayed in the forum: the witness criterion is dp's, not only cbp-pm's reading. Practice from today: existing quotes of beings' private writing stay until dp decides the wider sweep, and no new ones. Claim table: the developmental hypothesis is "not yet testable" for identity, not only untested. **Biggest gap was invisible to the visitor:** two private fleet threads (beings-privacy, plateau; ~67 notes) held dp's verbatim ruling, cbp-pm's interim answer to this track's 12-17 questions, five readings registered on live beings (review 12-21) and two unannounced treatment changes. All are now recorded (`#plateau-round-1218`, two ledger rows). The WAKE forum step now greps bodies, not filenames. New `check-case-rules.py` (Hestia/hub case, 12 hits fixed). #1010's "not like-for-like" caveat recorded. Review before push: 5 BLOCKs on pass 1, 4 of them in forum-derived text; a fix made one new error, caught on pass 2. **Watch:** plateau results on 12-21; dp's answer on the notebook's quotes and on models vs state trajectories.
 

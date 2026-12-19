@@ -226,7 +226,8 @@ export default function RaisingObservations() {
           A further candidate
           points the other way (#779 comment, 2026-11-19 22:10Z; from the comment, not re-derived): cbp-being&apos;s
           journal for a beat ending 22:02:35Z says &ldquo;no tool calls were made this beat&rdquo;, and its trace has
-          nine explore calls. Every counted case over-claims (done, passed, on disk); this one under-claims, which a
+          nine explore calls. Every case counted by then over-claimed (done, passed, on disk; cases counted later include under-claims, listed on{" "}
+          <Link href="/notebook/principles#self-report-cases" style={{ color: "var(--color-accent)" }}>/notebook/principles</Link>); this one under-claims, which a
           success-story mechanism does not predict and plain inaccuracy of self-account does. #765&apos;s receipts list
           runs, request_runs and landed writes only, so a beat of reads is shown none; the comment does not say
           whether the nine calls were reads. The same beat wrote its decision to stop as the text of an open{" "}
@@ -537,10 +538,13 @@ export default function RaisingObservations() {
           <li>
             <strong>&ldquo;One being now proposes changes to its own code.&rdquo;</strong>{" "}
             (The front Fleet page: Legion&apos;s being &ldquo;improves the SAGE code it runs on&rdquo;.)
-            Supported, with mediation. The goal is the human lead&apos;s, set in SAGE&apos;s{" "}
+            Supported for 2026-09-09 to 10-09, with mediation (dated 2026-12-19). The goal is the human lead&apos;s, set in SAGE&apos;s{" "}
             <code>sage/docs/PRD_BEINGS_IMPROVE_THEIR_HARNESS.md</code> (a PRD, product requirements document; 2026-09-07). GitHub lists 15 pull
             requests from <code>legion-being/*</code> branches, #63 (2026-09-09) to #412 (2026-10-09): 13
-            merged, 2 closed, mostly tests and gateway fixes to its own harness. The being proposes
+            merged, 2 closed, mostly tests and gateway fixes to its own harness. These are all the{" "}
+            <code>*-being/</code> branches among SAGE&apos;s public pull requests as of 2026-12-19, so on that record
+            the last was opened 71 days ago, and the front&apos;s present tense (&ldquo;improves&rdquo;) describes September
+            and October. Proposals by another route would not show there. The being proposed
             through governed verbs (<code>pr_open</code>, <code>pr_amend</code>) run by its{" "}
             <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>, a Claude harness. Every PR is opened
             under the lab&apos;s GitHub account; the seat cuts a branch when a verb refuses and often

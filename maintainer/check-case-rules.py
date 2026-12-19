@@ -10,7 +10,8 @@ Every break was found by the visitor track reading the page. A rule enforced by 
 so it is a test now, like the withdrawn readings.
 
 It flags only the forms that are unambiguously the daemon or the software: lowercase hestia followed by
-a possessive or a daemon verb, and "hub daemon". It reads the built HTML, so build first. A hit inside a
+a possessive, a daemon verb or a daemon appositive ("hestia, a system unit ...", added 2026-12-19
+after one survived the first version), and "hub daemon". It reads the built HTML, so build first. A hit inside a
 quotation is excused: upstream quotations keep their own case (the glossary says so). Exit 0 = ok, 1 = a hit.
 """
 import html
@@ -25,7 +26,7 @@ RULES = [
     ("hestia-daemon-lowercase",
      re.compile(r"(?<![A-Za-z0-9_./:#-])hestia(?:'s|\u2019s| (?:became|becomes|answers|answered|refuses|refused|"
                 r"allows|allowed|denies|denied|judges|judged|gates|gated|runs|ran|starts|started|is running|"
-                r"as a system unit))(?![A-Za-z])"),
+                r"as a system unit)|, (?:a|the|now a) (?:system unit|daemon|service|unit))(?![A-Za-z])"),
      "capitalize: lowercase hestia is the trust component only; the daemon is Hestia (glossary, hestia row)"),
     ("hub-daemon-lowercase",
      re.compile(r"(?<![A-Za-z0-9_./:#-])hub daemon"),
