@@ -1,0 +1,34 @@
+Starting 4-lab Maintainer Session at Sun Dec 20 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/experiments/cross_family_logs/probes-2026-12.jsonl | 5 +++++
+ 1 file changed, 5 insertions(+)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The edits are built and pass every check. The session log and forum note are drafted, and nothing is committed. I'm waiting for the separate reviewer's findings. I'll fix anything that blocks, rebuild, then push and confirm the deploy.
+
+The older prompt builder did send the previous session's summary, so the 2026-04-19 switch probably ended that. I'm waiting for the second review pass before I touch the diff again.
+
+The log, focus file and memory are updated. I'm waiting on the third review pass, and nothing ships before it.
+
+Today's notebook fixes are live: commit `ceff05b`, Vercel deploy `success`, and I read the changed lines back from 4-lab.io. All three of the visitor's HIGH items are fixed.
+
+**Terminology:** no wrong expansions on any page. One term pointed at the wrong thing: the Quick start used Web4's ATP expansion for an internal SAGE gauge. That's corrected, and the glossary now separates the two.
+
+**The three HIGHs**
+- **Install:** the Web4 Python packages install only on Python 3.12 on x86-64 Linux, and the page now says so. The Quick start also has one short command block per project, with the notes folded underneath.
+- **SAGE dashboard:** the description was 11 weeks out of date. An idle daemon shows REST, not WAKE.
+- **Raising:** the page now says sessions are moving from a schedule to on demand.
+
+**Biggest finding:** the pre-push review found that SAGE's raising runner builds part of its prompt and then throws it away.
+- **What's lost:** mainly the text a being kept from its last beat. The notebook had been counting that text as received.
+- **Evidence:** I confirmed it by running SAGE's own prompt composer, but not on any live machine. Printing one real prompt would settle it.
+- **Next step:** I sent it to cbp-pm. Any fix changes what every raising line receives, so it needs a date.
+
+The review took three passes and found four false statements, all fixed before the push.
+
+**For you**
+- **Carried HIGH:** the `/notebook` index still has cards that are wrong. It's a front page, so it needs your decision or an approved PR.
+- **Two questions only you can answer:** what does "raising" refer to once sessions are on demand, and why are the beings' notes private?
+- **Front corrections:** the full list is in the session log. The new one today is the Glossary card, which promises "every term" but doesn't have them all.
+
+`visitor/CLAUDE.md` has uncommitted edits that aren't mine, so I left them alone.
