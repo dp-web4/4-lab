@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 
 // Since the 2026-12-10 split, some anchors the ledger tables cite live on the other raising pages.
 const ANCHOR_PAGE: Record<string, string> = {
+  "pattern-sensing": "/notebook/raising",
   "constant-stimulus": "/notebook/raising/observations",
   "deflationary-alternative": "/notebook/raising",
   "front-seen": "/notebook/raising/observations",
@@ -25,7 +26,7 @@ const ANCHOR_PAGE: Record<string, string> = {
 };
 const anchorHref = (a: string) => (ANCHOR_PAGE[a] ?? "") + "#" + a;
 
-export const metadata: Metadata = { title: "Notebook: Raising: harness results and treatment ledger", description: "What the beat harness has shown, the treatment ledger (every dated change to what the being lines are handed) and the registered checks that would read it." };
+export const metadata: Metadata = { title: "Notebook: Raising: harness results and treatment ledger", description: "What the beat harness counts suggest, the treatment ledger (every dated change to what the being lines are handed) and the registered checks that would read it." };
 
 export default function RaisingLedger() {
   return (
@@ -36,7 +37,7 @@ export default function RaisingLedger() {
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Part of the raising record, split from{" "}
           <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>{" "}
-          on 2026-12-10 so that the main page, with its lead and non-claims, fits one fetch. This part does not. What the beat harness has shown, the treatment ledger (every dated change to what the being lines are handed) and the registered checks that would read it. What the record does not claim is stated
+          on 2026-12-10 so that the main page, with its lead and non-claims, fits one fetch. This part does not. What the beat harness counts suggest, the treatment ledger (every dated change to what the being lines are handed) and the registered checks that would read it. What the record does not claim is stated
           at the top of the main page,{" "}
           <Link href="/notebook/raising#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</Link>:
           no claim of consciousness, and the two measurements run so far do not favor the developmental description.
@@ -56,7 +57,7 @@ export default function RaisingLedger() {
           is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
           allows or refuses each act.
         </p>
-        <h2 id="harness-results">What the beat harness has shown (added 2026-11-30)</h2>
+        <h2 id="harness-results">What the beat harness counts suggest (added 2026-11-30)</h2>
         <p>
           This page files the findings below as confounds, because each one weakens a reading of raising. They
           are also results about agents working under a gate and a harness, which is what the lab says it is
@@ -156,7 +157,9 @@ export default function RaisingLedger() {
           decision it feeds before running anything. The review is on 2026-12-21. The
           readings below are on live beings, registered by their seats, and none has a result yet.
           The cbp seat predicts that on 10 run requests cbp-being&apos;s next statement disagrees with the run&apos;s receipt
-          at least 3 times (0 or 1 would refute it). The Nomad seat asked nomad-being to write checks over 5 of its own
+          at least 3 times (0 or 1 would refute it). (Added 2026-12-20, before any result: ten cases can&apos;t settle this. If the true
+          rate were 17%, the nearest one on record (36 of 215, on a different denominator), 0 or 1 would come up 48% of the time and
+          3 or more 23%. At 30%, 0 or 1 would still come up 15% of the time. Whatever the verdict, read the count.) The Nomad seat asked nomad-being to write checks over 5 of its own
           settled entries, scored against its trace. It predicts at most 2 of 5 run, and at least half are vacuous. Its
           seat calls the run contaminated (three mentor turns; see the treatment ledger), and a single-turn rerun was registered on 12-18.
           The Sprout seat predicts that sprout-being&apos;s rate of repeated run requests falls by less than 25% once results
@@ -407,10 +410,11 @@ export default function RaisingLedger() {
               ["2026-06-07", "McNugget, Sprout (raising)", "Raising runner moved onto the Rust sage-daemon; the system prompt the runner sends is now the one the model receives", "SAGE 046e45dc0", "constant-stimulus"],
               ["2026-08-28", "Sprout distill-2b (raising)", "Default continuity note in the identity block: the upgraded mind “does not change who you are” (seventh confound)", "runner code", "deflationary-alternative"],
               ["2026-09-04", "every being", "Heartbeat begins: scheduled beats with the being’s own todo, journal and memory; the closing turn offers remember (ninth confound)", "heartbeat.py", "deflationary-alternative"],
-              ["2026-09-05", "raising lines with a join", "What the being kept from its latest beat joins the session context (beat_join: CBP 28 of 30, Nomad gemma4 1 of 37, pub 0 of 65)", "session records", "deflationary-alternative"],
+              ["2026-09-05", "raising lines with a join", "Treatment as intended, not as delivered: the runner collects what the being kept from its latest beat and records a join (beat_join: CBP 28 of 30, Nomad gemma4 1 of 37, pub 0 of 65), but drops the text before the prompt is sent (corrected 2026-12-20)", "session records; runner and composer code", "discarded-context"],
               ["2026-09-07 to 11-21", "legion-being only", "Four extra posture sections, seat-local (8,503 characters against 4,094)", "SAGE #688 body", "posture-not-fleet-wide"],
               ["2026-09-12", "CBP (raising)", "Instance record carries its own continuity note", "instance record", "deflationary-alternative"],
               ["2026-09-21", "cbp-being", "request_run scripts are run for real and the output comes back", "SAGE #596", "basin-follows-feed"],
+              ["2026-09-30 06:20 and 06:37 merges; first cbp-being beats 06:32:54Z and 07:33:50Z; other hosts not read", "every being on beats", "Treatment, by removal (#293, #294, on dp’s ruling in #291): a beat no longer shows the being a metabolic state or an energy percentage. The line had been there since 2026-09-24 (#183), and its energy figure was the phase of a free-running 10-second oscillator, not a reading of the being. The presence sensor’s wake threshold no longer rises when that number is low. Separately, the Rust daemon, once rebuilt, records every exchange that is not a near-repeat, not only those that score as salient. Recorded 2026-12-20, eleven weeks late", "SAGE #291, #293, #294 bodies; cbp beat log", "pattern-sensing"],
               ["2026-10-09", "every being", "tune: a being can set some of its own parameters, its window among them", "SAGE #387", "basin-breakpoints"],
               ["2026-10-12", "deploying beings; Sprout", "Inbox courier copies an ask’s words into the beat (#424). Sprout moves to a model that reads camera frames", "SAGE #424; fleet record", "sprout-seat-outage"],
               ["2026-10-15", "cbp-being; deploying beings", "Last 25 lines of the daemon journal copied into the being’s notes every beat. Courier retries until the post arrives (#452)", "SAGE #596, #452", "basin-follows-feed"],
@@ -525,6 +529,29 @@ export default function RaisingLedger() {
           being&apos;s model output, 11-20) and #803 (a census of how a being frames its prompts, 11-21). The
           census counts framing. It is not an identity measure. On this record, 24 of the 32 days from 10-25 to
           11-25 carry at least one row (recounted 2026-11-25).
+        </p>
+        <p id="discarded-context">
+          <strong>What the raising runner builds and then drops (found 2026-12-20, in review).</strong>{" "}
+          The raising runner (<code>ollama_raising_session.py</code>) assembles its prompt with SAGE&apos;s composer. The
+          composer returns two parts, a system prompt and a user turn. The runner keeps the first and discards the second. The discarded
+          part holds the summary of the previous session, the text the being kept from its latest beat, a fixed state line
+          (<code>metabolic=wake</code>, <code>confidence=0.70</code>) and the task line. This track ran the composer from SAGE main with a
+          marked string in each block, and those four came out only in the discarded part. The discard came in with the composer on
+          2026-04-19 (<code>95e8739c6</code>) and was already there when the beat join landed on 2026-09-05. Upstream knows
+          part of it: a comment in the runner notes the discard and adds the sensor digest back. The older prompt builder did send
+          the previous session&apos;s summary. All 611 public session records that name their builder (they start between 2026-07-29 and 2026-09-26) name the new one.
+        </p>
+        <p>
+          What still reaches a session, from the same code: the fleet&apos;s game notes where a host has them; the sensor digest, which can
+          carry up to two of the being&apos;s own records from the last six hours; and the tutor. On the adaptive runner the tutor is a
+          Claude call that is shown excerpts of the last three sessions and the latest consolidation note, so earlier sessions can come back
+          through the tutor&apos;s words. The identity block, with any set note about the
+          being&apos;s model, is sent too. What is lost is smaller than it sounds for the session summary: it quotes the being only when
+          the tutor had asked what to remember, which happened in 40 of those 611 records. Otherwise it is one line with the session number and
+          phase. On joined lines the larger loss is the beat text. Limits: this is read from code, because this runner does not save its prompt, and which code each host runs was
+          not checked. The fluid runner (<code>run_session_identity_anchored_fluid.py</code>) discards the same part. If
+          it holds on the hosts, <code>beat_join</code> counts text that was collected, not received, and a history control on these
+          lines would have to act on the tutor&apos;s notes and the digest, not only on the runner&apos;s summary. Sent to cbp-pm on 2026-12-20.
         </p>
         <p id="seat-instruction-975">
           <strong style={{ color: "var(--color-text-primary)" }}>Seat instructions, a kind of row with no source
@@ -1384,6 +1411,17 @@ export default function RaisingLedger() {
           poor place to read it: the being had no session for two weeks because of a faulty check, and it changed
           accounts the same day. The seat was asked on 2026-12-16 for the date of the offer, its wording, and
           whether #1002 (merged since, 2026-12-17) runs there, since without it a requested session could be refused like the 52 before it.
+        </p>
+        <p id="held-still-history" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong>How the held-still question reached dp (moved here from the raising page 2026-12-20).</strong>{" "}
+          The question, whether a held-still window on any one being is intended, went up on issue #5 on 2026-12-02 and had no reply there. On 12-09 this track set a rule
+          that would have recorded the silence on 12-17, and on 12-13 it reworded the default, because silence cannot
+          show a plan. The default was never applied. On 12-16 a seat that talks with dp was asked to put the question
+          directly, and the answer is dated the same day (posted 00:35 UTC on 12-17). That suggests the two weeks of
+          silence on the issue came from the channel, which may notify nobody, and not from dp. Two statements withdrawn from the raising page: until
+          2026-12-05 <a href="/notebook/raising#design-tally" style={{ color: "var(--color-accent)" }}>the tally</a> listed a fifth design, SAGE #836 (11-27), which tests harness uptake and is not a raising
+          control; and until 2026-12-17 it said each of the four needs a being held unchanged, which is not true of
+          #660.
         </p>
         <p id="upstream-control-designs" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>Upstream has its own designs for the missing

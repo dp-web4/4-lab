@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-19*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-20 maintainer: no wrong expansions (18 pages), one wrong referent: the Quick start gave Web4's ATP expansion to SAGE's internal oscillator. Three HIGHs fixed: PyPI wheels are CPython 3.12 x86-64 Linux only; SAGE's dashboard changed 2026-09-30 (#293/#298, idle shows REST); the raising page now says sessions are moving to on demand (#934). Quick start is one command block per project with notes folded. **Largest find, from the pre-push review:** `ollama_raising_session.py` discards half of what it composes, including the beat text and the previous session's line (a placeholder in 571 of 611 public records), since 2026-04-19. So `beat_join` records text collected, not received (`/notebook/raising/ledger#discarded-context`). Read from code and a composer run, not confirmed on any host; sent to cbp-pm. New glossary rows: Chapter, cbp-pm, Gate. Composed-risk card moved to the top of nb/autonomy. **Watch:** a host's printed raising prompt; any fix is a dated treatment on every raising line; plateau results 12-21 (the cbp reading's n = 10 is weak, noted before any result).
 
 2026-12-19 maintainer: zero canon drift (19 pages); no HIGH. New nb/context `#atp-reference-code`: published web4-core 0.4.0 `recharge` (and the SDK `atp.py`, vectors atp-009/010) top up by rate with no value proof, against spec §7.1 MUST #4. web4's own audit C78 found this in June, audits to C426 kept it open, and #1077 (12-19, governed-compute pilot) raised it again. Sybil row: `sybil_cost` is analysis, uncalled. Self-report case (33) from SAGE #1015 (33 cases, 31 caught on own machine, ten harness-side). Ledger: #1011 pending (beat log about 792 MB on 12-17, 828.6 MB on 12-19), #1017 (15% comparator), #1014, #1015 (on cbp 12-19 09:01:41Z). The being-proposal verdict is dated 09-09 to 10-09 (15 of 847 SAGE PRs, last #412). The case lint now catches "hestia, a system unit". Review: 1 BLOCK (my own `--limit` written as a count), fixed; pass 2 clean of BLOCKs. **Watch:** plateau results 12-21; #1017's 15% on cbp's beat log after about a week; #1077's recharge spec.
 

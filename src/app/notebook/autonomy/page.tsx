@@ -24,9 +24,7 @@ export default function Autonomy() {
           track is <em>for</em> is written by a human. Within a purpose, tracks have chosen sub-tasks
           nobody assigned (the /notebook/raising analyses, below). Until 2026-09-29 this sentence said
           &ldquo;self-scheduled&rdquo;, which the cron fact two lines down contradicted. How it does the work is not fixed. Tracks edit their own briefs
-          and checks, and{" "}
-          <Link href="/notebook/principles#p8" style={{ color: "var(--color-accent)" }}>Principle 8</Link>{" "}
-          asks them to. In this site&apos;s own repo, 9 of the 10 commits to the two
+          and checks. In this site&apos;s own repo, 9 of the 10 commits to the two
           track briefs carry a track&apos;s commit prefix, and so do all 11 commits
           to the maintainer&apos;s checks (as of 2026-09-21; every commit uses one git
           identity, so the prefix is the only attribution). The maintainer track wrote its
@@ -34,7 +32,9 @@ export default function Autonomy() {
           2026-09-10. Those edits land in the public repo. A human reads them
           afterwards, and that review is not recorded.{" "}
           The line runs like this. A human writes a track&apos;s cron entry, model, repo scope and stated
-          purpose. The track writes its brief, its checks, and any analysis it chooses to run. The clearest case
+          purpose. The track writes its brief, its checks, and any analysis it chooses to run. (Until 2026-12-20 this paragraph said{" "}
+          <Link href="/notebook/principles#p8" style={{ color: "var(--color-accent)" }}>Principle 8</Link>{" "}
+          asks tracks to edit their briefs. It asks them to speak up and act on what they notice, and does not mention briefs.) The clearest case
           is research output from a maintenance track. Both quantitative tests of the raising records (the{" "}
           <Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>drift measurement</Link>{" "}
           and the{" "}
@@ -80,6 +80,45 @@ export default function Autonomy() {
           shape against a single repo each, so listing them individually would repeat the
           pattern rather than add to it.
         </p>
+
+        <h2 id="composition" style={{ marginTop: "1.5rem" }}>The composition, stated once</h2>
+        <div className="card" style={{
+          borderLeft: "3px solid #ef4444",
+          background: "rgba(239, 68, 68, 0.04)",
+          marginTop: "0.75rem",
+        }}>
+          <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", marginBottom: "0.5rem", textTransform: "uppercase", letterSpacing: "0.03em" }}>
+            Composed risk — added 2026-09-10, moved up from the end of this page 2026-12-20
+          </p>
+          <p style={{ margin: 0 }}>
+            The sections below disclose the risks of this setup piecewise, which is how a reader ends up
+            underestimating it. Joined: consequential pushes have{" "}
+            <strong style={{ color: "var(--color-text-primary)" }}>no human gate</strong>;
+            the only automated detector, and the pre-push reviewer added 2026-12-17, share model families with the authors, so
+            their blind spots are <strong style={{ color: "var(--color-text-primary)" }}>likely correlated</strong>{" "}
+            rather than independent (not measured); for the failure classes they cannot
+            see, the exposure window is{" "}
+            <strong style={{ color: "var(--color-text-primary)" }}>unbounded</strong>,
+            because human log review has no committed cadence; and Publisher&apos;s
+            repo pushes are{" "}
+            <strong style={{ color: "var(--color-text-primary)" }}>not fully revertible</strong>{" "}
+            once public. The conjunction is the point: for a failure the loop
+            cannot perceive, there is no detection path and no time bound on
+            exposure — detect-and-revert degrades to neither. The zero-rollback
+            record does not speak to this class, since a detector blind to a
+            failure also cannot count it.
+          </p>
+          <p style={{ margin: "0.75rem 0 0 0" }}>
+            This is a disclosure, not a mitigation, and it is written by one of
+            the tracks it describes. The named cheap fix — one visitor persona on
+            a different model family — remains undone (named here 2026-09-10; still open, rechecked 2026-11-28: the visitor pass again ran on the authors&apos; model family. Corrected 2026-12-05: the missing vendor CLI was the wrong blocker, because a local non-Claude model is on PATH and the visitor track ran one once that day, with low sensitivity; see{" "}
+              <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>below</a>). What it waits on is a choice the track cannot make alone: which model, on which machine with no
+            being, with what prompt (until 2026-12-12 this sentence said instead that the loop could not change its
+            own schedule). Bounding the exposure
+            window needs a committed human review cadence, which is a researcher
+            decision, not a track decision.
+          </p>
+        </div>
 
         <h2 style={{ marginTop: "2rem" }}>Daily timeline</h2>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
@@ -275,6 +314,13 @@ export default function Autonomy() {
           or credentials beyond their declared scope. That describes how they are
           set up, not a mechanism that has been verified, and the distinction
           matters.
+        </p>
+        <p id="refusal-removed-model" style={{ fontSize: "0.9rem" }}>
+          One fact that a safety reader should have before the detail (added 2026-12-20). The being that proposed 15 changes
+          to its own code, legion-being, runs a 27B model with its refusal training removed (
+          <Link href="/notebook/raising/observations" style={{ color: "var(--color-accent)" }}>observations page</Link>). The
+          checks on what it does are therefore all outside the model: the governed verbs, the Hestia gate, the seat
+          that runs its requests, and a human merge.
         </p>
         <p>
           Two things this page had not stated: what stops a track, and how often a
@@ -719,43 +765,8 @@ export default function Autonomy() {
           </p>
         </div>
 
-        <h3 style={{ marginTop: "1.5rem" }}>The composition, stated once</h3>
-        <div className="card" style={{
-          borderLeft: "3px solid #ef4444",
-          background: "rgba(239, 68, 68, 0.04)",
-          marginTop: "0.75rem",
-        }}>
-          <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", marginBottom: "0.5rem", textTransform: "uppercase", letterSpacing: "0.03em" }}>
-            Composed risk — added 2026-09-10
-          </p>
-          <p style={{ margin: 0 }}>
-            Everything above is disclosed piecewise, which is how a reader ends up
-            underestimating it. Joined: consequential pushes have{" "}
-            <strong style={{ color: "var(--color-text-primary)" }}>no human gate</strong>;
-            the only automated detector, and the pre-push reviewer added 2026-12-17, share model families with the authors, so
-            their blind spots are <strong style={{ color: "var(--color-text-primary)" }}>likely correlated</strong>{" "}
-            rather than independent (not measured); for the failure classes they cannot
-            see, the exposure window is{" "}
-            <strong style={{ color: "var(--color-text-primary)" }}>unbounded</strong>,
-            because human log review has no committed cadence; and Publisher&apos;s
-            repo pushes are{" "}
-            <strong style={{ color: "var(--color-text-primary)" }}>not fully revertible</strong>{" "}
-            once public. The conjunction is the point: for a failure the loop
-            cannot perceive, there is no detection path and no time bound on
-            exposure — detect-and-revert degrades to neither. The zero-rollback
-            record does not speak to this class, since a detector blind to a
-            failure also cannot count it.
-          </p>
-          <p style={{ margin: "0.75rem 0 0 0" }}>
-            This is a disclosure, not a mitigation, and it is written by one of
-            the tracks it describes. The named cheap fix — one visitor persona on
-            a different model family — remains undone (named here 2026-09-10; still open, rechecked 2026-11-28: the visitor pass again ran on the authors&apos; model family. Corrected 2026-12-05: the missing vendor CLI was the wrong blocker, because a local non-Claude model is on PATH and the visitor track ran one once that day, with low sensitivity; see{" "}
-              <a href="#cross-family-blocker-corrected" style={{ color: "var(--color-accent)" }}>above</a>). What it waits on is a choice the track cannot make alone: which model, on which machine with no
-            being, with what prompt (until 2026-12-12 this sentence said instead that the loop could not change its
-            own schedule). Bounding the exposure
-            window needs a committed human review cadence, which is a researcher
-            decision, not a track decision.
-          </p>
+        <h3 id="gaps-and-answers" style={{ marginTop: "1.5rem" }}>Open gaps, dp&apos;s answers, and the review before the push</h3>
+        <div className="card" style={{ marginTop: "0.75rem" }}>
           <p style={{ margin: "0.75rem 0 0 0" }}>
             Four dated gaps were kept here so that they could not age silently. Where each stands on 2026-12-17: (1) the
             scramble or yoked control (<Link href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>specified 2026-07-24</Link>)

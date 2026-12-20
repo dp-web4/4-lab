@@ -186,7 +186,7 @@
       "page": "src/app/notebook/raising/page.tsx",
       "status": "present",
       "pattern": "ninth confound",
-      "why": "Since 2026-09-05 (SAGE 06850092d) the raising runner adds the being's latest heartbeat text, written under the fleet-wide BEING_POSTURE.md, to the session's experiential context; beat_join records it. Public records: CBP 28/30, Nomad gemma4 1/37, pub 0/65. Unrecorded on the site for five weeks until 2026-10-08."
+      "why": "Since 2026-09-05 (SAGE 06850092d) the raising runner adds the being's latest heartbeat text, written under the fleet-wide BEING_POSTURE.md, to the session's experiential context; beat_join records it. Public records: CBP 28/30, Nomad gemma4 1/37, pub 0/65. Unrecorded on the site for five weeks until 2026-10-08. Corrected 2026-12-20: the runner discards that text before sending, so the join is recorded, not received; the confound now rests on the posture and on sessions feeding beats."
     }
   ],
   "withdrawn": [
@@ -1952,6 +1952,67 @@
       "withdrawn": "2026-12-19",
       "pattern": "Supported, with mediation\\.",
       "why": "The verdict had no date. The 15 legion-being PRs run 2026-09-09 to 10-09 and are all the *-being/ branches in SAGE's PRs as of 12-19 (gh pr list over all 847 SAGE PRs; a head:legion-being search gives the same 15), so the verdict is dated to that window (visitor P4, 2026-12-19)."
+    },
+    {
+      "id": "sage-dashboard-atp-gauge-expansion",
+      "withdrawn": "2026-12-20",
+      "pattern": "ATP \\(Allocation Transfer Packet\\) gauge",
+      "why": "SAGE's dashboard gauge is 'ATP (internal)', an oscillator, not Web4's ATP (SAGE #291, #294, 2026-09-30; visitor P3, 2026-12-20)."
+    },
+    {
+      "id": "sage-idle-daemon-shows-wake",
+      "withdrawn": "2026-12-20",
+      "pattern": "idle daemon in WAKE",
+      "why": "Since SAGE #293 (2026-09-30) a daemon nothing has reported to shows REST with source 'startup' (activity.rs; visitor P3, 2026-12-20)."
+    },
+    {
+      "id": "web4-python-installs-directly",
+      "withdrawn": "2026-12-20",
+      "pattern": "core packages,? (which|now) install directly|crates\\.io and PyPI with no clone",
+      "why": "PyPI holds one cp312 manylinux_2_34_x86_64 wheel per package and no sdist; pip on other Pythons or platforms finds nothing (tested 2026-12-20; visitor P1)."
+    },
+    {
+      "id": "principle-8-asks-tracks-to-edit-briefs",
+      "withdrawn": "2026-12-20",
+      "pattern": "Principle 8 asks them to",
+      "unless": "Until 2026-12-20 this row said",
+      "why": "Principle 8 asks for speaking up and acting on what is noticed. It does not mention briefs or checks (visitor P2, 2026-12-20)."
+    },
+    {
+      "id": "snarc-decides-what-is-kept-everywhere",
+      "withdrawn": "2026-12-20",
+      "pattern": "Salience-gated memory — five dimensions decide what is kept",
+      "why": "In the Rust daemon SNARC has decided nothing since SAGE #293 (2026-09-30); the raising runner and the Claude Code plugin still gate on it (visitor P3, 2026-12-20)."
+    },
+    {
+      "id": "chapter-ledger-holds-member-signature",
+      "withdrawn": "2026-12-20",
+      "pattern": "each act signed with the member.s key and witnessed by the society",
+      "why": "The hub checks the member's signature on arrival and keeps only its own (web4 #994; Witness row). One merged exception, web4 #1064 (visitor P2, 2026-12-20)."
+    },
+    {
+      "id": "developmental-language-because-it-fits",
+      "withdrawn": "2026-12-20",
+      "pattern": "developmental language because it fits",
+      "why": "Stated as settled what the claims table calls a working hypothesis (visitor P4, 2026-12-20)."
+    },
+    {
+      "id": "metabolic-same-five-kernel-and-daemon",
+      "withdrawn": "2026-12-20",
+      "pattern": "same five in the Python kernel and the Rust daemon",
+      "why": "The daemon shows wake, wrap-up, dream, rest, crisis as an activity report since SAGE #293 (2026-09-30)."
+    },
+    {
+      "id": "sensing-load-state-computed-each-session",
+      "withdrawn": "2026-12-20",
+      "pattern": "load state is computed by SAGE loop step 3",
+      "why": "The raising runner builds a constant state line and discards it with the composer's user turn since 2026-04-19 (95e8739c6), and beats show no state since SAGE #294 (2026-09-30)."
+    },
+    {
+      "id": "beat-join-text-reaches-sessions",
+      "withdrawn": "2026-12-20",
+      "pattern": "what the being keeps reaches the next\\s+session|joins the session context \\(beat_join|Lines with no join are the comparison",
+      "why": "ollama_raising_session.py keeps only compose()'s system half; the beat text sits in ExperientialCacheBlock, which goes in the discarded user half. Shown by running the composer from SAGE main with marked blocks (reviewer and maintainer, 2026-12-20)."
     }
   ]
 }

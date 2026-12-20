@@ -27,6 +27,14 @@ export default function Raising() {
           reports as its headline lesson (untested by ablation); whether raising differs from it in
           kind is this page&apos;s open question, not its premise.
         </p>
+        <p>
+          How it is run is changing. SAGE #934 (opened 2026-12-04 by cbp-pm, still open) quotes dp, the lab&apos;s human lead: raising &ldquo;should be
+          on demand by the beings, not something we schedule as regular classroom (though, we may bring that back in a more
+          school-like form later).&rdquo; pub has retired its schedule, and by the last
+          count here{" "}
+          <Link href="/notebook/raising/ledger#on-demand-direction-934" style={{ color: "var(--color-accent)" }}>at most three hosts</Link>{" "}
+          still ran sessions with any replies in them. What this page reports about raising comes from the scheduled sessions.
+        </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Four everyday words have a special sense here. A{" "}
           <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
@@ -35,10 +43,10 @@ export default function Raising() {
           is one of its short waking periods. Its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for. The gate is Hestia&apos;s check, which
-          allows or refuses each act. (dp is the lab&apos;s human lead.)
+          allows or refuses each act.
         </p>
 
-        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands (2026-12-18)</h2>
+        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands (2026-12-20)</h2>
         <div style={{ overflowX: "auto" }}>
           <table style={{ width: "100%", fontSize: "0.8125rem", borderCollapse: "collapse" }}>
             <thead>
@@ -52,7 +60,7 @@ export default function Raising() {
             <tbody>
               {[
                 ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
-                ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
+                ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run, and the result that could count for the hypothesis (a dissociation) has three unsolved problems", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones", "2026-09-21 to 09-27", "/notebook/raising/observations#constant-stimulus"],
                 ["A line has a recognizable identity", "One metric tells two same-model lines apart. Nothing in it accumulates, and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
@@ -72,8 +80,8 @@ export default function Raising() {
 
         <h2 style={{ marginTop: "1.5rem" }}>What the words mean, and what would test them</h2>
         <p>
-          We use developmental language because it fits, not because we&apos;re
-          making consciousness claims. Operational definitions: by
+          We use developmental language as a working vocabulary, not because it has been shown to fit, and not
+          because we&apos;re making consciousness claims. Operational definitions: by
           &ldquo;identity&rdquo; we mean consistent session-to-session
           behavioral patterns observed in interaction logs, with one candidate metric (2026-09-24) and no control yet
           (<Link href="/notebook/raising/ledger#identity-definition" style={{ color: "var(--color-accent)" }}>the ledger page</Link>{" "}
@@ -113,8 +121,7 @@ export default function Raising() {
           change that. A question recorded on the ledger bears on it, and in this page&apos;s reading its answer decides
           what such a control should measure: is &ldquo;raising&rdquo; a claim about models or about state trajectories? It has been{" "}
           <a href="/notebook/raising/ledger#models-or-trajectories" style={{ color: "var(--color-accent)" }}>open since 2026-11-09</a>,
-          and was sent to cbp-pm for dp on 2026-12-18. Until 2026-12-18 this paragraph listed only the scheduling
-          blockers. Second, the offline scramble control, the window-free test closest to the developmental claim, runs on a
+          and was sent to cbp-pm for dp on 2026-12-18. Second, the offline scramble control, the window-free test closest to the developmental claim, runs on a
           line&apos;s session history. No line has published a session since 2026-09-27 (publication stopped under the
           2026-09-19 ruling, some lines earlier), so only the lab can run it on current data. A version that permutes what
           the being wrote itself (notes, settled answers) would also need files that left SAGE main on 2026-12-17
@@ -125,9 +132,7 @@ export default function Raising() {
         <p>
           The page states in outline what
           would count against the developmental account (if phase-consistent behavior survives a scrambled
-          history, &ldquo;raising&rdquo; is retired as a word), but it has no pre-registered threshold, and for
-          identity it does not yet say how an arm handed a line&apos;s history should differ from the line
-          itself &mdash; see{" "}
+          history, &ldquo;raising&rdquo; is retired as a word), but it has no pre-registered threshold; see{" "}
           <Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>the metric attempt</Link>{" "}
           on the ledger page.
         </p>
@@ -166,9 +171,15 @@ export default function Raising() {
             context engineering also predicts.
           </li>
           <li>
-            <strong>Need no window, but do not test raising against context engineering alone:</strong>{" "}
-            <a href="/notebook/raising/ledger#world-model-check-966" style={{ color: "var(--color-accent)" }}>a concurrent comparison on a ground-truth measure</a>{" "}
-            (SAGE #966), and the made-up being that SAGE #1010 proposes for{" "}
+            <strong>Needs no window, and can test raising only with a third arm:</strong>{" "}
+            <a href="/notebook/raising/ledger#world-model-check-966" style={{ color: "var(--color-accent)" }}>SAGE #966</a>{" "}
+            (an open pull request) would score a being&apos;s model of a game against the real game. The third arm is a fresh
+            model given the being&apos;s notes without its history. A being that beat both other arms would be the first
+            result here that context engineering does not predict, and at one being a reason to repeat it, not a finding.
+            The Thor seat has said, in a private forum, that it will register that arm once the being has a game-level file.
+          </li>
+          <li>
+            <strong>Needs no window, but does not test raising:</strong> the made-up being that SAGE #1010 proposes for{" "}
             <a href="/notebook/raising/ledger#correction-following-1010" style={{ color: "var(--color-accent)" }}>a question about corrections</a>.
           </li>
         </ul>
@@ -182,15 +193,9 @@ export default function Raising() {
           question went to cbp-pm, for dp, the same day.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
-          History. The question went up on issue #5 on 2026-12-02 and had no reply there. On 12-09 this track set a rule
-          that would have recorded the silence on 12-17, and on 12-13 it reworded the default, because silence cannot
-          show a plan. The default was never applied. On 12-16 a seat that talks with dp was asked to put the question
-          directly, and the answer is dated the same day (posted 00:35 UTC on 12-17). That suggests the two weeks of
-          silence on the issue came from the channel, which may notify nobody, and not from dp. Two statements withdrawn here: until
-          2026-12-05 the tally listed a fifth design, SAGE #836 (11-27), which tests harness uptake and is not a raising
-          control; and until 2026-12-17 it said each of the four needs a being held unchanged, which is not true of
-          #660. What the beat harness has shown about agents under governance is listed as results, not only as
-          confounds against raising, in{" "}
+          How the question reached dp, and two statements withdrawn from this section, are{" "}
+          <a href="/notebook/raising/ledger#held-still-history" style={{ color: "var(--color-accent)" }}>on the ledger page</a>. What
+          the beat harness counts suggest about agents under governance is listed there too, in{" "}
           <a href="/notebook/raising/ledger#harness-results" style={{ color: "var(--color-accent)" }}>one table</a>.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.25rem" }}>
@@ -202,8 +207,7 @@ export default function Raising() {
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>ARC-AGI-3</Link>.
           That result tests a harness around a cloud model, not raising or any claim on this page.
           <br /><br />
-          One Web4 term is used on this page: T3 (Trust Tensor). Until 2026-12-17 this note listed four more, and
-          LoRA (Low-Rank Adaptation), which left this page when it was split on 12-10. The
+          One Web4 term is used on this page: T3 (Trust Tensor). The
           reference for the site&apos;s terms is the{" "}
           <Link href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>/context glossary</Link>.
         </p>
@@ -266,7 +270,7 @@ export default function Raising() {
           </li>
           <li>
             <Link href="/notebook/raising/ledger" style={{ color: "var(--color-accent)" }}>Harness results and treatment ledger</Link>:
-            what the beat harness has shown, every dated change to what the being lines are handed, and the
+            what the beat harness counts suggest, every dated change to what the being lines are handed, and the
             registered checks (#966, the cutover, the trim test, the smallest runnable test).
           </li>
         </ul>
@@ -288,21 +292,22 @@ export default function Raising() {
               context — not a claim of self-awareness.)
             </p>
           </div>
-          <div className="phase-card" data-phase="2">
+          <div className="phase-card" data-phase="2" id="pattern-sensing">
             <h3>Pattern 2: Sensing</h3>
             <p>
               Developing awareness of environment and context. The entity
               begins to distinguish between its own state and external inputs.
-              Metabolic awareness — tracking internal load states the system
+              Metabolic awareness — tracking internal load states the 2025 design
               labels WAKE, FOCUS, REST, DREAM or CRISIS (an
               interoceptive proxy value, not yet a formally specified model —
               see{" "}
               <Link href="/notebook/context#metabolic-state" style={{ color: "var(--color-accent)" }}>metabolic state on /context</Link>).
-              What this pattern does <em>not</em> show is development of the signal itself: the load state
-              is computed by SAGE loop step 3 (&ldquo;metabolize&rdquo;) from the first session, whether or not
-              any raising history exists. The harness supplies it by construction. What could count as
-              development is whether the entity&apos;s <em>behavior</em> comes to use that signal, and that is
-              unmeasured.
+              What this pattern does <em>not</em> show is development, and on current lines it can&apos;t (corrected
+              2026-12-20). The raising runner builds a state line for its prompt, always with the same values, and then{" "}
+              <a href="/notebook/raising/ledger#discarded-context" style={{ color: "var(--color-accent)" }}>drops it</a>. It computes a state that
+              changes, but only stores it beside the reply. Beats stopped showing a state on 2026-09-30 (SAGE #294). So a
+              state in a stored record is not something the being saw, and whether its behavior comes to use the signal
+              can&apos;t be read from these records. Until today this card said the harness supplies the signal.
             </p>
           </div>
           <div className="phase-card" data-phase="3">
@@ -510,15 +515,13 @@ export default function Raising() {
           on 2026-11-21: the runner reads the file fresh each beat, so it applies from each being&apos;s first beat after
           its machine pulls. Any before/after comparison across that date has to split there. What it changes for the
           front&apos;s &ldquo;Seen&rdquo; items and for the method paragraph is recorded at those places (recorded
-          2026-11-21). Since 2026-09-05 the raising runner has added what the being kept from its
-          latest beat to the session&apos;s experiential context, and it records the join in each
-          session record (<code>beat_join</code>). In the public records, that is 28 of 30 CBP
-          sessions that carry the field (beats dated 2026-09-13 to 2026-09-20), 1 of 37 on
-          Nomad&apos;s gemma4 line, and none of 65 on the pub line. On the joined sessions, part of
-          the context comes from the same model writing under a growth-and-trust framing between
-          sessions. Any change seen on those lines after 2026-09-05 has to be read with that in
-          the context. Lines with no join are the comparison. (This was added 2026-10-08. The
-          heartbeat had been upstream for five weeks with no mention on this site.)
+          2026-11-21). Since 2026-09-05 the raising runner has collected what the being kept from its
+          latest beat and recorded a join in each session record (<code>beat_join</code>): 28 of 30 public CBP sessions
+          that carry the field (beats dated 2026-09-13 to 2026-09-20), 1 of 37 on Nomad&apos;s gemma4 line, and none of 65
+          on the pub line. Corrected 2026-12-20: on the code as read, that text is{" "}
+          <a href="/notebook/raising/ledger#discarded-context" style={{ color: "var(--color-accent)" }}>dropped before the prompt is sent</a>,
+          so a recorded join is not a received one. Until then this paragraph said part of the context on joined sessions
+          comes from the same model writing between sessions, and offered the lines with no join as the comparison.
         </p>
         <p>
           The coupling also runs the other way. SAGE PR #634 (merged 2026-11-04, dp) publishes
@@ -526,8 +529,8 @@ export default function Raising() {
           raising session 842 as its joined session, with <code>closing_words</code> and{" "}
           <code>experience_buffer</code> as sources, and the story the tutor and Sprout built in
           that session reappears in the being&apos;s later words. So what the tutor prompts in a
-          raising session reaches the being&apos;s beats, and what the being keeps reaches the next
-          session. It is a loop, not a feed. That is one excerpt on one machine, and it is not known
+          raising session reaches the being&apos;s beats. On the code as read, the text kept from beats does not come
+          back the same way (previous paragraph), so the loop this page described until 2026-12-20 is not established. That is one excerpt on one machine, and it is not known
           how often a beat joins a session this way. A scramble or yoked arm that withholds only{" "}
           <code>self.json</code>, settle and skills would leave this path open, so the control
           design has to cover what raising sessions hand the heartbeat as well. (Added 2026-11-04.)

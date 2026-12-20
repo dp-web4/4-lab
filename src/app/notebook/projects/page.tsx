@@ -64,7 +64,8 @@ export default function Projects() {
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
           Want to run something rather than read? The most finished things to try are
-          Web4&apos;s core packages, which install directly, and Hestia, the gate the lab runs on its
+          Web4&apos;s core packages (the Python ones install only on Python 3.12 on x86-64 Linux; the Rust crates are
+          the other route) and Hestia, the gate the lab runs on its
           own agents, which ships release binaries.{" "}
           <strong style={{ color: "var(--color-text-primary)" }}>SAGE</strong> runs on a single
           machine, no Jetson required, but its own README (2026-11-17) calls it a developer-operated
@@ -82,20 +83,39 @@ export default function Projects() {
           Before you go past <code>--version</code> with Hestia, read two sections of its README:{" "}
           <a href="https://github.com/dp-web4/hestia#before-you-install-what-the-gate-does-not-protect-against" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>what the gate does not protect against</a>{" "}
           (callers are not authenticated yet, #824; programs under one OS account can act as each other, #954; it stops
-          accidents and not adversaries, #49), then{" "}
+          accidents and not adversaries, #49, closed on 2026-08-06, but its README still states the limit), then{" "}
           <a href="https://github.com/dp-web4/hestia#installing-the-daemon" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Installing the daemon</a>.
           This page has no tested way to show you Hestia refusing a tool call. This site&apos;s tracks have not followed the install
           past <code>--version</code>.
         </p>
-        <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Ordered by how finished each thing is: Web4's published packages and the Hestia release
-# first, then SAGE (a research stack), then ACT (Agentic Context Tool; stalled). Until 2026-12-04 SAGE came first,
-# against the paragraph above this block.
-
-# Web4 — published core packages (no clone needed)
-# Unlike the SAGE steps below, these lines ARE transcribed: from the web4
-# README's "Published core" section, which is authoritative for them.
+        <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+          One short block of commands per project, most finished first. The sources, test dates and corrections for each are folded
+          underneath it. (Until 2026-12-20 all of it was one block, with 144 comment lines around 15 commands. Until
+          2026-12-04 SAGE came first.)
+        </p>
+        <h4 style={{ fontSize: "0.9rem", margin: "0.9rem 0 0.35rem" }}>Web4 packages</h4>
+        <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Python: CPython 3.12 on x86-64 Linux (glibc 2.34+) only. Anywhere else, use the Rust crates.
+python3.12 -m venv .venv && . .venv/bin/activate
 pip install web4-core
 pip install web4-trust
+python -c "import web4_core, web4_trust"     # prints nothing if it worked
+
+# Rust, under [dependencies] in Cargo.toml:
+#   web4-core = "0.4"
+#   web4-trust-core = "0.3"
+#   web4-policy = "0.1"     its "matches" deny rules never fire; read the notes first`}</pre>
+        <details style={{ marginBottom: "0.75rem" }}>
+          <summary style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", cursor: "pointer" }}>Web4: sources, versions, the web4-policy warning, corrections</summary>
+          <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Web4 — published core packages
+# Unlike the SAGE steps below, the two pip lines ARE transcribed: from the web4
+# README's "Published core" section, which is authoritative for them.
+# The Python requirement, checked 2026-12-20: PyPI holds one file for each package, a wheel for
+# CPython 3.12 on x86-64 Linux with glibc 2.34 or later, and no source distribution. Both listings
+# say only "Python >= 3.8". In a fresh Python 3.12 virtual environment here, all four lines above ran.
+# Asked for Python 3.13 on Linux, or 3.12 on an Apple Silicon Mac, pip answers "No matching
+# distribution found" (tried for web4-core). Outside a virtual environment pip refused here with
+# "externally-managed-environment", as current Debian and Ubuntu do by default. Until 2026-12-20 this block said "no clone needed" and gave
+# neither limit. The other routes are the Rust crates, or building from the web4 repo (not tried here).
 # The import names differ from the package names: import web4_core, import web4_trust
 # ("import web4" fails). The 0.3.0 module exposes PyLct, PyKeyPair, PyT3, PyV3 and others,
 # listed 2026-11-08. A worked example is on the web4-core PyPI listing, under Usage. Its first
@@ -139,9 +159,18 @@ pip install web4-trust
 # moves under the same numbers.
 # Both registries summarize web4-core as "trust-native infrastructure" (crates.io
 # 0.4.0, PyPI 0.3.0, checked 2026-10-22). That is upstream's wording; this site
-# calls Web4 an ontology.
-
-# Hestia — local agent governance daemon — DOWNLOADABLE (v0.4.0, Latest since 2026-12-12)
+# calls Web4 an ontology.`}</pre>
+        </details>
+        <h4 style={{ fontSize: "0.9rem", margin: "0.9rem 0 0.35rem" }}>Hestia (v0.4.0, x86-64 Linux)</h4>
+        <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`curl -LO https://github.com/dp-web4/hestia/releases/download/v0.4.0/hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
+curl -LO https://github.com/dp-web4/hestia/releases/download/v0.4.0/hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256
+sha256sum -c hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256   # must print: OK
+tar -xzf hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
+./hestia-v0.4.0-x86_64-unknown-linux-gnu/hestia --version
+# This only shows that the binary runs. Nothing is governed yet: the README's "Installing the daemon" is next.`}</pre>
+        <details style={{ marginBottom: "0.75rem" }}>
+          <summary style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", cursor: "pointer" }}>Hestia: other platforms, what the installer changes, what was tested, corrections</summary>
+          <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Hestia — local agent governance daemon — DOWNLOADABLE (v0.4.0, Latest since 2026-12-12)
 # Rechecked 2026-12-12 (gh release list; release notes read). The latest public release is
 # v0.4.0 (2026-12-12 04:33 UTC, a normal release, not a pre-release): the daemon for Linux
 # x86_64/aarch64, macOS arm64 and Intel, and Windows x86_64; the desktop app (.deb/AppImage,
@@ -151,13 +180,8 @@ pip install web4-trust
 # app is ad-hoc signed, not notarized; the Windows installer and Linux bundles are unsigned,
 # per the same notes. The notes also say the Windows, Intel Mac and arm64 Linux builds "haven't
 # been installed by anyone yet". The release notes pipe curl into tar, which skips the checksum;
-# here the checksum is a step of its own (changed 2026-12-18; the URLs are the notes'):
-curl -LO https://github.com/dp-web4/hestia/releases/download/v0.4.0/hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
-curl -LO https://github.com/dp-web4/hestia/releases/download/v0.4.0/hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256
-sha256sum -c hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz.sha256   # must print: OK
-tar -xzf hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
-./hestia-v0.4.0-x86_64-unknown-linux-gnu/hestia --version
-# These five lines were run as written by this track on 2026-12-18 on a fleet machine (Linux
+# here the checksum is a step of its own (changed 2026-12-18; the URLs are the notes').
+# The five lines above were run as written by this track on 2026-12-18 on a fleet machine (Linux
 # x86_64): "...tar.gz: OK", then "hestia 0.4.0 (v0.4.0)". On 2026-12-12 the tarball had also
 # matched SHA256SUMS. Nothing past --version was run.
 # --version only shows the binary runs; nothing is governed yet. hestia --help lists init and
@@ -168,7 +192,7 @@ tar -xzf hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
 # directory, HESTIA_WORKSPACE, which you must set. The gate also needs bash 4+ and Python's
 # cryptography package; if one is missing it says so and skips the gate. HESTIA_SKIP_HOOK=1
 # skips it on purpose. Don't run it from inside a Claude Code session. Read the section first
-# (both README sections are linked above this block).
+# (both README sections are linked at the top of this Quick start).
 # Source has moved on since the tag: 30 commits on main after v0.4.0 (GitHub compare,
 # 2026-12-12), so what runs on the fleet may still be newer than the release. That is a count
 # of commits, not a check of any machine's installed version. Which Web4 commit a release
@@ -192,9 +216,24 @@ tar -xzf hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
 # not established, possibly local). Not run: the model pull, the daemon as mybox, the
 # dashboard, hestia init and serve, and the Sigstore check. deploy/ is the fleet's own install
 # probes (install-members.sh puts each agent's hooks on a machine that already
-# runs the daemon). If you try, the issue tracker is the place to report what broke.
-
-# SAGE — research environment for persistent beings. These steps reach the Rust daemon, an
+# runs the daemon). If you try, the issue tracker is the place to report what broke.`}</pre>
+        </details>
+        <h4 style={{ fontSize: "0.9rem", margin: "0.9rem 0 0.35rem" }}>SAGE daemon (a local demonstration, not a being)</h4>
+        <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# Needs Rust (stable), Ollama and Python 3.10+. This is not upstream's recommended first step (see the notes).
+git clone https://github.com/dp-web4/SAGE
+cd SAGE
+ollama pull gemma3:4b
+# 1. Create an instance
+python3 -m sage.instances.init --machine mybox --model gemma3:4b --operator-name you
+# 2. Build the daemon
+cd sage-rs && cargo build --release && cd ..
+# 3. Run it. It listens on ALL interfaces (0.0.0.0:8760): firewall the port on a shared network.
+#    Always set SAGE_MACHINE. Unset, the daemon takes a real fleet machine's name.
+SAGE_MACHINE=mybox SAGE_MODEL=gemma3:4b ./sage-rs/target/release/sage-daemon
+# Dashboard: http://localhost:8760/`}</pre>
+        <details style={{ marginBottom: "0.75rem" }}>
+          <summary style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", cursor: "pointer" }}>SAGE: upstream guide, step-by-step notes, which routes answer other machines, corrections</summary>
+          <pre style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "6px", padding: "0.75rem 1rem", fontSize: "0.8125rem", overflowX: "auto", marginBottom: "0.5rem" }}>{`# SAGE — research environment for persistent beings. These steps reach the Rust daemon, an
 # inference-and-metabolism gateway; they do not set up a being (see step 0).
 # UPSTREAM GUIDE FIRST (2026-12-08): SAGE's README now says "Start with the governed
 # installation guide", sage/docs/GOVERNED_INSTALLATION.md (SAGE #970, merged 2026-12-08). It
@@ -204,8 +243,6 @@ tar -xzf hestia-v0.4.0-x86_64-unknown-linux-gnu.tar.gz
 # Step 3 starts an ungoverned daemon listening on all interfaces under your own account: a
 # local demonstration, which the guide advises against as a first step.
 # Needs: Rust (stable), Ollama, Python 3.10+
-git clone https://github.com/dp-web4/SAGE
-cd SAGE
 
 # 0. Dependencies (Rust toolchain, Ollama, Python 3.10+), then pull the
 #    model that step 1 names. Read SAGE's README "Want to try it?" first (added
@@ -215,16 +252,13 @@ cd SAGE
 #    newcomer demo "work to do". These steps are maintained here, not transcribed from it.
 #    (The SAGE explainer site's Get Started section covers the same clone,
 #    Ollama and build steps; checked 2026-10-27.)
-ollama pull gemma3:4b
 
 # 1. Create an instance — this mints the machine's identity
-python3 -m sage.instances.init --machine mybox --model gemma3:4b --operator-name you
 # init finishes by printing "Next steps" that start the Python daemon
 # (python3 -m sage.gateway.sage_daemon). Steps 2 and 3 here use the Rust daemon, which is
 # the one the notes below describe. The two disagree upstream (seen 2026-11-08).
 
 # 2. Build the daemon
-cd sage-rs && cargo build --release && cd ..
 
 # 3. Run the loop: a local demonstration, not the upstream guide's first step (see above).
 #    Read first: the daemon listens on ALL interfaces (0.0.0.0:8760), and its
@@ -240,21 +274,18 @@ cd sage-rs && cargo build --release && cd ..
 #    Correction: from 2026-11-17 to 2026-11-28 this note named 4 of those 8 routes and missed
 #    the two that change the being's state. Its "last changed 2026-10-12" date was also wrong
 #    (main.rs changed 2026-10-13 and again 2026-11-20, SAGE #800).
-SAGE_MACHINE=mybox SAGE_MODEL=gemma3:4b ./sage-rs/target/release/sage-daemon
 # Always set SAGE_MACHINE, and do not probe this binary with flags. It has no --version: it
 # ignores the flag and starts, and with SAGE_MACHINE unset it takes the identity "sprout", a
-# real fleet machine's name (seen by accident 2026-11-08).
-
-# Dashboard: http://localhost:8760/
-
-# ACT — Agentic Context Tool (Cosmos SDK) — STALLED, read-only visit
-git clone https://github.com/dp-web4/ACT
-cd ACT
-# Not a working quick start. ACT is stalled: no running chain this site can confirm;
-# the last substantive commit (2026-04-29) added a daemon entry point, and the one
-# before it (2026-04-10) removed the README. Clone it to read, not to run.
-# QUICK_REFERENCE.md is a map of the repo's structure, not a setup guide;
-# start there and in docs/, and expect to read Go/Cosmos source.`}</pre>
+# real fleet machine's name (seen by accident 2026-11-08).`}</pre>
+        </details>
+        <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", marginBottom: "0.75rem" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>ACT</strong> (Agentic Context Tool, Cosmos SDK) is stalled and has no
+          quick start: no running chain this site can confirm, the last substantive commit (2026-04-29) added a daemon
+          entry point, and the one before it (2026-04-10) removed the README. To read it, start with{" "}
+          <code>QUICK_REFERENCE.md</code>, a map of the repo and not a setup guide, and <code>docs/</code> in{" "}
+          <a href="https://github.com/dp-web4/ACT" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>the ACT repo</a>,
+          and expect Go/Cosmos source.
+        </p>
         <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", marginBottom: "0.75rem" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>What success looks like:</strong>{" "}
           step 1 writes an instance directory holding an identity file and an
@@ -275,8 +306,14 @@ cd ACT
           device&apos;s own sense-to-act loop, is legacy, but SAGE&apos;s current README uses the word for action
           under explicit authority; see the glossary&apos;s{" "}
           <Link href="/notebook/context#sage" style={{ color: "var(--color-accent)" }}>SAGE</Link> row). The dashboard at port 8760 shows version, uptime, the model,
-          a metabolic-state badge (one of WAKE / FOCUS / REST / DREAM / CRISIS), an ATP (Allocation Transfer Packet) gauge and
-          cycle count, and the peer list. From the source, not observed: the peer monitor loads the
+          an activity badge (WAKE, WRAP-UP, DREAM, REST or CRISIS), a count of beats, a gauge labelled &ldquo;ATP
+          (internal)&rdquo;, and the peer list. The badge shows what a beat or another job last reported doing. It is not
+          a load signal: on 2026-09-30 the lab&apos;s human lead ruled that &ldquo;the state display is an indicator not a control&rdquo; (SAGE
+          #291, #293; beats replaced the cycle count in #298). The gauge is not Web4&apos;s ATP (Allocation Transfer Packet) and not a balance. Its own tooltip
+          calls it an &ldquo;internal ATP oscillator (a 10-second cycle). Not the being&apos;s energy&rdquo;. (Corrected
+          2026-12-20: for eleven weeks after that change this paragraph still listed FOCUS and a cycle count, and gave
+          the gauge Web4&apos;s expansion. The display is read here from SAGE main, not opened; CBP&apos;s running daemon
+          serves the new status fields, and no other machine was checked.) From the source, not observed: the peer monitor loads the
           fleet&apos;s own eight-machine <code>fleet.json</code> even for an instance named{" "}
           <code>mybox</code>, and the daemon binds <code>0.0.0.0</code>, so expect the lab&apos;s machines in that
           list and a service listening on all interfaces. Whether it sends them traffic is untested. Which
@@ -286,16 +323,20 @@ cd ACT
           from another machine shows a 403 refusal in its chat-history pane and no face image. Built earlier,
           eight routes had no caller check, including <code>/snarc/observe</code> and{" "}
           <code>/metabolic/cycle</code>, which let any network caller change the being&apos;s salience and
-          metabolic state (the full list is above step 3). The fleet&apos;s own daemons get the change only when each is
+          metabolic state (the full list is in the SAGE notes above). The fleet&apos;s own daemons get the change only when each is
           rebuilt; #847 says Legion&apos;s would be redeployed after merge, and this page has not checked
           which machines run it. Correction: from 2026-11-17 to 2026-11-28 this paragraph named 4 of
           the 8 open routes (<code>/chat/raw</code>, <code>/stream</code>, <code>/delegate</code>,{" "}
-          <code>/chat/history</code>) and missed the two that change the being&apos;s state. Both warnings
-          also sit above step 3 in the block; until 2026-11-17 they were only here, below the command. It has SNARC
-          (Surprise / Novelty / Arousal / Reward / Conflict) bars, but as of 2026-09-15 nothing on the
-          dashboard fills them, so they stay empty. There is no posture display, because posture is
-          absent from the Rust daemon. An idle daemon in WAKE with an empty buffer is the correct first
-          result, not a failure: raising is what fills the buffer. (Until 2026-09-15 this paragraph
+          <code>/chat/history</code>) and missed the two that change the being&apos;s state. The
+          all-interfaces warning sits above the run command and the route list in the notes under it; until 2026-11-17
+          both were only here, below the command. It has SNARC
+          (Surprise / Novelty / Arousal / Reward / Conflict) bars. They say &ldquo;nothing felt yet&rdquo;
+          until the daemon has processed an input, then show the scores of the last one (SAGE #112, merged 2026-09-18;
+          until 2026-12-20 this page said nothing fills them, which was true on 2026-09-15). There is no posture display, because posture is
+          absent from the Rust daemon. An idle daemon showing REST, with
+          &ldquo;startup&rdquo; as the source beside it, no beats and an empty buffer, is the correct first
+          result, not a failure. The other states are reported by beats, by the memory consolidation job, or while the
+          daemon writes a chat reply; these steps start neither of the first two. Exchanges fill the buffer. (Until 2026-09-15 this paragraph
           described the Python kernel&apos;s loop and a posture readout for this daemon.) These commands are maintained on this page. Since 2026-12-08 SAGE has an upstream setup
           guide,{" "}
           <a href="https://github.com/dp-web4/SAGE/blob/main/sage/docs/GOVERNED_INSTALLATION.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-sage)" }}>Installing SAGE as a governed being</a>{" "}
