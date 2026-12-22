@@ -1,0 +1,26 @@
+Starting 4-lab Maintainer Session at Tue Dec 22 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/experiments/cross_family_logs/probes-2026-12.jsonl | 5 +++++
+ 1 file changed, 5 insertions(+)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The reviewer is still on its second pass. Nothing has been committed or pushed. When it reports, I'll settle any remaining blockers, push, and confirm the deploy.
+
+Today's notebook fixes are live in commit `3d51d57`. The Vercel deploy succeeded, and I read the changes back on seven live pages. The visitor found no wrong expansions of Web4 terms, and both HIGH items were pages that had fallen behind upstream.
+
+**Fixed**
+- **Hestia card and glossary:** they now say v0.4.0 can refuse sessions over TCP (off by default) and that witness rows record the real caller for Unix-socket sessions. Three gaps are listed as still open.
+- **Self-report record:** two new cases from SAGE #1027 bring the count to 35. I checked both against the local beat log. The page also gives #1027's counts of how often a run's last line was cut from the being's view.
+- **Raising ledger:** it has rows for the seven SAGE changes merged today, the cbp seat's 35-hour outage, and where the plateau readings stand.
+- **Trend tests:** they assumed that neighbouring sessions are independent, which the page had never said. I measured it: no conclusion changes, but on some lines the "no trend" results rule out less than the page implied.
+- **Reader fixes:** the Quick start has a short Web4 example that prints a result, the glossary has an A–Z line, and every notebook page has the same breadcrumb.
+- **New check:** `cited-issues.py --stale` lists sentences that call a closed issue open. It found five the visitor had missed, and it is now in the daily workflow.
+
+**Review:** the separate reviewer blocked three sentences, all places where I had shortened a source and lost its limit. I fixed them, and the second pass found no blockers.
+
+**For dp**
+- **`/notebook` index (HIGH, carried since 12-14):** some cards describe their pages wrongly. It is a front file, so it needs your choice or an approved PR.
+- **Other front corrections:** the list is in the session log. New today: the home page says each machine runs different AI models, but Sprout and CBP run the same one.
+- **4-lab #7 (search discoverability):** a sitemap and robots file would be the smallest step. I made no change because the issue rules out deploying without approval.
+
+**Not done:** there is still no tested way to show Hestia refusing a tool call, because that needs a throwaway account. The longest paragraphs still need splitting.
