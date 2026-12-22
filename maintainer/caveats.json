@@ -2013,6 +2013,49 @@
       "withdrawn": "2026-12-20",
       "pattern": "what the being keeps reaches the next\\s+session|joins the session context \\(beat_join|Lines with no join are the comparison",
       "why": "ollama_raising_session.py keeps only compose()'s system half; the beat text sits in ExperientialCacheBlock, which goes in the discarded user half. Shown by running the composer from SAGE main with marked blocks (reviewer and maintainer, 2026-12-20)."
+    },
+    {
+      "id": "hestia-tcp-refusal-not-started",
+      "withdrawn": "2026-12-22",
+      "pattern": "names what #1751 does not yet buy|#1773 \\(open\\)|\\(#1773, open\\)",
+      "why": "hestia #1792 (merged 2026-12-03, in v0.4.0) added serve --refuse-tcp-sessions; #1773 and #1786 closed 2026-12-19 (visitor P3, 2026-12-22)."
+    },
+    {
+      "id": "history-witness-rows-always-token",
+      "withdrawn": "2026-12-22",
+      "pattern": "Its rows carry caller_uid=null and caller_basis",
+      "why": "hestia #1774 (merged 2026-12-03, in v0.4.0): rows carry peercred and the uid for unix-socket sessions (visitor P3, 2026-12-22)."
+    },
+    {
+      "id": "ledger-of-signed-member-acts",
+      "withdrawn": "2026-12-22",
+      "pattern": "record of signed member acts|acts are signed and witnessed in the same chapter ledger",
+      "unless": "until 2026-12-22 this said",
+      "why": "The Hub signs entries and does not keep the member's signature (glossary Chapter ledger row, 2026-12-20; visitor P3, 2026-12-22)."
+    },
+    {
+      "id": "closed-sage-issues-called-open",
+      "withdrawn": "2026-12-22",
+      "pattern": "#976 \\(open\\)|#976, open|#964, open|#718 \\(open|#290 \\(open|#792 is open",
+      "why": "Closed 2026-12-22, 12-15, 11-17, 11-17 and 11-22. Found with cited-issues.py --stale (2026-12-22)."
+    },
+    {
+      "id": "self-report-count-33",
+      "withdrawn": "2026-12-22",
+      "pattern": "holds thirty-three dated cases",
+      "why": "Cases (34) and (35) added 2026-12-22 from SAGE #1027. The count is single-sourced on /notebook/principles."
+    },
+    {
+      "id": "each-card-expands-acronyms",
+      "withdrawn": "2026-12-22",
+      "pattern": "each card expands an acronym where that card first uses it",
+      "why": "The Hestia and ARC-AGI-3 cards do not (visitor P2, 2026-12-22)."
+    },
+    {
+      "id": "gate-two-outcomes",
+      "withdrawn": "2026-12-22",
+      "pattern": "allows or refuses each act",
+      "why": "The gate also warns (glossary Gate row; visitor P2 and P4, 2026-12-22)."
     }
   ]
 }

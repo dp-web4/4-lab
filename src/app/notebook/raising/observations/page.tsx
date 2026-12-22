@@ -31,7 +31,7 @@ export default function RaisingObservations() {
           is one of its short waking periods; its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
-          allows or refuses each act.
+          allows, warns on or refuses each act.
         </p>
         <h2 style={{ marginTop: "2rem" }}>Foundational principles</h2>
 
@@ -160,7 +160,7 @@ export default function RaisingObservations() {
           <Link href="/notebook/context#unfaithful-self-report" style={{ color: "var(--color-accent)" }}>unfaithful self-report</Link>.
           It also notes that a results file still holds four rows no run produced. Its diagnosis is that the
           being&apos;s say (its message) is right and the file record drifts, because the being writes the
-          record after its receipts have left its window. SAGE #718 (open, 11-15) is the same shape: a tool
+          record after its receipts have left its window. SAGE #718 (filed 11-15, closed 11-17) is the same shape: a tool
           call written as message text, marked done in the todo, with no op. Two nearby cases are not in the
           class, because neither is an account of the being&apos;s own acts. #699 (merged 11-14) is a false
           lesson saved with <code>remember</code>: a missing module read as a working-directory problem when
@@ -190,7 +190,7 @@ export default function RaisingObservations() {
           by case, not once for the class. Three more filed mechanisms can hand a being a false belief about its
           own work, all from issue bodies: #724 (closed 11-15; a search for an escaped string answered &ldquo;found
           none&rdquo;, true for the escaped text, read by the being as absence); #287 (an 11-15 case: a file left
-          holding two programs reads as parseable, and which one runs is not said); and #290 (open; on long runs
+          holding two programs reads as parseable, and which one runs is not said); and #290 (closed 11-17; on long runs
           that exit 0, the window cut removes every result line, 6 of 6). They sit next to #656 (<Link href="/notebook/raising/ledger#retired-header" style={{ color: "var(--color-accent)" }}>on the ledger page</Link>). None of
           them is a case in the class: the class is the being&apos;s account, these are what it was shown.
           (Added 2026-11-16.)
@@ -841,7 +841,17 @@ export default function RaisingObservations() {
           not say so. At the corrected cutoff with 80% power (Fisher z approximation, arithmetic on the stated n,
           not a re-run) the tests could reliably detect only a monotonic correlation of about |&rho;| &ge; 0.33 at
           n = 130 and about 0.22 at n = 300, and more where exclusions shrink n. So &ldquo;no corrected
-          trend&rdquo; excludes large trends, not small ones. Records with any unanswered question are excluded: 108
+          trend&rdquo; excludes large trends, not small ones.{" "}
+          <span id="constant-stimulus-autocorrelation">The shuffle test also assumes that neighbouring sessions are independent,</span>{" "}
+          and until 2026-12-22 this page did not say so. Measured that day on the same records, the correlation between one
+          session and the next (lag 1, on ranks, trend removed) runs from &minus;0.25 to +0.31 over the 21 series, and is
+          +0.15 or more in five: words on Legion&apos;s two Gemma 3 stretches (+0.31, +0.22) and on Sprout (+0.16), first person
+          on Sprout (+0.24), and disclaimers on McNugget&apos;s Rust stretch (+0.19). A first-order correction (normal
+          approximation) moves that last trend from p = 0.03 to p = 0.07. McNugget&apos;s first-person rate (0.012) and
+          Legion&apos;s shorter answers (0.03) hardly move, and still miss the corrected cutoff. Where neighbours are correlated,
+          the smallest trend the test could reliably see is larger: at +0.31 and n = 130, about 0.45, not 0.33. So the nulls
+          exclude less there than the figures above say. Slower drift than one session to the next was not measured
+          (<a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/constant_stimulus_autocorrelation.py" style={{ color: "var(--color-accent)" }}>constant_stimulus_autocorrelation.py</a>). Records with any unanswered question are excluded: 108
           of the 1,220 scripted records now in the repo (1,217 at the first run) carry a transport error (&ldquo;Daemon unreachable: HTTP
           Error 502&rdquo;) in place of at least one answer. That leaves McNugget&apos;s
           Gemma 4 12B stretch untestable, because only 4 of its 47 records have all six answers.{" "}

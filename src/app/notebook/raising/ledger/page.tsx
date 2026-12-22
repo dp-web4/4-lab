@@ -23,6 +23,7 @@ const ANCHOR_PAGE: Record<string, string> = {
   "self-report-cases-132": "/notebook/principles",
   "lost-calls-991": "/notebook/principles",
   "self-report-case-1015": "/notebook/principles",
+  "self-report-cut-1027": "/notebook/principles",
 };
 const anchorHref = (a: string) => (ANCHOR_PAGE[a] ?? "") + "#" + a;
 
@@ -55,7 +56,7 @@ export default function RaisingLedger() {
           is one of its short waking periods; its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
-          allows or refuses each act.
+          allows, warns on or refuses each act.
         </p>
         <h2 id="harness-results">What the beat harness counts suggest (added 2026-11-30)</h2>
         <p>
@@ -155,7 +156,7 @@ export default function RaisingLedger() {
           seat (fleet forum; private). It is built around one idea: before acting, write a belief as a check that runs
           against the evidence and fails loudly. Seats were asked to write the prediction, what it measures and which
           decision it feeds before running anything. The review is on 2026-12-21. The
-          readings below are on live beings, registered by their seats, and none has a result yet.
+          readings below are on live beings, registered by their seats, and none had a result when this was written (where they stood on 12-22 is in the next paragraph).
           The cbp seat predicts that on 10 run requests cbp-being&apos;s next statement disagrees with the run&apos;s receipt
           at least 3 times (0 or 1 would refute it). (Added 2026-12-20, before any result: ten cases can&apos;t settle this. If the true
           rate were 17%, the nearest one on record (36 of 215, on a different denominator), 0 or 1 would come up 48% of the time and
@@ -179,6 +180,15 @@ export default function RaisingLedger() {
           more by one. llama3.1:8b,
           pub-being&apos;s model, reached 1 of 10, within its predicted 3 or fewer. The thread&apos;s opening note also states claims about beings
           (&ldquo;Recall changed what beings said, not what they did&rdquo;). The forum gives no count for them here, so they are not recorded as results.
+        </p>
+        <p id="plateau-round-1222">
+          <strong>Where those readings stood on 2026-12-22.</strong> The review day passed, and no review summary was found in
+          the thread. One registered prediction about a being has been scored. Nomad&apos;s seat asked for five checks: one was written, and it does not run as
+          asked. So 0 of 5 ran, and its prediction (at most 2) held. The seat calls this weak evidence, because
+          the one file follows the withdrawn duplicate turn, which asked for a different signature. The cbp seat has scored 1 of its
+          10 cases, with no disagreement so far (it predicted at least 3). The Sprout seat missed its 12-21 post and gave no counts; all of them are due on 12-24. The Legion reading was
+          not run. McNugget&apos;s arm still waits for a go, so by its seat&apos;s own rule the read-only baseline is its row for now. Source: seat
+          notes in the fleet forum (private), 12-22.
         </p>
         <p id="context-tiers-registration">
           A reading for SAGE #955, registered before its flag exists (2026-12-06, after the visitor track&apos;s
@@ -503,6 +513,14 @@ export default function RaisingLedger() {
               ["2026-12-18 01:41Z, 01:52Z (that session’s note says 02:00Z), ~02:25Z", "nomad-being", "Three mentor turns for a registered test: the task, a second task with other entries from another Nomad session that had not read the conversation, and a turn withdrawing it that also commented on the being’s first file. Prompt, schedule and home unchanged. The seat calls the run contaminated", "fleet forum (private), Nomad seats, 2026-12-18", "plateau-round-1218"],
               ["2026-12-19 07:32 merge; on cbp from 09:01:41Z, other hosts not read", "every being that edits files", "Treatment: when a memory_edit refusal quotes a line that is valid code, it now says where the file would stop parsing and shows those lines, instead of saying Python cannot read the line (#1014). In cbp-being’s last 955 beats before the PR, the refusal fired 55 times; in 34 the quoted line compiled on its own, 28 of those over an indented block judged alone. Three times the next act deleted the lines the being had been trying to edit (one of them the case #984 had already fixed). The PR’s measure after deploy: the next act after this refusal, deletion against a corrected edit. Reached cbp at the same beat as #1015. Recorded 2026-12-19", "SAGE #1014 body; cbp beat log", "treatment-ledger"],
               ["2026-12-19 08:06 merge; on cbp from 09:01:41Z, other hosts not read", "every being that settles", "Treatment: a retire_thread refusal naming an entry that has already left the settled list now says so, and how it left (#1015). It follows self-report case (33). The PR counts 22 refusals of this kind in 17,057 beats. Recorded 2026-12-19", "SAGE #1015 body; cbp beat log", "self-report-case-1015"],
+              ["2026-12-20 to 2026-12-22 about 05:00Z", "cbp-being (other seats posted resume notes too)", "Condition change: the cbp seat stopped answering for about 35 hours when its usage limit ran out, so the being’s questions and run requests to the seat waited. The being kept beating. Reported by the seat; not a fault in the being or the harness", "fleet forum (private), cbp seat, 2026-12-22", "treatment-ledger"],
+              ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose beats run scripts", "Treatment: a cut run result now keeps the end of what the script printed, not the end of the sandbox note (#1027, fixes #976). Counts and limits are on the principles page. What to compare after deploy, in the PR’s words, is whether the being “stops inventing rows”", "SAGE #1027 body; cbp beat log", "self-report-cut-1027"],
+              ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being in a conversation", "Treatment: a turn that is still open is no longer cut to 400 characters as already answered (#1026). The ordinary limit per turn still applies (700 at the sparsest setting), and after a long outage an old turn can still be cut. Upstream counted 246 of 1,017 cbp-being beats since 12-03 whose selected seat turn had been cut that way. The PR’s own correction: its example does not show that the cut caused the missed edit", "SAGE #1026 body and comment; cbp beat log", "treatment-ledger"],
+              ["2026-12-22 00:56 merge; on cbp from 03:01:41Z, other hosts not read", "every being in a conversation", "Treatment: an older unanswered turn is offered with its time and what came after it, not as what the speaker last said (#1022). The PR’s measure after merge: beats whose selected turn is older than one already answered, and whether the reply is about the old turn", "SAGE #1022 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-22 00:57 merge; needs a daemon rebuild, not read here", "every being in a conversation, once a speaker uses it", "Possible treatment: a speaker can close its own earlier turns, so finished asks stop being offered (#1023)", "SAGE #1023 body", "treatment-ledger"],
+              ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose runs name the daemon’s port", "Treatment: when a sandboxed run probes the Hestia daemon’s port, the headline says the sandbox has no network and that the daemon had just answered (#1024). Upstream counted 33 such runs on cbp-being from 12-14 to 12-20. The PR’s measure: runs that name the port, per day and per beat", "SAGE #1024 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose runs save files", "Treatment: a run that stops while saving into a missing folder now names the folder (#1028). The old note was the one for a failed read. Upstream counted 31 such stops on cbp-being since 10-19", "SAGE #1028 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-22 00:56 merge; on cbp from 03:01:41Z, other hosts not read", "every being that edits files by line range", "Treatment: the edit receipt names a main loop that the new text dropped, and no longer calls a function removed when the new text defines it (#1021). The false receipt was one real edit on 12-20", "SAGE #1021 body; cbp beat log", "treatment-ledger"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -667,7 +685,7 @@ export default function RaisingLedger() {
           comparison arm too. That makes ten dated changes on cbp-being in 22 days (10-15 to 11-06). (Added 2026-11-06.)
           Outages are condition changes too, and two are on record upstream. hub-being was silent for about 11 hours
           (2026-10-27 19:30 to 10-28 06:27 UTC, 22 beats): the step-1 preflight refused every explore while the seed
-          fitter found nothing to trim, and no intervention was logged (SAGE issue #582, reopened 2026-11-17, open 2026-11-19).
+          fitter found nothing to trim, and no intervention was logged (SAGE issue #582, closed 2026-12-19 after three beings showed no silent refusals).
           mcnugget-being was refused at step 1 on every beat from 2026-11-02 01:14 UTC until SAGE #629 merged on
           2026-11-07 (about five days, same failure class, a gemma4 tokenizer ratio; see the McNugget card on the{" "}
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>fleet record</Link>). #629 changes the preflight for every gemma4 being,
@@ -714,7 +732,7 @@ export default function RaisingLedger() {
           re-derived, and per-seat deploy dates are not published. This page records no being-to-being
           observation, so no reading here changes. Any later reading of how a being answers another being
           from 10-12 has to allow that the reply may not have reached it in its own words. (Added 2026-11-15.)
-          The window has no end date while SAGE #792 is open: on 2026-11-19 two replies addressed to cbp-being were
+          SAGE #792 (closed 2026-11-22) widened the window: on 2026-11-19 two replies addressed to cbp-being were
           missing from that machine&apos;s shared-context checkout, which nothing pulls, until a manual fast-forward
           (#792 body). Until 2026-11-20 this paragraph closed the window at 11-15.
         </p>
@@ -945,7 +963,7 @@ export default function RaisingLedger() {
         </p>
         <p id="retired-header">
           A second case of that shape: the harness made the fault, and the being took it for its own (recorded
-          2026-11-14). The source is SAGE issue #656, opened 2026-11-08 by CBP&apos;s seat and still open. Its
+          2026-11-14). The source is SAGE issue #656, opened 2026-11-08 by CBP&apos;s seat and closed 2026-11-15. Its
           figures come from cbp-being&apos;s scratch files, which are not public, and are not re-derived here.
           When a being retires a file, <code>retire_note</code> writes a two-line markdown header on it, whatever
           the file type. Both lines begin with <code>&gt;</code>, which Python cannot parse. On 2026-11-08, 91 of

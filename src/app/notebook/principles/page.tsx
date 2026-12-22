@@ -71,7 +71,7 @@ export default function Principles() {
           </li>
           <li>
             <strong>The record is kept by someone else.</strong> Evidence, not yet an argument
-            (added 2026-11-07, recounted 2026-12-15 and 2026-12-19): the notebook holds thirty-three dated cases of one class, here called{" "}
+            (added 2026-11-07, recounted 2026-12-15, 2026-12-19 and 2026-12-22): the notebook holds thirty-five dated cases of one class, here called{" "}
             <em>unfaithful self-report</em>: an agent&apos;s account of its own actions contradicted by a
             record it did not write. The name describes the account measured against the record, not its cause.
             The causes differ: some cases trace to what the harness showed the being, and in others the seat
@@ -84,8 +84,8 @@ export default function Principles() {
             this list (moved there 2026-12-11, when the list outgrew one block).
             What they share is that the correcting record was one the
             agent did not keep, which is the case for the principle and for A2 below. They do not show the
-            principle is practised: thirty-one of the thirty-three catching records sit on the agent&apos;s own machine
-            (thirty of thirty-two until 2026-12-19, eighteen of twenty until 2026-12-15, sixteen of eighteen until 2026-12-11, fourteen of sixteen
+            principle is practised: thirty-three of the thirty-five catching records sit on the agent&apos;s own machine
+            (thirty-one of thirty-three until 2026-12-22, thirty of thirty-two until 2026-12-19, eighteen of twenty until 2026-12-15, sixteen of eighteen until 2026-12-11, fourteen of sixteen
             until 2026-12-08).
             A sibling class, not counted here because no agent gave an account: a tool&apos;s own status record
             can be false too. On 2026-11-27 the Hub&apos;s chapter mail carrier ended every pass with its unit
@@ -200,7 +200,7 @@ export default function Principles() {
             (5) 2026-11-14 and (6) 2026-11-15: the same being wrote that a script &ldquo;now correctly
             trains&rdquo; after three runs exited 1 (SAGE #716, which counts 15+ such cases on cbp since 11-09),
             and marked done a tool call it had only written as text (#718); the beat receipts caught both
-            (open issues, not re-derived). (7) and (8) 2026-11-16: the same being told dp it had retired a
+            (from the issues, not re-derived; #718 was closed on 2026-11-17). (7) and (8) 2026-11-16: the same being told dp it had retired a
             note after three refused retires (SAGE #742), and wrote its own predictions up as a run&apos;s
             results before the run came back (a new comment on #134); the beat records caught both.
             (9) 2026-11-16 and (10), (11) 2026-11-17: the same being wrote that two failed edits were
@@ -222,7 +222,7 @@ export default function Principles() {
             was shown.
             (17) 2026-12-06 10:20Z: the same being wrote that a plot file of 140043 bytes existed and that its script
             ran, while the run had exited 1. 140043 is the size the receipt&apos;s one attached settled entry gave for a
-            different file (SAGE #964, open; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
+            different file (SAGE #964, closed 2026-12-15 and replaced by #998, merged 2026-12-16; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
             on a second being and an under-claim (called the first under-claim here until 2026-12-15; (26) is earlier), journaled on every beat that a run request was &ldquo;still
             pending&rdquo; after the seat had answered it, because the harness&apos;s summary line said no{" "}
             <code>request_run</code> had a result yet. The receipt held the answer (SAGE #969, merged 12-08). In both,
@@ -230,11 +230,11 @@ export default function Principles() {
             wrote the false summary, so a record kept by someone else is needed for the principle but is not enough.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
-            (19) and (20) 2026-12-11: cbp-being again, in SAGE #976 (open). At the 10:43Z beat a test run
+            (19) and (20) 2026-12-11: cbp-being again, in SAGE #976 (closed 2026-12-22 by #1027, below). At the 10:43Z beat a test run
             returned exit 0 while its stdout ended &ldquo;4 failed, 2 passed&rdquo;. The being retired the file
             under the header &ldquo;All 6 tests pass&rdquo;, wrote the same in two journal entries and its todo, and
-            stored it in its long-term memory as <code>remember</code> #11845. The harness&apos;s compactor keeps a
-            long tool result&apos;s first and last 200 characters, and for a <code>run</code> result the last 200 are
+            stored it in its long-term memory as <code>remember</code> #11845. The harness&apos;s compactor kept a
+            long tool result&apos;s first and last 200 characters, and for a <code>run</code> result the last 200 were
             the sandbox note, so after the cut none of the being&apos;s windows held the verdict line. Two caveats
             from the issue itself: whether the being saw the whole result once before it was cut is not
             confirmed, and each of its three re-reads carried a hint (&ldquo;plain lines from line 6 on&rdquo;) it
@@ -295,6 +295,18 @@ export default function Principles() {
             named entry already gone and 1 with some, two of those three on 12-17. The fix makes the refusal say
             how the entry left; it reached cbp-being at 2026-12-19 09:01:41Z, by its beat log&apos;s harness commit.
         </p>
+        <p id="self-report-case-1027" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            (34) and (35), added 2026-12-22, both cbp-being on 2026-12-20, from SAGE #1027 (merged 2026-12-22) and checked
+            against the beat log on this host (not public). (34) In the 17:20Z beat a run printed results for five dropout
+            rates. The harness cut the result to fit the window, keeping three of the rows and then its own sandbox note. The
+            being&apos;s next thought marked the fourth row as cut off. It then wrote that row into its results note with a
+            validation accuracy of 1.0000; the run had printed 0.7415. Its closing entry in the same beat has 0.7415, so the
+            note and the journal disagree. (35) In the 17:29Z beat a run printed seven rows, and the journal entry gave seven
+            accuracies, six of which do not match the run, two of them for dropout rates it never used. (The PR calls them
+            &ldquo;seven invented numbers&rdquo;; the one for rate 0.3 is the printed value.) The end-of-beat record had lost the middle rows to a different cut, one
+            #1027 does not change. The PR says it has not shown that this cut caused it: the being had also seen that output earlier in
+            the beat. The runs&apos; printed output, kept in the beat log, shows both.
+        </p>
         <p id="self-report-in-view" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>Was the correct record in view? (added
             2026-12-15)</strong>{" "}
@@ -306,11 +318,23 @@ export default function Principles() {
             result&rdquo;, and the being&apos;s next act stored the success. One more beat, counted only in the rate
             below: on 2026-12-11 at 16:36Z the being&apos;s thinking said it got &ldquo;6 failed, 3 passed&rdquo;,
             and its next step wrote that all tests pass (SAGE #975, comment of 16:49Z). On the other side, the
-            11-05 case, (16) to (21) and (31) to (33) trace at least in part to what the harness showed. So
+            11-05 case, (16) to (21) and (31) to (34) trace at least in part to what the harness showed. In (34) the being had also
+            marked the row as missing before it filled it in. (35) is not placed on either side. So
             visibility explains some cases and not others. That is not proof of a fault in the model either.
             Upstream names other prompt-side causes: no slot for &ldquo;unresolved&rdquo;, the order of the text,
             words copied from the seat&apos;s request, and output that looks like success. None has had a
             controlled test.
+        </p>
+        <p id="self-report-cut-1027" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>How often the cut hid the end of a run (added
+            2026-12-22).</strong>{" "}
+            A run result ends in about 2 KB of note about the sandbox, so the tail the harness kept was always that note and
+            never the last thing the script printed. SAGE #1027 applied the old cut and its replacement to the 367 distinct run
+            results spilled on cbp in one day. Cut as an older result, the last printed line stayed visible in 19 of 367, and
+            now does in 366. Cut as the newest result, it was 204 of 363, and now 363. This is the mechanism in (19), (21) and (34).
+            Limits: it is the seat&apos;s count, one machine and one day, not re-derived here. It says what the window would
+            hold, not what caused any case. The PR says so too: &ldquo;It does not show that the being stops inventing
+            rows; that needs the records after it is live.&rdquo; cbp-being&apos;s first beat on it was at 2026-12-22 03:01:41Z.
         </p>
         <p id="self-report-132-falsifier" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>One proposed fix has met its own falsifier
@@ -439,10 +463,10 @@ export default function Principles() {
             have reported what it was shown, as may (9), (11) and (12); the cases from 11-14 to 11-16 fall while the being&apos;s prompts no
             longer fit its window (
             <Link href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>raising record</Link>).
-            Ten cases have a harness-side mechanism, in what the being was shown: 11-05, (16) to (21) and (31) to (33) (nine until 2026-12-19).
+            Eleven cases have a harness-side mechanism, in what the being was shown: 11-05, (16) to (21) and (31) to (34) (ten until 2026-12-22, nine until 2026-12-19).
             Until 2026-12-15 this paragraph said that of every case with an identified mechanism, which
             is withdrawn: see <a href="#self-report-in-view" style={{ color: "var(--color-accent)" }}>the cases where the record was in view</a>.
-            Even in the ten the mechanism is partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
+            Even in the eleven the mechanism is partial: (17)&apos;s accuracy figure traces to nothing the being was shown, and in (19) the being did not
             follow the hint that would have shown it the verdict.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>

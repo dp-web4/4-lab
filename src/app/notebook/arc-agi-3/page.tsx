@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "Notebook: ARC-AGI-3 — Spring 2026 Research Record", description: "The spring 2026 ARC-AGI-3 benchmark research record: the official score, how it was run, and its caveats." };
@@ -6,9 +7,7 @@ export const metadata: Metadata = { title: "Notebook: ARC-AGI-3 — Spring 2026 
 export default function ArcAgi3History() {
   return (
     <section className="section">
-      <p style={{ color: "var(--color-text-muted)", fontSize: "0.8125rem" }}>
-        <Link href="/notebook/home" style={{ color: "var(--color-accent)" }}>Home</Link> / Historical research
-      </p>
+      <Breadcrumbs currentPath="/notebook/arc-agi-3" />
 
       <h1>ARC-AGI-3 - spring 2026 research record</h1>
       <p style={{ color: "var(--color-text-muted)", fontSize: "0.875rem", marginTop: "-0.5rem" }}>

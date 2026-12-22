@@ -35,10 +35,10 @@ export default function ProjectCard({
           flexWrap: "wrap",
         }}
       >
-        <h3 style={{ margin: 0 }}>{name}</h3>
+        <h3 style={{ margin: 0 }}>{name}</h3>{" "}
         <span className={isPublic ? "badge badge-public" : "badge badge-private"}>
           {isPublic ? "public" : "private"}
-        </span>
+        </span>{" "}
         {maturity && (
           <span style={{
             fontSize: "0.7rem",

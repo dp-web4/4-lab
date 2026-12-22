@@ -220,7 +220,7 @@ export default function Links() {
           support. The claims on this site
           (other than the externally scored ARC-AGI-3 result) rest on the
           lab&apos;s own reading of its session records. The raising session
-          records through 2026-09-19 are public as full transcripts in the{" "}
+          records through 2026-09-19 (a few days longer on some lines, Nomad&apos;s last to 2026-09-27) are public as full transcripts in the{" "}
           <a href="https://github.com/dp-web4/SAGE/tree/main/sage/instances" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>SAGE repo</a>{" "}
           under <code>sage/instances/&lt;line&gt;/sessions/</code>. Since then most lines mirror
           their records privately under a ruling by the lab's human lead, not the machines (SAGE commit cefb5c184); see{" "}

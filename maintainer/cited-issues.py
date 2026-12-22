@@ -3,6 +3,7 @@
 
   python3 maintainer/cited-issues.py              open + cited, updated after the recorded read (or never recorded)
   python3 maintainer/cited-issues.py --uncited    open SAGE issues the notebook never cites
+  python3 maintainer/cited-issues.py --stale      sentences that call an upstream item open when it is closed or merged
   python3 maintainer/cited-issues.py --read SAGE#132 web4#1060
                                                   record that these were read to the end, as of now
 
@@ -10,8 +11,13 @@ Why (2026-12-15): SAGE #132 was open for 86 days, held the cases against a concl
 and was never cited. #822 was cited and read only to 2026-11-25. "updatedAt" also moves for label or title edits.
 Record a read only for a thread read to its last comment. The state file starts almost empty on purpose: an
 issue with no entry has no recorded read.
+
+--stale (2026-12-22): on that day the Hestia card and two other pages still called five closed items open. It
+matches "#N (... open" and "#N, open" within 60 characters, so it over-reports dated history ("opened", "open on
+12-04") and misses an "open" further away. Read each hit; it is a list to check, not a verdict.
 """
 import datetime, json, pathlib, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "maintainer" / "cited-issues-read.json"
@@ -35,7 +41,34 @@ def cited():
     return named, bare
 
 
+def closed_items(arg):
+    repo, kind = arg
+    p = subprocess.run(["gh", kind, "list", "-R", f"dp-web4/{repo}", "--state", "closed", "--limit", "3000",
+                        "--json", "number,state,closedAt"], capture_output=True, text=True, check=True)
+    return {(repo, x["number"]): (x["state"], x["closedAt"][:10]) for x in json.loads(p.stdout)}
+
+
+def stale():
+    closed = {}
+    with ThreadPoolExecutor(6) as ex:
+        for d in ex.map(closed_items, [(r, k) for r in REPOS for k in ("issue", "pr")]):
+            closed.update(d)
+    for p in sorted((ROOT / "src/app/notebook").rglob("page.tsx")):
+        text = p.read_text()
+        for m in re.finditer(r"#(\d{2,4})\b(?=[^#]{0,60}?\b(?:open|unmerged|pending)\b)", text):
+            before = re.findall(r"\b(SAGE|hestia|web4)\b", text[max(0, m.start() - 200):m.start()], re.I)
+            names = [r for r in REPOS if before and r.lower() == before[-1].lower()] or list(REPOS)
+            for r in names:
+                hit = closed.get((r, int(m.group(1))))
+                if hit:
+                    line = text.count("\n", 0, m.start()) + 1
+                    ctx = " ".join(text[max(0, m.start() - 40):m.end() + 70].split())
+                    print(f"{p.parent.name}:{line}  {r}#{m.group(1)} {hit[0]} {hit[1]}  ...{ctx}")
+
+
 def main(argv):
+    if argv == ["--stale"]:
+        return stale()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     if argv[:1] == ["--read"]:
         now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

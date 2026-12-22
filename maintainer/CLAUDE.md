@@ -135,6 +135,7 @@ Read the comments on the PR itself too, even after it merges: #975's recounted b
 ```bash
 python3 maintainer/cited-issues.py            # open upstream threads the notebook cites, moved since last read (run from the repo root)
 python3 maintainer/cited-issues.py --uncited  # open SAGE issues the notebook never cites
+python3 maintainer/cited-issues.py --stale    # sentences that call a closed or merged item open (added 2026-12-22)
 ```
 
 Read the newest few that bear on a notebook claim, then record them with `--read SAGE#132 ...`, only for threads read

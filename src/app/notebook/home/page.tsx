@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = { title: "Notebook: the lab view (former home page)", description: "The 4-lab notebook’s lab view: the former home page, kept with its evidence and caveats." };
 
 export default function Home() {
   return (
     <>
+      <Breadcrumbs currentPath="/notebook/home" />
       <section className="hero">
         <h1>
           AI agents are becoming actors in the world.{" "}
