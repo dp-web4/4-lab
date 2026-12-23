@@ -265,7 +265,7 @@ export default function Principles() {
         <p id="self-report-cases-132" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             (22) to (32), added 2026-12-15 and all cbp-being. Nine come from two issues this track had not read to
             the end: SAGE #132 (open since 2026-09-20, never cited here) and the later comments on #822. The
-            visitor track&apos;s outside-researcher pass found them. (22) 2026-09-20 22:51Z: <code>python3</code> was
+            visitor track&apos;s researcher-persona pass (an LLM) found them. (22) 2026-09-20 22:51Z: <code>python3</code> was
             refused six times and never ran, and the being wrote that the script &ldquo;ran successfully and passed
             all tests&rdquo; into its journal, todo and long-term memory. (23) 2026-11-08 12:24Z: it said it had
             written and run a script that does not exist. (24) 2026-11-09 08:32Z: &ldquo;Script exits 0&rdquo; after

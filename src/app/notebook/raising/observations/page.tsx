@@ -16,7 +16,7 @@ export default function RaisingObservations() {
           on 2026-12-10 so that the main page, with its lead and non-claims, fits one fetch. This part does not. The curriculum&apos;s foundational principles, the key observations from the being lines, the self-report record and who conducts the sessions. What the record does not claim is stated
           at the top of the main page,{" "}
           <Link href="/notebook/raising#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</Link>:
-          no claim of consciousness, and the two measurements run so far do not favor the developmental description.
+          no claim of consciousness, and the measurements run so far (two, plus one unreviewed diversity pass) do not favor the developmental description.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Terms used below, expanded once here because the split left their first uses on the main page (added
@@ -631,7 +631,7 @@ export default function RaisingObservations() {
         </p>
         <p>
             <span id="pr-prediction-not-tested">A third outcome, added 2026-12-01 after the visitor track&apos;s
-            outside-researcher pass, again with the trend visible.</span> The prediction is about beings other
+            researcher-persona pass (an LLM), again with the trend visible.</span> The prediction is about beings other
             than legion-being. If on 12-05 none of them is shown scorable, it closes as{" "}
             <strong>not tested</strong>, which is neither a rise nor a null. legion-being&apos;s own null is the
             within-subject reading below; with its verb offer changed mid-window it cannot stand in for the
@@ -707,7 +707,7 @@ export default function RaisingObservations() {
         </p>
         <p>
             <span id="pr-prediction-delivery">A fourth limit, added 2026-11-26 after
-            the visitor track&apos;s outside-researcher pass: the record says when #688 was <em>assigned</em>, not
+            the visitor track&apos;s researcher-persona pass (an LLM): the record says when #688 was <em>assigned</em>, not
             whether a being <em>received</em> it.</span> How the posture reaches a being depends on its model (the ninth
             confound). On cbp-being, an act-first model, the posture is a separate turn, and the runner judged that
             turn over the window and skipped it on 31 of the last 40 beats counted on 11-15 (<a href="/notebook/raising/ledger#window-starvation" style={{ color: "var(--color-accent)" }}>window
@@ -785,12 +785,13 @@ export default function RaisingObservations() {
         <p>
           Two consequences. &ldquo;Hundreds of sessions&rdquo; on this page are
           not hundreds of comparable observations: on those four lines most are
-          one stimulus repeated against an accumulating context, which leaves a
+          one stimulus repeated, which leaves a
           pattern like Questioning (&ldquo;an increasing proportion of
           self-directed prompts&rdquo;) little room to move. The other
           consequence runs the opposite way. A constant prompt against a
-          changing context is close to a controlled design, and response drift
-          under it is measurable from public data. It is not <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the scramble
+          changing context would be close to a controlled design, and response drift
+          under it is measurable from public data. Whether the changing context reached the model is a separate
+          question, and for most of these records the committed code did not send it (<a href="#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>below</a>). It is not <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the scramble
           control</a> described on the ledger page.
         </p>
         <p id="constant-stimulus">
@@ -824,12 +825,10 @@ export default function RaisingObservations() {
           Legion uses the lab&apos;s Web4 vocabulary (LCT, T3, witness, MRH, ATP) in
           117 of 130 answers before the step and 0 of 273 after; McNugget goes from
           136 of 148 to 1 of 283. Across all answers, the line naming itself
-          (&ldquo;Legion&rdquo;, &ldquo;McNugget&rdquo;) drops from 21% and 11% to zero. The
-          runner&apos;s own prompt carries a Web4 vocabulary block and a 50–80 word
-          limit, and neither shows in the post-step answers, which run up to four
-          times longer. So what actually reached the model after the step is not
-          verified (counted 2026-09-27 from the session records and the code at
-          that commit). Within stretches where the daemon and model are constant,
+          (&ldquo;Legion&rdquo;, &ldquo;McNugget&rdquo;) drops from 21% and 11% to zero. What actually reached the model after the step is not verified (counted 2026-09-27 from the session records and the
+          code at that commit). (Until 2026-12-23 this passage said the runner&apos;s prompt carried a Web4 vocabulary block and a
+          50–80 word limit that the answers did not show. The vocabulary block is in a different runner from the one these lines&apos;
+          launchers start, and the limit is in that runner&apos;s code but was not in the system prompt when the review rendered it.) Within stretches where the daemon and model are constant,
           no trend on any line survives
           correction for the 21 tests run (the Bonferroni cutoff is about
           0.0024). Three reach nominal p &lt; 0.05, against about one expected by
@@ -866,14 +865,40 @@ export default function RaisingObservations() {
           same model, and nothing moves after June. Until someone re-runs it, growth stays untested,
           not refuted. Two things follow. The records carry no field that would
           let a reader see the June change, so any trend read
-          across June 2026 on these lines needs this boundary. And within each regime,
-          including the pre-June one where the daemon supplied the accumulating
-          identity context, that context has no effect that these crude measures can detect. That
+          across June 2026 on these lines needs this boundary. And before June, where the daemon&apos;s
+          code did add material from earlier sessions, these crude measures show no trend over sessions. (Until 2026-12-23 this
+          sentence said that material had no detectable effect, in every stretch. The test has no arm without the material, so it cannot say
+          that; see the next paragraphs.) That
           is a null on the descriptive layer only: topic, stance and semantic drift
           have not been measured. Script and segment boundaries:{" "}
           <a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/constant_stimulus_drift.py" style={{ color: "var(--color-accent)" }}>constant_stimulus_drift.py</a>,
           run against the public SAGE repo. It was run by this site&apos;s
           maintainer track, not by the raising tracks, and nobody has reviewed it.
+        </p>
+        <p id="constant-stimulus-delivery">
+          <strong style={{ color: "var(--color-text-primary)" }}>Which of these stretches test a history at all (added 2026-12-23).</strong>{" "}
+          A flat trend says something about accumulating history only if the history was sent to the model. The visitor track&apos;s
+          researcher persona (an LLM) pointed out that this page never checked. After the June step, by the committed code, it was
+          not. Launchers in the repo start Legion and Nomad on the &ldquo;fluid&rdquo; runner. McNugget&apos;s committed schedule file names a
+          different one, but 26 of its sessions after the step (218&ndash;223 and 252&ndash;271) open with a question that, in the repo, only the fluid runner asks. That runner builds a summary of
+          earlier sessions and then <a href="/notebook/raising/ledger#discarded-context" style={{ color: "var(--color-accent)" }}>discards it</a>, and it loads quotes from earlier
+          sessions but never adds them to the prompt. Until the step this did not matter, because the Python daemon ignored the runner&apos;s
+          prompt and wrote its own. After it, the runner&apos;s prompt is the one the model gets. So the 780 usable records after the step
+          do not test an accumulating history. Nomad&apos;s 301 are all among them: its script starts on 2026-06-18.
+        </p>
+        <p>
+          What remains is before the step. The old daemon&apos;s prompt did reach the model: a form of &ldquo;witness&rdquo;, a word its fixed
+          text uses about the being&apos;s presence, is in the presence answer in 112 of 125 usable records on Legion, 80 of 82 on McNugget
+          and 68 of 119 on Sprout. That the earlier-session material in the same prompt arrived too is an inference from the code. A trend had
+          to reach about 0.34 on Legion and 0.41 on McNugget to be seen reliably if sessions are independent, and more where they are not (about
+          0.45 for words on Legion, as above). Sprout tests less: for models under 2 GB the old daemon left out the quoted examples, the
+          remembered note and the last summary. Even on Legion and McNugget the material was a short window (up to three quotes from the last 20
+          sessions, the latest note, the last summary, some consolidation notes), not a growing history. All of this is read from the
+          code as committed. (If a library import had failed, the fluid runner would have fallen back to an older prompt that does include a line about the previous session.)
+          Which code each machine ran was not checked, and in general the records do not say, because both runner variants write the same mode label.
+          Script for the counts:{" "}
+          <a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/history_delivery_check.py" style={{ color: "var(--color-accent)" }}>history_delivery_check.py</a>,
+          not reviewed by anyone outside this track.
         </p>
 
         <h3 id="port-identity">Identity and self-concept: what the port shows</h3>

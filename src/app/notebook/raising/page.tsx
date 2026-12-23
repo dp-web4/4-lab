@@ -62,7 +62,7 @@ export default function Raising() {
               {[
                 ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
                 ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run, and the result that could count for the hypothesis (a dissociation) has three unsolved problems", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
-                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones", "2026-09-21 to 09-27", "/notebook/raising/observations#constant-stimulus"],
+                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones. For most of those sessions the committed runner sent the model nothing from earlier ones, so they do not test it", "2026-09-21 to 12-23", "/notebook/raising/observations#constant-stimulus-delivery"],
                 ["A line has a recognizable identity", "One metric tells two same-model lines apart. Nothing in it accumulates, and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
                 ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader, with some first attempts redone. Upstream leans only on the gap between the two 4B beings and the larger two. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
@@ -102,8 +102,9 @@ export default function Raising() {
           would discriminate raising from that alternative has not been run
           yet (specified 2026-07-24 and not scheduled since). Two measurements have run, the constant-stimulus
           trend (2026-09-21) and the identity metric (2026-09-24), plus one unreviewed diversity pass
-          (2026-09-27). None of them favors the developmental description,
-          and none is that control (<a href="#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</a>, below).
+          (2026-09-27). None of them favors the developmental description, and none is that control. For sessions after
+          2026-06-07 the first two <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>do not test an accumulating history</a>, because the
+          committed runner sent the model nothing from earlier sessions (<a href="#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</a>, below).
         </p>
         <p>
           What stands in the way, in one place (2026-11-24, narrowed 2026-12-17, widened 2026-12-18). The being lines have taken a dated
@@ -234,8 +235,10 @@ export default function Raising() {
           (<a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>measured on the observations page</a>).
           The identity metric (2026-09-24) separates lines but finds nothing that accumulates.
           That does not refute growth as this page defines it, because diversity has had one
-          unreviewed pass and task success none. But these are the only quantitative evidence on the
-          comparison, and neither favors the developmental description.
+          unreviewed pass and task success none. But these, with that pass, are the only quantitative evidence on the
+          comparison, and none favors the developmental description. They also count for less than this page said until
+          2026-12-23: after the June 2026 change <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>the committed runner sent the lines nothing</a>{" "}
+          from their earlier sessions.
         </p>
         <p id="foundation-essay">
           One upstream text now sits close to that line (recorded 2026-12-15).

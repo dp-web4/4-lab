@@ -2056,6 +2056,54 @@
       "withdrawn": "2026-12-22",
       "pattern": "allows or refuses each act",
       "why": "The gate also warns (glossary Gate row; visitor P2 and P4, 2026-12-22)."
+    },
+    {
+      "id": "null-without-delivery",
+      "withdrawn": "2026-12-23",
+      "pattern": "accumulating identity context showed no detectable effect",
+      "why": "After 2026-06-07, and on all Nomad records, the committed fluid runner sends nothing from earlier sessions (visitor P4 and review, 2026-12-23)."
+    },
+    {
+      "id": "stimulus-against-accumulating-context",
+      "withdrawn": "2026-12-23",
+      "pattern": "repeated against an accumulating context",
+      "why": "By the committed code that context was not sent for the 780 usable records after 2026-06-07 (2026-12-23)."
+    },
+    {
+      "id": "only-quantitative-tests",
+      "withdrawn": "2026-12-23",
+      "pattern": "are the only quantitative tests of the raising",
+      "why": "Omits the 2026-09-27 diversity pass (visitor P2, 2026-12-23)."
+    },
+    {
+      "id": "synchronism-one-dynamics-conjecture",
+      "withdrawn": "2026-12-23",
+      "pattern": "conjecture:? propos(?:es|ing) that (?:one saturating|reality emerges)",
+      "why": "Synchronism #29 (2026-12-06) leads with cross-scale feedback and disclaims one equation for all scales."
+    },
+    {
+      "id": "arc-kaggle-not-attempted",
+      "withdrawn": "2026-12-23",
+      "pattern": "Not attempted \\(requires Kaggle",
+      "why": "SAGE's README reports competition-legal scores of 0.04-0.14, source unstated (visitor P2, 2026-12-23)."
+    },
+    {
+      "id": "outside-researcher-persona",
+      "withdrawn": "2026-12-23",
+      "pattern": "outside-researcher pass",
+      "why": "The pass is an LLM persona on the authors' model family, not an outside person (visitor P4, 2026-12-23)."
+    },
+    {
+      "id": "only-quantitative-evidence",
+      "withdrawn": "2026-12-23",
+      "pattern": "But these are the only quantitative evidence",
+      "why": "Omits the 2026-09-27 diversity pass (review before push, 2026-12-23)."
+    },
+    {
+      "id": "null-without-delivery-observations",
+      "withdrawn": "2026-12-23",
+      "pattern": "that context has no effect that these crude measures can detect",
+      "why": "The trend test has no arm without the material, and after 2026-06-07 the committed runner did not send it (review before push, 2026-12-23)."
     }
   ]
 }

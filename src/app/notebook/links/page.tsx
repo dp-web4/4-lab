@@ -23,7 +23,7 @@ export default function Links() {
           <ExternalLink
             href="https://synchronism-site.vercel.app"
             title="Synchronism"
-            description="75 pages covering the coherence equation (Synchronism's central formalism — a research conjecture, not established physics; which mathematical object the equation is remains unsettled upstream, see /notebook/projects), predictions, interactive tools, and honest assessments"
+            description="75 pages covering the coherence equation (one of Synchronism's attempts to test its broader hypothesis of cross-scale feedback; not established physics, and which mathematical object the equation is was never settled, see /notebook/projects), predictions, interactive tools, and honest assessments"
           />
           <ExternalLink
             href="https://sage-site-murex.vercel.app"

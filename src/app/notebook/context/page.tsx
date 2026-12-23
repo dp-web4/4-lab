@@ -65,7 +65,7 @@ const ROWS: string[][] = [
                 ["instance-line", "SAGE instance, line, session record", "—", "The site's counting nouns, from largest to smallest. A machine hosts one or more SAGE instances. An instance is one directory in the SAGE repo, keyed by machine and model (thor-qwen3.5-27b), holding that instance's identity record, experience buffer and sessions; a model change on the same machine usually makes a new instance, but not always: Sprout moved from qwen3.8-distill:2b to 4b on 2026-10-12 in place, inside the sprout-qwen3.8-distill-2b directory (SAGE #634, model_history), so a directory name can lag its model. A raising line (also 'instance line' on /notebook/fleet) is an instance that writes session records; /notebook/fleet counts one current line per machine and excludes archived ones. An identity line is one identity carried across instances: SAGE-Sprout ran on Sprout's Qwen 0.5B instance, was copied to CBP's TinyLlama instance, and continued on later models, so its session count is not any one instance's. A being is a further instance on the same machine, kept in its own records but not isolated from its raising line, since raising sessions feed the being's context (closing_words and experience_buffer; the route back, beat_join, is recorded but its text is dropped, /notebook/raising/ledger#discarded-context; /notebook/raising#deflationary-alternative): the heartbeat gateway's entity, usually with a directory of its own under sage/instances/ (private since 2026-09-19). Legion's raising line has no public session since 2026-09-02, while Legion's being opened pull requests through 2026-10-09 (/notebook/raising/observations#front-seen). In commit messages from August 2026, before those directories existed, 'being' meant a raising line's identity; /notebook/fleet quotes one. A session record is one sessions/session_*.json file in an instance directory. It records a run, not that raising happened (see Evidence & limitations). /notebook/home's '21 instances configured' is the SAGE site's census of instances; the eight with raising history there are, as this site reads that census, the current lines, and archived lines such as Sprout's Qwen 0.5B also carry history but are not in that eight."],
                 ["experience-buffer", "Experience buffer", "—", "The per-instance store of prior sessions an agent carries forward — session records, distilled observations, and the state files the prompt builder reads at start-up. It is the durable half of what raising shapes: on disk, portable between machines, and independent of which model is loaded. Named here because the glossary's own definition of Raising rests on it."],
                 ["fractal-leverage", "Fractal leverage", "—", "The same pattern instantiated at every scale — reuse, not unification."],
-                ["synchronism", "Synchronism", "—", "The theoretical research program Web4 draws on as lineage (not a derivation) — a research conjecture proposing that one saturating coherence dynamics recurs at every scale. WHICH object recurs is open: the Navier-Stokes identification earlier framings used was refuted by Synchronism’s own audits and is tagged superseded upstream, and the replacement substrate rule is a different equation joined to the old one by narrative rather than derivation — so “one equation” is the ambition, not a demonstrated structure. Physics arc at rest since 2026-06-24; zero confirmed novel predictions across ~3,360 sessions. Web4 operationalizes parts of it; narrative section below."],
+                ["synchronism", "Synchronism", "—", "The theoretical research program Web4 draws on as lineage (not a derivation) — a research program whose lead hypothesis since 2026-12-06 (Synchronism #29) is emergence through coherence, with feedback across scales: local preferences can add up to a coherent whole, which then changes the conditions its parts respond to. Its README says this is not a claim 'that the same equation governs all scales', and calls the saturation and coherence equations attempts to instantiate or test parts of the framing. Until 2026-12-23 this row gave one such attempt, a single saturating dynamics at every scale, as the conjecture. WHICH object recurs in that attempt was never settled: the Navier-Stokes identification earlier framings used was refuted by Synchronism’s own audits and is tagged superseded upstream, and the replacement substrate rule is a different equation joined to the old one by narrative rather than derivation — so “one equation” was an ambition, never a demonstrated structure. Physics arc at rest since 2026-06-24; zero confirmed novel predictions across ~3,360 sessions. Web4 operationalizes parts of it; narrative section below."],
                 ["crystallization", "Crystallization", "—", "Fixed-point collapse: an agent settles into repeating the same responses and exploration stops. “Zero crystallization” means exploration remains alive."],
                 ["metabolic-state", "Metabolic state", "—", "Two things with one name (split 2026-12-20). (1) In the 2025 Python kernel: the internal load signal that loop step 3 (“metabolize”) computes, one of WAKE, FOCUS, REST, DREAM, CRISIS. It feeds step 4 (“posture,” below) and other machines' dysfunction detectors. An interoceptive proxy value, not yet a formally specified model. (2) In the Rust daemon since 2026-09-30 (SAGE #291, #293): a display of what a beat or another job last reported doing, one of wake, wrap-up, dream, rest, crisis. Nothing in the daemon acts on it, though its default chat prompt still tells the model the state, and with no report it shows rest. Nothing sets crisis today. The daemon still runs the older load controller underneath, as an experiment; it no longer sets what is shown. Until 2026-12-20 this row said the kernel and the daemon use the same five."],
                 ["coherence", "Coherence", "—", "Used in three related senses on this site — the SNARC-scored session property, Synchronism's theoretical quantity, and the synthon operational marker — with no single operational definition yet. Treat each use as scoped to its own context. Which sense carries the numbers: the “1% coupling → 35% coherence gain” figure is quoted under both the Synchronism and synthon senses, but its coherence measure is defined only inside the one simulation that produced it (five Bayesian belief agents, not language models) — it is NOT the SNARC-scored session property, and no cross-sense comparison is implied. See Evidence and limitations below."],
@@ -80,7 +80,7 @@ const ROWS: string[][] = [
                 ["hub-runtime", "Hub", "the society runtime (capitalized)", "One of the four headline projects: a single-binary Rust daemon that turns a community or organization into a sovereign Web4 society — member identity, the base roles the spec requires (see the Base roles row), a signed founding charter, an append-only hash-chained witnessed ledger, a full REST API with a small MCP tool surface, and an admin GUI and CLI. Relation to Hestia: Hestia governs one machine and makes the record. That a hub checks that record is design intent, from Hestia's README, not a mechanism this site has found running: the only design found for a hub receiving Hestia chains is a PRD (product requirements document) marked proposed, and it would have the Hub witness rather than judge (see the Hub card on /notebook/projects; unverified, not refuted). The public crate is upstream's open reference proof-of-concept; production and advanced development continue in a private repository. MVP-complete (minimum viable product) and buildable; pilot-stage; since 2026-11-24 pub stages one for an outside chapter (Society-host row), and nothing public yet records the chapter using it; its Docker package untested even on the development machine. The fleet runs on it — see /notebook/fleet. Distinct from all-caps HUB above, which is the machine that runs it."],
                 ["chapter", "Chapter", "—", "Two senses (row added 2026-12-20). (1) In older compounds, any Web4 society: Chapter ledger and Chapter law mean a society's ledger and law, whatever kind of society it is. (2) In the Hub's product documents, a local volunteer community that runs a hub: 'The first use of the hub is a volunteer community chapter' (hub README). The outside chapter that pub stages a hub for and 'chapter citizen' are in this sense. So are the chapter roles, Chapter lead and Intake: since web4 #1061 (merged 2026-12-20) people are offered them, accept them and hand them back. Those are not base roles, and the Base roles count does not change."],
                 ["chapter-ledger", "Chapter ledger", "—", "A Web4 society's append-only record of member acts. The Hub signs every entry with its own key and names who acted. An act sent by a member that holds a key arrives signed, and the Hub checks that signature but does not keep it (one merged exception is in the Witness row). A person in a volunteer chapter acts mostly through emailed links and signs nothing: 'The link is the login' (hub examples/chapter/ROLES.md). Until 2026-12-20 this row said each act is signed by the member and witnessed, which reads as if the ledger held the member's proof. 'Chapter' here means any society (see Chapter). (Society-layer vocabulary; not yet in CANONICAL_TERMS_v1.)"],
-                ["chapter-law", "Chapter law", "—", "The rule set a Web4 society adopts for itself — what member acts are valid and how they are witnessed; interpreted at the society host. (Society-layer vocabulary; not yet in CANONICAL_TERMS_v1.)"],
+                ["chapter-law", "Chapter law", "—", "The rule set a Web4 society adopts for itself — what member acts are valid and how they are witnessed; interpreted at the society host. In the Hub it does not decide everything (upstream read it at web4 591f618d; rechecked here at 7a793376, 2026-12-23). Planning, moving and closing a chapter event and passing on a request are checked by fixed code and never ask the law, so a deny norm on them does nothing (upstream's reading, web4 #1082, hub/docs/PRD_HUB_WORK_MANAGEMENT.md §2.1). An act the law does not name is allowed, with one built-in exception for broadcasts: HUB-LAW.md calls this 'Silence is consent'. The Hub card on /notebook/projects has the list. (Society-layer vocabulary; not yet in CANONICAL_TERMS_v1.)"],
                 ["arc-agi-3", "ARC-AGI-3", "Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation", "Third-gen interactive benchmark — game mechanics inferred through play. Three units of count, since the site uses all three: an environment (ARC Prize's word; this site has also called it a game) is a sequence of levels; a level is cleared when its win condition is met, and an environment counts as completed only when every level in it is cleared. The official run (Claude Opus 4.6 in the SAGE harness, 2026-04-17) completed 23 of 25 environments — 92.0% — and 175 of 183 levels. The headline 94.85% is neither of those: it is the official ARC Prize action score, efficiency-weighted by how few actions a level took compared with first-time human players (ARC Prize\u2019s human baseline). Unscored local-model runs are counted per level, not per environment; whole-environment completions by local models remain rare, which is why /notebook/raising describes their solve rates as low. (A '24/25 games, 96.0%' figure appeared across this site until 2026-09-09. It did not match the published scorecard — which records 23 completed — and has been corrected everywhere.)"],
                 ["p-crit", "p_crit", "—", "The critical coherence threshold derived in the Synchronism framework. The derivation attempt failed catastrophically (400x error) — see Principle 6 on /notebook/principles."],
                 ["world-model", "World model", "—", "On this site: the harness's stored, human-readable description of a game's mechanics — sprites, rules, win conditions — decoded from play or source and retrieved by the solver on /arc-agi-3. Not the ML sense (a learned latent dynamics model trained to predict next states). /notebook/arc-agi-3's 'World models, persistent knowledge, explicit skills… became concrete engineering objects' uses the site sense. (Until 2026-10-16 this row quoted a home-page phrase, 'reasoning from retrieved world models', that no page on the site carries.)"],
@@ -239,7 +239,7 @@ export default function Context() {
           <strong>posture</strong> (translate the trust landscape into a
           behavioral stance — cautious, exploratory, and so on — not just a
           spend limit) &rarr; select &rarr; <strong>budget</strong> (commit an
-          ATP for the chosen action) &rarr; execute &rarr; learn &rarr;
+          ATP for the chosen action; this is SAGE&apos;s own internal energy count, not a Web4 Allocation Transfer Packet) &rarr; execute &rarr; learn &rarr;
           remember &rarr; govern &rarr; filter &rarr; act. PolicyGate (below)
           is SAGE&apos;s implementation of step 10, govern. &ldquo;Govern&rdquo;
           is SAGE&apos;s own step name, as its site prints it; the
@@ -329,11 +329,19 @@ export default function Context() {
 
         <h2 style={{ marginTop: "2rem" }}>Synchronism: coherence equations</h2>
         <p>
-          Synchronism is the lab&apos;s theoretical research program — a research conjecture
-          proposing that reality emerges from intent dynamics on a discrete
+          Synchronism is the lab&apos;s theoretical research program. Since 2026-12-06 (Synchronism #29) its README leads with a{" "}
+          <strong>cross-scale feedback hypothesis</strong>: where local preferences support sustained interaction, a coherent whole
+          can emerge, and that whole then changes the conditions its parts respond to. The README calls this &ldquo;Foundational
+          research framing; not a validated universal physical law&rdquo;, and says it is not a claim &ldquo;that the same equation
+          governs all scales&rdquo;. It describes this repository&apos;s discrete substrate, saturation mechanism and coherence
+          equations as &ldquo;attempts to instantiate or test parts of the broader framing; their negative experimental outcomes
+          remain negative&rdquo;. Until 2026-12-23 this section presented one of those attempts as the conjecture itself.
+        </p>
+        <p>
+          That attempt proposes that reality emerges from intent dynamics on a discrete
           Planck grid, with one saturating coherence dynamics recurring at every
-          scale from quantum to cosmic. <strong>Which</strong> object recurs is
-          the part currently in flux: through early 2026 this page (and the
+          scale from quantum to cosmic. <strong>Which</strong> object recurs was
+          never settled: through early 2026 this page (and the
           project) identified it as a Navier-Stokes substrate — intent treated as
           a flow, the way fluids are modeled — and Synchronism&apos;s own audits
           then refuted that identification. The transfer rule is 1-DOF scalar
@@ -342,8 +350,8 @@ export default function Context() {
           &ldquo;exact NS identification&rdquo; is tagged <em>superseded</em>{" "}
           upstream, and the replacement substrate rule is a different equation
           joined to the old one by narrative rather than derivation — so
-          &ldquo;one equation across scales&rdquo; is at present a research
-          ambition, not a demonstrated structure. The substrate-physics arc has
+          &ldquo;one equation across scales&rdquo; was a research
+          ambition, never a demonstrated structure. The substrate-physics arc has
           been at rest since 2026-06-24; its capstone verdict calls the framework
           a productive-metaphor generator — generative and pedagogical, not
           predictive or foundational — with zero confirmed novel predictions
@@ -359,7 +367,7 @@ export default function Context() {
           to [0, 1], a ramp to a cap rather than a threshold curve, and no trust series has
           been fitted to or plotted against a Hill curve (see Pattern 3 on{" "}
           <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link>).
-          The conjecture&apos;s stated reach is quantum to cosmic scales. This section
+          That attempt&apos;s stated reach is quantum to cosmic scales. This section
           previously said it &ldquo;spans 80 orders of magnitude&rdquo;;
           corrected 2026-07-26, matching the note on{" "}
           <Link href="/notebook/projects" style={{ color: "var(--color-accent)" }}>/notebook/projects</Link>:
@@ -663,7 +671,8 @@ export default function Context() {
           (3) Its composite is a geometric mean, where the &sect;10.2 parameter table
           (test vector t3v3-001) fixes the T3 composite as a weighted sum,
           talent 0.4, training 0.3, temperament 0.3. The geometric mean is SAGE&apos;s code,
-          not the spec&apos;s composite. Read the example as how SAGE tracks peers
+          not the spec&apos;s composite. The lab&apos;s published <code>web4-core</code> crate departs in a similar way:
+          it also starts at 0.5, and its aggregate is a confidence-weighted geometric mean (<Link href="/notebook/projects#web4-core-trust-arithmetic" style={{ color: "var(--color-accent)" }}>numbers on /notebook/projects</Link>). Read the example as how SAGE tracks peers
           today, not as how T3 is computed. The gaps are open work, not a hidden
           equivalence. The arithmetic is exact; the values it produced are another matter. In the
           tracker files in the public SAGE repo (last written 2026-09-20), 124 of 136 peer scores
@@ -999,13 +1008,16 @@ export default function Context() {
           prompt the model received. Within
           constant conditions, no trend in length, first-person rate or disclaimers survives
           correction. It and the identity-metric attempt (2026-09-24: it separates two same-model
-          lines, and nothing in it accumulates) are the only quantitative tests of the raising
-          records. The first is on{" "}
+          lines, and nothing in it accumulates) are two of the three quantitative passes over the raising
+          records; the third is an unreviewed diversity pass (2026-09-27). The first is on{" "}
           <Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>, the second on{" "}
           <Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>/notebook/raising/ledger</Link>.
           Script and data are public, and nobody outside the maintainer track has reviewed it. It bears
-          on the rung below: behavioral-identity continuity has been measured once, crudely, and the
-          accumulating identity context showed no detectable effect. These nulls exclude only large trends; the sensitivity is stated on{" "}
+          on the rung below: behavioral-identity continuity has been measured once, crudely. On Legion and McNugget before 2026-06-07, where the daemon&apos;s
+          code added material from earlier sessions to the prompt, no trend over sessions was detected. That is not a test of whether the
+          material had an effect, since there is no comparison without it. After that date, and on all of Nomad&apos;s
+          records, the committed runner sent the model nothing from earlier sessions, so those stretches do not test it (corrected 2026-12-23). These
+          nulls exclude only large trends; the sensitivity and the delivery check are on{" "}
           <Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>.
         </p>
         <p>

@@ -41,7 +41,7 @@ export default function RaisingLedger() {
           on 2026-12-10 so that the main page, with its lead and non-claims, fits one fetch. This part does not. What the beat harness counts suggest, the treatment ledger (every dated change to what the being lines are handed) and the registered checks that would read it. What the record does not claim is stated
           at the top of the main page,{" "}
           <Link href="/notebook/raising#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</Link>:
-          no claim of consciousness, and the two measurements run so far do not favor the developmental description.
+          no claim of consciousness, and the measurements run so far (two, plus one unreviewed diversity pass) do not favor the developmental description.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Terms used below, expanded once here because the split left their first uses on the main page (added
@@ -312,7 +312,7 @@ export default function RaisingLedger() {
           refused. The checker is a separate piece that sits with each seat&apos;s stepper, and the PR says of
           Thor&apos;s: &ldquo;not yet installed&rdquo;. This would be the first outcome on beats that is scored
           against ground truth: it is not lexical, and no model, being or seat reads it. The visitor
-          track&apos;s outside-researcher pass found it on 2026-12-09. The PR body also says &ldquo;Thor&apos;s
+          track&apos;s researcher-persona pass (an LLM) found it on 2026-12-09. The PR body also says &ldquo;Thor&apos;s
           being asked for exactly this shape, after declining direct engine access&rdquo;. That is the
           building seat&apos;s account of a being&apos;s choice and is quoted as that. This page has not read
           the beat record behind it.
@@ -375,7 +375,10 @@ export default function RaisingLedger() {
           being, keep the number and post it in the forum. It will register the notes-only arm once such a file
           exists. On 2026-12-14 #966 is open and unmerged, with no comments since 2026-12-08. The commitment is
           not public, so an outside reader cannot check it. Once the being has seen MATCH or DIFF, that reading is
-          gone. At merge, #966 is also a treatment: a new verb, offered to one being first.
+          gone. At merge, #966 is also a treatment: a new verb, offered to one being first. (2026-12-23: still open, no
+          comments. SAGE #1032 now lets a seat add game worlds of its own. The visitor track suggests that a private, made-up
+          world would give this comparison a game no model met in training, which a public ARC game cannot promise. Neither #1032
+          nor its follow-up proposes that.)
         </p>
         <p id="world-model-check-ceiling">
           <strong>A ceiling to check first (added 2026-12-15).</strong>{" "}
@@ -521,6 +524,7 @@ export default function RaisingLedger() {
               ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose runs name the daemon’s port", "Treatment: when a sandboxed run probes the Hestia daemon’s port, the headline says the sandbox has no network and that the daemon had just answered (#1024). Upstream counted 33 such runs on cbp-being from 12-14 to 12-20. The PR’s measure: runs that name the port, per day and per beat", "SAGE #1024 body; cbp beat log", "treatment-ledger"],
               ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose runs save files", "Treatment: a run that stops while saving into a missing folder now names the folder (#1028). The old note was the one for a failed read. Upstream counted 31 such stops on cbp-being since 10-19", "SAGE #1028 body; cbp beat log", "treatment-ledger"],
               ["2026-12-22 00:56 merge; on cbp from 03:01:41Z, other hosts not read", "every being that edits files by line range", "Treatment: the edit receipt names a main loop that the new text dropped, and no longer calls a function removed when the new text defines it (#1021). The false receipt was one real edit on 12-20", "SAGE #1021 body; cbp beat log", "treatment-ledger"],
+              ["2026-12-22 20:31 and 20:51 merges; no host read", "any being whose seat configures a world; possibly every being with the game verb", "Possible treatment: a seat can name its own game worlds beside the public ARC games, and the being plays them through the same game verb (#1032). The follow-up names those worlds in the verb’s description and refuses unknown keys in an act (#1033). #1032 says ARC play is unchanged. From the #1033 diff, a being without a world still gets one added sentence, on the verb’s expect parameter. Not checked: which seats have a world", "SAGE #1032 and #1033 bodies", "treatment-ledger"],
               ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -1158,7 +1162,9 @@ export default function RaisingLedger() {
           The metric is lexical similarity of answers to the fixed tutor script. It separates
           two lines that ran the same model (Legion and McNugget, both gemma3:12b) above a
           shuffled-label baseline. So a metric exists. What it sees is constant: Legion&apos;s
-          same-line similarity is the same at a lag of one session as at a lag of 300. It is also
+          same-line similarity is the same at a lag of one session as at a lag of 300. (Added 2026-12-23: every pair that far apart
+          includes a session from after the June step, where <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>the committed runner sent nothing</a> from
+          earlier sessions. So the flat lag does not test whether a delivered history accumulates.) It is also
           unchanged when Legion&apos;s model was swapped to gemma4:e4b, but that swap (session 371)
           falls after the{" "}
           <a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>June step</a>,
