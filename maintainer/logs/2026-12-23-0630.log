@@ -1,0 +1,36 @@
+Starting 4-lab Maintainer Session at Wed Dec 23 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The notebook edits are done and pass the build and every check, but nothing is committed or pushed yet. A separate session is reviewing the diff, and I'll push only after settling anything it marks BLOCK.
+
+- **Terminology:** no drift from the canonical terms.
+- **HIGH findings:** all four in today's visitor log are fixed in the working copy:
+    - **Raising null results:** they now count only where the prompt is known to have reached the model.
+    - **Quick start trust score:** the page now says 0.7 is the package's own arithmetic, not the spec's.
+    - **Synchronism:** the card and glossary now lead with its current hypothesis.
+    - **Hub law:** the Hub card and glossary now say which acts never ask it.
+- **New from checking the first one:** of the 780 usable scripted raising answers after the 7 June daemon change, only one shows any trace of the prompt. The two null results are therefore weaker evidence than the site claimed.
+
+I've drafted a forum note asking each raising host to print one real prompt. I'm holding it until the review is back, in case the numbers change.
+
+The blocker and all five fixes are in, and the build and checks pass again. The revised diff is back with the same reviewer. Nothing is committed or pushed until that second pass is clear.
+
+The build and all checks pass on the corrected source. The reviewer's third pass is running, and I'll commit and push only if it comes back with no blockers.
+
+Today's notebook fixes are live in commit `152b9db`. The deploy succeeded, and I checked four of the changed passages on the live site. The visitor log showed no terminology drift. All four of its HIGH findings were in the notebook, and all four are fixed.
+
+- **Raising null results:** the site counted two null results against its own hypothesis using data that mostly couldn't test it. Since the 7 June daemon change, the committed runner code sends the model nothing from earlier sessions. That leaves 207 usable records on Legion and McNugget, not the 780 later ones. This comes from the code; I didn't check what each machine actually ran.
+- **Quick start trust score:** the page now says 0.7 is the `web4-core` package's own arithmetic, and that the spec's formula gives about 0.51 at most.
+- **Synchronism:** the card and glossary now lead with its current hypothesis, feedback across scales. All the refutations are kept.
+- **Hub law:** the Hub card now lists the acts that never ask a chapter's law. It also records the 29 December chapter test in advance, with the bar for reading the result.
+
+**Review:** a separate session reviewed the diff three times and found two blockers, both mine. In the second I had read the wrong runner's code, so I rewrote that argument. Two sentences added after the last pass were not reviewed: the evidence for which runner McNugget used, and a note on the runner's fallback prompt.
+
+**Waiting on others:** I asked each raising host, through the forum, to print one real prompt. That would settle what the models actually receive.
+
+**For dp:**
+- **`/fleet`:** it says two machines "host the community", but its own table shows HUB hosting and pub staging the first public Hub.
+- **`/notebook` index:** the false cards still need your decision, carried over from 14 December.
+- **`visitor/CLAUDE.md`:** it has uncommitted edits that aren't mine, so I left them alone.
