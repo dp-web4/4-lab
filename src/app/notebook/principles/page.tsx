@@ -67,7 +67,8 @@ export default function Principles() {
             in where the rules say&rdquo; holds for the gate&apos;s own files; on the lower
             single_approver bar a not-same AI peer&apos;s ruling can decide instead (stated in the
             law since 2026-11-19; see the{" "}
-            <Link href="/notebook/context#escalation" style={{ color: "var(--color-accent)" }}>Escalation row</Link>).
+            <Link href="/notebook/context#escalation" style={{ color: "var(--color-accent)" }}>Escalation row</Link>,
+            which also records a 2026-12-23 ruling, not built yet, on who counts as not-same).
           </li>
           <li>
             <strong>The record is kept by someone else.</strong> Evidence, not yet an argument
@@ -519,8 +520,8 @@ export default function Principles() {
               When a pattern works at one scale, apply it at every scale. Not
               unification, and not scope inflation — pragmatic reuse.
               Self-similar patterns at different scales. The Web4 equation
-              describes the cell, not the system. Each entity instantiates
-              the full set of Web4 primitives at its own scale.
+              describes the cell, not the system. Each entity is meant to
+              instantiate the full set of Web4 primitives at its own scale.
             </div>
           </div>
 
@@ -648,8 +649,9 @@ export default function Principles() {
               raising sessions, affordance shaping, fleet diversity, and memory
               systems. On four raising lines the tutor is a fixed script that does
               not respond to the model, so the loop this principle names is not what
-              those sessions record. The selection there is done by the consolidator
-              and the schedule{" "}
+              those sessions record. Selection could enter there only through the schedule, and through the consolidator&apos;s
+              notes where they reached the model, which by the committed code they did not{" "}
+              <Link href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>after 2026-06-07</Link>{" "}
               (<Link href="/notebook/raising/observations#session-protocol" style={{ color: "var(--color-accent)" }}>who conducts the sessions</Link>).
             </div>
           </div>

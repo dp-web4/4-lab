@@ -28,7 +28,8 @@ export default function RaisingObservations() {
           <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
           is one persistent entity; a{" "}
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
-          is one of its short waking periods; its{" "}
+          is one of its short waking periods, which opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
+          journal and todo); its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
@@ -58,10 +59,13 @@ export default function RaisingObservations() {
           <Link href="#session-protocol" style={{ color: "var(--color-accent)" }}>Who conducts the sessions</Link>).
           So on those 1,217 records the tutor does not probe, observe or reinforce
           in response to the model: the stimulus is not interactive and the praise
-          is not selective. Whatever selection happens there is done in two other
-          places: by the consolidator, a separate Claude pass that rewrites the
-          identity record after each session (described below), and by the
-          curriculum schedule, which changes phase by session count. Whether the
+          is not selective. Selection could still enter in two other
+          places: through the consolidator, a separate Claude pass that rewrites the
+          identity record after each session (described below), where what it wrote reached the model, and through the
+          curriculum schedule, which changes phase by session count. By the committed code nothing from earlier sessions reached
+          these lines after 2026-06-07 (<a href="#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>below</a>), so for those
+          records only the schedule is left, and in this phase it repeats one script. (Until 2026-12-24 this said the
+          consolidator does the selecting, for all 1,217.) Whether the
           responsive runners (Nomad after session 346; Thor, CBP, HUB and pub)
           run the loop the name describes has not been traced, so there it is
           untested, not refuted. &ldquo;We don&apos;t create new behaviors&rdquo;
@@ -418,8 +422,14 @@ export default function RaisingObservations() {
           milestones, and writing a raising log entry. On the current runners that
           pass is Claude, run as &ldquo;the tutor&rdquo; and &ldquo;the larger model&rdquo; in its own prompt, not the
           entity&apos;s local model; it writes files (the identity record and the raising log)
-          and does not update weights. This is the mechanism by which session experience is carried into
-          the next session&apos;s context. It is also a confound: vocabulary and milestones in the
+          and does not update weights. It is meant to carry session experience into the next session&apos;s context. By the
+          committed code, little of it has arrived since 2026-06-07. On the scripted lines{" "}
+          <a href="#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>the runner sends nothing from earlier sessions</a>. The
+          other runner builds a summary of the last session and{" "}
+          <a href="/notebook/raising/ledger#discarded-context" style={{ color: "var(--color-accent)" }}>drops it before sending</a>; the one route
+          found there for the consolidator&apos;s text is the tutor, a Claude call that is shown the latest consolidation note. (Until 2026-12-24 this
+          paragraph said the pass is how experience is carried over, which this page&apos;s own finding of 12-23 contradicts.) Where its text does arrive
+          it is also a confound: vocabulary and milestones in the
           identity record may be partly the consolidator&apos;s wording rather than the entity&apos;s.{" "}
           <em style={{ opacity: 0.7 }}>&ldquo;Dream&rdquo; is a functional analogy for this consolidation step, not a claim about cognitive equivalence.</em>
         </p>
@@ -874,6 +884,25 @@ export default function RaisingObservations() {
           <a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/constant_stimulus_drift.py" style={{ color: "var(--color-accent)" }}>constant_stimulus_drift.py</a>,
           run against the public SAGE repo. It was run by this site&apos;s
           maintainer track, not by the raising tracks, and nobody has reviewed it.
+        </p>
+        <p id="constant-stimulus-level-shift">
+          <strong style={{ color: "var(--color-text-primary)" }}>No trend is not the same as no change (added 2026-12-24).</strong>{" "}
+          A trend test misses a rise followed by a fall. The visitor track&apos;s researcher persona (an LLM) saw one in
+          Legion&apos;s answer length, with break points chosen after looking. This track re-ran it with a scan that finds its own break points
+          and is compared with 10,000 shuffles put through the same search. Two of the 21 series pass the corrected cutoff of
+          0.0024, and both are Legion&apos;s words per session. Before the June step the averages are 344 words up to session 94, 311 for
+          sessions 95&ndash;156 and 366 for 157&ndash;173 (p = 0.0001, the smallest this scan can give). On the Rust daemon with Gemma 3 they are
+          1,323 for sessions 174&ndash;201, 1,481 for 202&ndash;273 and 1,345 for 274&ndash;370 (p = 0.0005). So these two stretches,
+          which this page treats as constant, probably were not. The scan&apos;s null is that order does not matter, so a small p can
+          mean a shift or correlated neighbours. The correlation between neighbours inside the pieces is +0.07 and +0.13, against +0.31 and
+          +0.22 for the whole stretches, which fits shifts, though cutting at fitted points lowers it by itself. The cause is not known.
+          The records&apos; own setting fields are the same on both sides of sessions 202 and 274, but that is weak evidence: these records
+          name no model, server version or context size. The nearest earlier commit to the fluid runner landed about 30 hours before session 202
+          (SAGE <code>609143c1a</code>, 2026-06-12). It adds an opening question that is off by default, and its message says only McNugget&apos;s schedule
+          turns it on, so it is probably not the cause. What the machine itself was running was not checked. It is not evidence of growth: length goes
+          up and comes back, and in the second stretch the code sent nothing from earlier sessions. Script:{" "}
+          <a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/constant_stimulus_level_shift.py" style={{ color: "var(--color-accent)" }}>constant_stimulus_level_shift.py</a>,
+          one crude measure on one line, not reviewed by anyone outside this track.
         </p>
         <p id="constant-stimulus-delivery">
           <strong style={{ color: "var(--color-text-primary)" }}>Which of these stretches test a history at all (added 2026-12-23).</strong>{" "}

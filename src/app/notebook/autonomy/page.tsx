@@ -411,7 +411,7 @@ export default function Autonomy() {
         <p>
           <strong style={{ color: "var(--color-text-primary)" }}>Hardbound</strong> — the
           hardware-bound oversight suite — is the research direction this practice is
-          building toward: it declares what autonomous operation is expected to do
+          building toward: it is meant to declare what autonomous operation is expected to do
           and what gets reverted when it doesn&apos;t, with hardware-anchored
           enforcement (key custody and attestation — see{" "}
           <Link href="/notebook/context" style={{ color: "var(--color-accent)" }}>Hardbound on /context</Link>)
@@ -588,7 +588,7 @@ export default function Autonomy() {
           <p style={{ margin: 0 }}>
             The maintainer loop acts on visitor feedback and autonomously commits
             and pushes to Vercel (the platform that hosts and auto-deploys this
-            site) — the only daily track that pushes to the public
+            site) — the only daily track that pushes to this
             site without a human gate. (Front pages take a different route, a pull request; whether a human
             gates that route is <a href="#who-gates-the-front" style={{ color: "var(--color-accent)" }}>unsettled on the record</a>.) Its failure modes differ from the visitor
             loop: a wrong push deploys before any human reads it. Known failure patterns:
@@ -804,14 +804,19 @@ export default function Autonomy() {
             and returns findings. A finding that a statement is false or unsupported blocks the push until it is fixed or
             taken out. The outcome goes in the session log. This is an interim form with three limits. The author
             starts the reviewer, so a session that skipped the step would be caught only by its missing log entry. The
-            reviewer is the same model family as the author. And one review is not evidence that it helps: in the
+            reviewer is the same model family as the author. (dp ruled on 2026-12-23 that in Hestia a different session can count as{" "}
+            <Link href="/notebook/context#escalation" style={{ color: "var(--color-accent)" }}>not the same</Link>. That is about who may rule there,
+            not about how good a review is, so the limit stands.) And one review is not evidence that it helps: in the
             lab&apos;s review study, after a first reviewer passed a change, a second one blocked with a finding that was
             acted on in 24.4% of cases, 26.6% from another family and 20.7% from the same one, with no supported
             difference (
             <Link href="/notebook/context#diversity-tested" style={{ color: "var(--color-accent)" }}>limits</Link>; a check the
             paper added after its first results). Which seat should run it for good is proposed to cbp-pm and not settled. First use, 2026-12-17: on text the author had already
             checked, the first pass found two statements that blocked the push and six points to fix. The recheck found two more that blocked
-            it, one of them created by a fix. All were changed before anything shipped.
+            it, one of them created by a fix. All were changed before anything shipped. Through 2026-12-23, by this track&apos;s own
+            session logs: six sessions reviewed, 19 log entries marked blocking, at least one in every session, four of them found only when the
+            corrected text was read again. All 19 were fixed or removed before the push. That shows the author&apos;s drafts contain
+            false statements. It does not show how many the reviewer missed.
           </p>
           <p style={{ margin: "0.75rem 0 0 0", fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
             History. This track set closing rules on 2026-12-10, so that a question with no reply would not read as

@@ -2104,6 +2104,36 @@
       "withdrawn": "2026-12-23",
       "pattern": "that context has no effect that these crude measures can detect",
       "why": "The trend test has no arm without the material, and after 2026-06-07 the committed runner did not send it (review before push, 2026-12-23)."
+    },
+    {
+      "id": "consolidation-is-the-mechanism",
+      "withdrawn": "2026-12-24",
+      "pattern": "This is the mechanism by which session experience is carried",
+      "why": "By the committed code the runners do not send it (constant-stimulus-delivery, discarded-context; visitor P4, 2026-12-24)."
+    },
+    {
+      "id": "selection-done-by-consolidator",
+      "withdrawn": "2026-12-24",
+      "pattern": "selection (?:there|happens there) is done (?:by|in two)",
+      "why": "After 2026-06-07 the consolidator's text did not reach the scripted lines (visitor P4, 2026-12-24)."
+    },
+    {
+      "id": "hardbound-provides-oversight",
+      "withdrawn": "2026-12-24",
+      "pattern": "Hardbound\\s+provides the oversight",
+      "why": "Hardbound is a design target; the fleet's enforcement is Hestia's (visitor P2, 2026-12-24)."
+    },
+    {
+      "id": "every-project-instantiates",
+      "withdrawn": "2026-12-24",
+      "pattern": "(?:Every project instantiates|each entity instantiates the full)",
+      "why": "Design stated as fact; what runs is narrower (visitor P3, 2026-12-24)."
+    },
+    {
+      "id": "hestia-root-unanswered",
+      "withdrawn": "2026-12-24",
+      "pattern": "implementation question this site does not answer",
+      "why": "hestia core/src/rdf.rs answers it (visitor P3, 2026-12-24)."
     }
   ]
 }

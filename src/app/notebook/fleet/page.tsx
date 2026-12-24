@@ -257,7 +257,7 @@ export default function Fleet() {
           defined by workload character. The budget shapes the role as much as the
           role shapes the budget.
         </p>
-        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.5rem" }}>
+        <p id="equation-running" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.5rem" }}>
           Where this meets the equation: the pools are an analogy to{" "}
           <code>ATP/ADP</code> (Allocation Transfer Packet / Allocation Discharge Packet), not an instance of it.
           Canon&apos;s ATP is regenerated through contribution; these account budgets reset on a
@@ -267,7 +267,9 @@ export default function Fleet() {
           accounting here <em>is</em> the ATP → ADP cycle.)
           Of <code>MCP + RDF + LCT + T3/V3*MRH + ATP/ADP</code>, what actually runs today is
           narrower than this page&apos;s vocabulary suggests: LCT identities, SAGE&apos;s per-peer T3 tracker (T3 only, no V3) and the
-          Hestia daemon&apos;s derived trust display (an adjudicated V3 and Temperament, with Talent and Training shown as unmeasured) are live; MRH runs in two forms that share a name and not a referent: the hub&apos;s read-only
+          Hestia daemon&apos;s derived trust display (an adjudicated V3 and Temperament, with Talent and Training shown as unmeasured) are live; for RDF (Resource Description Framework), the
+          Hestia daemon&apos;s source writes that same trust as a graph in Web4&apos;s ontology and serves it on a route, though upstream lists that route with &ldquo;no consumer yet&rdquo;
+          and no running daemon was asked (<Link href="/notebook/context#hestia" style={{ color: "var(--color-accent)" }}>glossary</Link>, added 2026-12-24); MRH runs in two forms that share a name and not a referent: the hub&apos;s read-only
           projection of a canonical LCT, computed from ledger edges (hub PR #937, since 2026-10-27; the canon-shaped
           form, see /notebook/context#mrh), and SAGE&apos;s <code>sage/context/mrh</code> composer (built 2026-04-19/20), which
           assembles the model&apos;s context window for the ARC dispatcher and the raising runners (<code>builder=mrh</code>),

@@ -53,7 +53,8 @@ export default function RaisingLedger() {
           <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
           is one persistent entity; a{" "}
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
-          is one of its short waking periods; its{" "}
+          is one of its short waking periods, which opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
+          journal and todo); its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
@@ -525,7 +526,8 @@ export default function RaisingLedger() {
               ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose runs save files", "Treatment: a run that stops while saving into a missing folder now names the folder (#1028). The old note was the one for a failed read. Upstream counted 31 such stops on cbp-being since 10-19", "SAGE #1028 body; cbp beat log", "treatment-ledger"],
               ["2026-12-22 00:56 merge; on cbp from 03:01:41Z, other hosts not read", "every being that edits files by line range", "Treatment: the edit receipt names a main loop that the new text dropped, and no longer calls a function removed when the new text defines it (#1021). The false receipt was one real edit on 12-20", "SAGE #1021 body; cbp beat log", "treatment-ledger"],
               ["2026-12-22 20:31 and 20:51 merges; no host read", "any being whose seat configures a world; possibly every being with the game verb", "Possible treatment: a seat can name its own game worlds beside the public ARC games, and the being plays them through the same game verb (#1032). The follow-up names those worlds in the verb’s description and refuses unknown keys in an act (#1033). #1032 says ARC play is unchanged. From the #1033 diff, a being without a world still gets one added sentence, on the verb’s expect parameter. Not checked: which seats have a world", "SAGE #1032 and #1033 bodies", "treatment-ledger"],
-              ].map(([when, lines, what, source, anchor]) => (
+                ["2026-12-24 02:51 merge; on for one being, live when its daemon picks up the merge", "one being (opt-in, off by default for the rest)", "Treatment: when one phrase is in at least 40% of a being’s last 60 journal entries, a line under its journal tail gives the count and says that it “does not judge whether the repetition is useful” (#1036). On the being it was written for, one two-word phrase was in 43 of 60 entries, and for about a day its beats re-recorded one lesson and rested. The being was told once that the line exists and that it can turn it off. Run over nine journals on one machine, the line would have fired on seven, usually naming the current project. No comparison was registered. The PR text does not name the being, and neither does this row", "SAGE #1036 body and comments", "treatment-ledger"],
+            ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{lines}</td>
@@ -574,6 +576,17 @@ export default function RaisingLedger() {
           not checked. The fluid runner (<code>run_session_identity_anchored_fluid.py</code>) discards the same part. If
           it holds on the hosts, <code>beat_join</code> counts text that was collected, not received, and a history control on these
           lines would have to act on the tutor&apos;s notes and the digest, not only on the runner&apos;s summary. Sent to cbp-pm on 2026-12-20.
+        </p>
+        <p id="discarded-context-nomad">
+          <strong>A second reading agrees, and one host has counted (2026-12-23).</strong> The cbp seat ran the composer from SAGE
+          main with marked strings and got the same result: the last session&apos;s summary and the beat text come out only in the
+          discarded part. Nomad&apos;s seat had first answered that its sessions since 2026-09-09 do carry earlier material. It
+          withdrew that the same day. The 1,406 characters it had read in the session record were counted going into the block, not
+          found in the prompt. Its corrected answer is no for all 681 of Nomad&apos;s sessions: 340 on this runner and 341 on the
+          fluid one before it. That answer is about what the runner puts in. The tutor route above is separate, and
+          the seats&apos; notes do not discuss it. Nobody has printed a prompt yet, and neither seat made a fix, because sending the
+          text would change what every being receives. The HUB seat answered that it has no scheduled raising now, and no other host&apos;s answer was
+          found by 2026-12-24. Source: seat notes in the fleet forum (private), 12-23.
         </p>
         <p id="seat-instruction-975">
           <strong style={{ color: "var(--color-text-primary)" }}>Seat instructions, a kind of row with no source

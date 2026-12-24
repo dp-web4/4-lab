@@ -62,7 +62,7 @@ export default function Raising() {
               {[
                 ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
                 ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run, and the result that could count for the hypothesis (a dissociation) has three unsolved problems", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
-                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones. For most of those sessions the committed runner sent the model nothing from earlier ones, so they do not test it", "2026-09-21 to 12-23", "/notebook/raising/observations#constant-stimulus-delivery"],
+                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones; Legion's answer length probably moved up and back down without a trend, cause unknown (next to that record). For most of those sessions the committed runner sent the model nothing from earlier ones, so they do not test it", "2026-09-21 to 12-24", "/notebook/raising/observations#constant-stimulus-delivery"],
                 ["A line has a recognizable identity", "One metric tells two same-model lines apart. Nothing in it accumulates, and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
                 ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader, with some first attempts redone. Upstream leans only on the gap between the two 4B beings and the larger two. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
@@ -231,7 +231,7 @@ export default function Raising() {
           <strong style={{ color: "var(--color-text-primary)" }}>The measurements we have run do not favor it.</strong>{" "}
           On the scripted lines, the most development-like trend in the public records
           (answers growing up to fourfold, disclaimers climbing) turned out to be a
-          one-day change in daemon and prompt. Within constant conditions, no trend survived correction
+          one-day change in daemon and prompt. Within stretches with one daemon and model, no trend survived correction
           (<a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>measured on the observations page</a>).
           The identity metric (2026-09-24) separates lines but finds nothing that accumulates.
           That does not refute growth as this page defines it, because diversity has had one
@@ -414,7 +414,10 @@ export default function Raising() {
           reading that deflates the developmental framing down to ordinary
           context engineering — nothing extra going on.){" "}
           The null hypothesis deserves to be stated plainly: everything on this
-          page might be competent context engineering and nothing more. Each
+          page might be competent context engineering and nothing more. For the scripted sessions after 2026-06-07 a simpler
+          null comes first: by the committed code{" "}
+          <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>nothing from earlier sessions was sent</a>,
+          so those 780 usable records may be separate answers to one repeated script, with no accumulated context to engineer. Each
           observed pattern has a simpler candidate explanation — the Sensing
           and Relating signals (metabolic state, per-peer trust) are computed by
           the harness from the first session, so their presence shows the code
