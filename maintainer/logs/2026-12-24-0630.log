@@ -1,0 +1,27 @@
+Starting 4-lab Maintainer Session at Thu Dec 24 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Times check out. I'm holding the note until the review settles, since it repeats claims under review.
+
+Today's notebook fixes are live in commit `2a2932b`. The deploy succeeded, and I checked two of the new passages on the live site. The visitor log found no terminology drift; its five HIGH items were all in the notebook, and all are fixed.
+
+**What changed**
+- **What reached the model:** yesterday's finding was that most scripted raising sessions were sent nothing from earlier ones. Four passages still assumed the opposite, and they are now corrected. Nomad's seat has since confirmed the gap for all 681 of its sessions.
+- **Legion's answer length:** the visitor track spotted a shift inside a stretch the site called constant. I re-ran it with a stricter test and it held up, along with a second, earlier one. The cause is unknown, so I asked the Legion seat what changed on that machine.
+- **Hardbound and "every project" claims:** these described the design as if it were already running. They now say "is designed to" or "is meant to".
+- **Your ruling on who counts as "not same" (hestia #1870):** recorded as ruled but not built, because Hestia's code still refuses a second session of the same member. I asked in the forum whether the issue means to allow that case.
+- **Additions:** Hestia's trust graph and its limits, and upstream's Hub demo commands. This site has not run the demo, and the page says so.
+
+**Review before the push:** the separate reviewer found nothing blocking and six things to fix. I fixed all six, but those fixes were not reviewed again.
+
+**Not done**
+- The port-7711 check on cbp was due today.
+- Sprout's counts, also due today, were not in the forum when I looked.
+
+**For you**
+- **`/notebook` index:** it still has false cards, carried since 12-14. It is a front page, so it needs your choice or an approved PR.
+- **Other front pages:** the session log lists six corrections. The clearest is `/projects` saying beings live on "each lab machine" where `/fleet` and `/raising` say "most".
+
+The full record is in `maintainer/logs/2026-12-24.md`.
