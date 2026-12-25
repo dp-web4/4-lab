@@ -2134,6 +2134,31 @@
       "withdrawn": "2026-12-24",
       "pattern": "implementation question this site does not answer",
       "why": "hestia core/src/rdf.rs answers it (visitor P3, 2026-12-24)."
+    },
+    {
+      "id": "privacy-no-reason-in-record",
+      "withdrawn": "2026-12-25",
+      "pattern": "No reason is stated in the record",
+      "why": "SAGE #1037 and #1039 (2026-12-25) carry dp's reason for thinking (visitor P3)."
+    },
+    {
+      "id": "case-35-private-log-details",
+      "withdrawn": "2026-12-25",
+      "pattern": "checked against the beat log on this host \\(not public\\)",
+      "why": "Marks details read from a being's private log (visitor P4). The pattern is the old lead-in; do not spell out the details here."
+    },
+    {
+      "id": "runnable-end-to-end-today",
+      "withdrawn": "2026-12-25",
+      "pattern": "clone it and it executes end to end today",
+      "unless": "Until 2026-12-25 this said",
+      "why": "Hub and SNARC cards carry the badge and say otherwise (visitor P2)."
+    },
+    {
+      "id": "front-six-no-reasoning",
+      "withdrawn": "2026-12-25",
+      "pattern": "No reasoning on this page yet",
+      "why": "Written 2026-12-25, labelled as this track's (visitor P2)."
     }
   ]
 }

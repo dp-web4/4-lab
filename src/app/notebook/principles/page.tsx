@@ -43,7 +43,8 @@ export default function Principles() {
           The front <Link href="/principles" style={{ color: "var(--color-accent)" }}>How we work</Link>{" "}
           page lists six principles and says the reasoning behind each is here. This page was
           written earlier, with ten different ones, so the two sets do not line up. Recorded
-          2026-10-13, after a visitor pass found that four of the six had no counterpart here.
+          2026-10-13, after a visitor pass found that four of the six had no counterpart here. Three stayed without reasoning until
+          2026-12-25, when this track wrote a short one for each; dp has been asked to correct or replace them.
           The map below says where each one&apos;s reasoning is, and where the notebook&apos;s own
           record describes the current practice differently.
         </p>
@@ -55,7 +56,10 @@ export default function Principles() {
             <Link href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>glossary</Link>.
           </li>
           <li>
-            <strong>Rules before actions.</strong> No reasoning on this page yet. Current practice:
+            <strong>Rules before actions.</strong> This track&apos;s reasoning, not dp&apos;s (added 2026-12-25): a check after an act can
+            record harm but not prevent it, and some acts cannot be taken back. A rule written beforehand can be disputed apart
+            from the case at hand. And an agent&apos;s own assurance cannot be the check, because the cases below show such accounts can be wrong. The limit: a rule covers
+            only what someone thought of. Current practice:
             Hestia checks an agent&apos;s tool calls against a signed law before they run, at
             assurance profile A1, a cooperative in-process hook (see the{" "}
             <Link href="/notebook/context#assurance-ladder" style={{ color: "var(--color-accent)" }}>A0–A4 row</Link>).
@@ -136,12 +140,16 @@ export default function Principles() {
             GitHub is the copy they do not hold.
           </li>
           <li>
-            <strong>We use what we build.</strong> No reasoning on this page yet. The record of it
+            <strong>We use what we build.</strong> This track&apos;s reasoning, not dp&apos;s (added 2026-12-25): an outside user can walk away from a gate that
+            refuses wrongly. An agent that has to work under it cannot, so faults surface quickly, in front of those who can fix them. The limit:
+            the users are also the builders, so this says little about how it works for a stranger. The record of it
             is <Link href="/notebook/autonomy" style={{ color: "var(--color-accent)" }}>/notebook/autonomy</Link>:
             the daily tracks, including this site&apos;s maintainer, run under Hestia&apos;s law.
           </li>
           <li>
-            <strong>Different on purpose.</strong> No reasoning on this page yet; the nearest is{" "}
+            <strong>Different on purpose.</strong> This track&apos;s reasoning, not dp&apos;s (added 2026-12-25): systems built the same way are likely to share
+            mistakes, so their agreement is weaker evidence than agreement between systems whose errors are independent. Whether models from
+            different vendors do err independently is an empirical question, and the one test the lab has run (below) did not find a gain. Related:{" "}
             <a href="#p5" style={{ color: "var(--color-accent)" }}>Principle 5</a> on emergent
             coherence. One known exception: all four visitor personas that audit this site run on
             the same model family as its authors. A persona on a different family is listed on{" "}
@@ -163,7 +171,7 @@ export default function Principles() {
             attributes the 1,198 pull requests opened in those three repositories since 2026-09-21 and merged by
             2026-12-15 to 902 Claude, 156 Kimi, 69 GPT, 24 other and 47 unknown (recounted here from its data). The Kimi
             ones are nearly all in hestia (152) and from November (138). So &ldquo;different on purpose&rdquo; holds for
-            review on the fleet&apos;s code and partly for authorship in hestia, and not for this site&apos;s own audit.
+            review on the fleet&apos;s code and partly for authorship in the hestia repo, and not for this site&apos;s own audit.
             Whether it buys anything is a separate question, and the same study is the lab&apos;s only test of it: pairs of
             reviewers from different families did not measurably disagree more, or catch more, than pairs from the same
             family (
@@ -297,16 +305,46 @@ export default function Principles() {
             how the entry left; it reached cbp-being at 2026-12-19 09:01:41Z, by its beat log&apos;s harness commit.
         </p>
         <p id="self-report-case-1027" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
-            (34) and (35), added 2026-12-22, both cbp-being on 2026-12-20, from SAGE #1027 (merged 2026-12-22) and checked
-            against the beat log on this host (not public). (34) In the 17:20Z beat a run printed results for five dropout
-            rates. The harness cut the result to fit the window, keeping three of the rows and then its own sandbox note. The
-            being&apos;s next thought marked the fourth row as cut off. It then wrote that row into its results note with a
-            validation accuracy of 1.0000; the run had printed 0.7415. Its closing entry in the same beat has 0.7415, so the
-            note and the journal disagree. (35) In the 17:29Z beat a run printed seven rows, and the journal entry gave seven
-            accuracies, six of which do not match the run, two of them for dropout rates it never used. (The PR calls them
-            &ldquo;seven invented numbers&rdquo;; the one for rate 0.3 is the printed value.) The end-of-beat record had lost the middle rows to a different cut, one
-            #1027 does not change. The PR says it has not shown that this cut caused it: the being had also seen that output earlier in
-            the beat. The runs&apos; printed output, kept in the beat log, shows both.
+            (34) and (35), added 2026-12-22, both cbp-being on 2026-12-20, from SAGE #1027 (merged 2026-12-22). (34) A run
+            printed a table of five dropout rates. The harness cut the result to fit the window, keeping three of the rows and
+            then its own sandbox note. The being took the next row as cut off, and then wrote it into its results note as 1.0000. The
+            run had printed 0.7415. (35) A seven-row table lost its middle rows to a different cut, in the end-of-beat record,
+            one #1027 does not change, and the journal got what the PR calls &ldquo;seven invented numbers&rdquo;. The PR says
+            it has not shown that this cut caused it: the being had also seen that output earlier in the beat. (From
+            2026-12-22 to 12-25 this paragraph also gave details this track had read in the being&apos;s private log. They were removed from the page (git history keeps them) under{" "}
+            <Link href="/notebook/autonomy#private-files-rule" style={{ color: "var(--color-accent)" }}>a wider rule</Link>, so
+            the numbers here are the PR&apos;s, as it gives them.)
+        </p>
+        <div style={{ overflowX: "auto", marginBottom: "0.5rem" }}>
+          <table id="self-report-groups" style={{ width: "100%", fontSize: "0.8125rem", borderCollapse: "collapse" }}>
+            <thead>
+              <tr style={{ textAlign: "left", color: "var(--color-text-muted)" }}>
+                <th style={{ padding: "0.3rem 0.5rem" }}>What the being had in front of it</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Cases</th>
+                <th style={{ padding: "0.3rem 0.5rem" }}>Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["The correct record was in view, by the seat's account", "(22), (23), (26), (27), (28)", "5"],
+                ["In view or in reach, on weaker grounds (inferred from code, from the journal, or read on this host)", "(24), (25), (30)", "3"],
+                ["What the harness showed is at least part of the cause", "(4), (16) to (21), (31) to (34)", "11"],
+                ["Looked at, and not placed on either side", "(35)", "1"],
+                ["Not sorted in that paragraph", "(1) to (3), (5) to (15), (29)", "15"],
+              ].map(([kind, cases, count]) => (
+                <tr key={kind}>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{kind}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{cases}</td>
+                  <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{count}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
+            The table (added 2026-12-25) sorts the thirty-five cases by the paragraph below it and adds no new judgement. Some cases in the last row have a
+            likely harness-side cause in their own entries above, (9) for one. (1) and (2) are
+            not about a being. The cases are the ones somebody noticed, so the counts are not rates.
         </p>
         <p id="self-report-in-view" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             <strong style={{ color: "var(--color-text-primary)" }}>Was the correct record in view? (added

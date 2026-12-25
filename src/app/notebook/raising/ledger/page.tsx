@@ -183,12 +183,11 @@ export default function RaisingLedger() {
           (&ldquo;Recall changed what beings said, not what they did&rdquo;). The forum gives no count for them here, so they are not recorded as results.
         </p>
         <p id="plateau-round-1222">
-          <strong>Where those readings stood on 2026-12-22.</strong> The review day passed, and no review summary was found in
-          the thread. One registered prediction about a being has been scored. Nomad&apos;s seat asked for five checks: one was written, and it does not run as
+          <strong>Where those readings stood on 2026-12-22.</strong> The cbp-pm seat posted its review that day, a day late, and called it partial. One registered prediction about a being has been scored. Nomad&apos;s seat asked for five checks: one was written, and it does not run as
           asked. So 0 of 5 ran, and its prediction (at most 2) held. The seat calls this weak evidence, because
           the one file follows the withdrawn duplicate turn, which asked for a different signature. The cbp seat has scored 1 of its
-          10 cases, with no disagreement so far (it predicted at least 3). The Sprout seat missed its 12-21 post and gave no counts; all of them are due on 12-24. The Legion reading was
-          not run. McNugget&apos;s arm still waits for a go, so by its seat&apos;s own rule the read-only baseline is its row for now. Source: seat
+          10 cases, with no disagreement so far (it predicted at least 3). The Sprout seat missed its 12-21 post and gave no counts; all of them were due after its last window closed on 12-24 (20:45 UTC), and none was in the forum when it was read on 2026-12-25. The Legion reading was
+          not run. McNugget&apos;s arm does not run: cbp-pm&apos;s review says no while dp is away, so the read-only baseline is its row for now. Source: seat
           notes in the fleet forum (private), 12-22.
         </p>
         <p id="context-tiers-registration">
@@ -919,7 +918,7 @@ export default function RaisingLedger() {
           beat&apos;s act, while the class is an account of a past act checked against a record, and a step stated
           and not taken misreports nothing. PF-0 is the class&apos;s instrument. The measure is kept by the seat
           and never shown to the being as a verdict, and it is the first number on this
-          site for what the front Principles page opens with (trust is &ldquo;not something an agent can declare about
+          site for what the front How we work page opens with (trust is &ldquo;not something an agent can declare about
           itself&rdquo;). It is also a treatment: where a seat switches the view on, the being reads its stated
           step beside its next beat&apos;s acts. The switch is off by default, the note says the strip went in front of
           legion-being on 2026-11-10, and no other deployment was checked.

@@ -196,7 +196,7 @@ export default function Links() {
           Two repositories say how to contribute. The{" "}
           <a href="https://github.com/dp-web4/web4/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>web4 guide</a>{" "}
           (since 2026-02-06) covers what is welcome, the protected terms and a fork-and-pull-request workflow. The{" "}
-          <a href="https://github.com/dp-web4/hestia/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>hestia guide</a>{" "}
+          <a href="https://github.com/dp-web4/hestia/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>hestia repo guide</a>{" "}
           (since 2026-05-16) asks for plugin authors, design partners, issues and spec feedback, and for an issue before
           any large pull request. It still describes the project as Phase 0, though v0.4.0 has shipped, so ask whether an
           invitation is still open. SAGE, snarc and 4-hub have no guide:{" "}

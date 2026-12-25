@@ -497,7 +497,9 @@ export default function RaisingObservations() {
           <li>
             <strong>&ldquo;Beings keep recognizable habits and concerns … across a change of model.&rdquo;</strong>{" "}
             (Front text until 2026-10-30. Since PR #3 it reads &ldquo;Beings carry their records across
-            hundreds of sessions and across a change of model&rdquo;, which this record supports.){" "}
+            hundreds of sessions and across a change of model&rdquo;. This record supports that for the files, which were kept. It does not show that each session was given them:
+            on the scripted lines after 2026-06-07, by the committed code,{" "}
+            <a href="#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>nothing from earlier sessions reached the model</a>.){" "}
             This is the observation the sections below read as a null. The port observation is internal
             and not yet a finding, and the one identity metric separates lines but finds nothing that
             accumulates (see{" "}
@@ -903,6 +905,29 @@ export default function RaisingObservations() {
           up and comes back, and in the second stretch the code sent nothing from earlier sessions. Script:{" "}
           <a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/constant_stimulus_level_shift.py" style={{ color: "var(--color-accent)" }}>constant_stimulus_level_shift.py</a>,
           one crude measure on one line, not reviewed by anyone outside this track.
+        </p>
+        <p id="legion-outage-june">
+          <strong style={{ color: "var(--color-text-primary)" }}>What the machine was doing (added 2026-12-25).</strong>{" "}
+          Legion&apos;s seat answered on 2026-12-24 (fleet forum, private; its account, and only the checkout part was checked here). From the evening of 2026-06-12 to 07-01 its supervising
+          sessions all failed at start, because the model they were set to use was unavailable. Raising runs on a local model, so it carried
+          on alone. In that time its SAGE checkout drifted from the shared code, the disk filled to 99%, and another job on the
+          same graphics card changed its load. Supervision came back on 07-01 at 13:25 local time. The two June and July shifts sit near those
+          edges: answers got longer about 20 to 26 hours after the last good supervised run, and shorter about 12 to 18 hours after the
+          recovery. The seat finds only weak matches for the two earlier shifts. This is a match in time, not a cause, and the seat says the same. It could not check whether the model
+          server was upgraded. It also corrects an assumption in the paragraph above: a search of the shared code says
+          little about what Legion ran in those weeks. The delivery finding below rests on the same kind of reading. The code that drops earlier
+          sessions was already in place before 06-12, so an out-of-date copy should have dropped them too, but local edits cannot be ruled out.
+        </p>
+        <p id="legion-checkout-check">
+          <strong style={{ color: "var(--color-text-primary)" }}>One of its candidates gets no support (added 2026-12-25).</strong>{" "}
+          The seat says nothing was pulled for the 19 days. SAGE&apos;s public history shows otherwise: the checkout caught up once in the middle. Legion&apos;s held-back raising commits were
+          rebased in two batches, 42 of them at 01:01 on 06-24, just after session 240, and about 30 on 07-01. If old code had caused the longer answers,
+          they should have changed on 06-24. No change was found: 1,499 words per session before (39 sessions) and 1,460 after (33), p = 0.40,
+          and a drop as large as the one in July falls just outside the 95% interval. The limits are real. In the runner Legion uses, that catch-up changed only comments and the size of an option that, by the committed
+          code, Legion does not turn on, so it was a weak test of whether different code matters. A git catch-up does not show that the daemon was rebuilt.
+          Uncommitted local edits could have survived it. And this says nothing against the disk, the graphics card or the model server. Script:{" "}
+          <a href="https://github.com/dp-web4/4-lab/blob/main/maintainer/analysis/legion_checkout_check.py" style={{ color: "var(--color-accent)" }}>legion_checkout_check.py</a>,
+          one measure on one line, not reviewed by anyone outside this track.
         </p>
         <p id="constant-stimulus-delivery">
           <strong style={{ color: "var(--color-text-primary)" }}>Which of these stretches test a history at all (added 2026-12-23).</strong>{" "}

@@ -21,7 +21,9 @@ export default function Raising() {
           on some lines, varied prompts on others; see{" "}
           <Link href="/notebook/raising/observations#session-protocol" style={{ color: "var(--color-accent)" }}>Who conducts the sessions</Link>),
           and watching what accumulates across hundreds of sessions of one
-          identity. The real comparator is not
+          identity. (What accumulates is the record. On the scripted lines after 2026-06-07, by the committed code, nothing from earlier
+          sessions{" "}
+          <Link href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>reached the model</Link>.) The real comparator is not
           training but task-specific context engineering, the lever{" "}
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>/arc-agi-3</Link>{" "}
           reports as its headline lesson (untested by ablation); whether raising differs from it in
@@ -31,8 +33,7 @@ export default function Raising() {
           How it is run is changing. An issue in the repo of SAGE (Situation-Aware Governance Engine, the beings project), #934, opened 2026-12-04 by{" "}
           <Link href="/notebook/context#cbp-pm" style={{ color: "var(--color-accent)" }}>cbp-pm</Link> and still open, quotes dp, the lab&apos;s human lead: raising &ldquo;should be
           on demand by the beings, not something we schedule as regular classroom (though, we may bring that back in a more
-          school-like form later).&rdquo; pub, one of the lab&apos;s eight machines, has retired its schedule, and by the last
-          count here{" "}
+          school-like form later).&rdquo; pub, one of the lab&apos;s eight machines, has retired its schedule, and by the last count here (hosts counted 2026-12-04, narrowed by 2026-12-17){" "}
           <Link href="/notebook/raising/ledger#on-demand-direction-934" style={{ color: "var(--color-accent)" }}>at most three hosts</Link>{" "}
           still ran sessions with any replies in them. What this page reports about raising comes from the scheduled sessions.
         </p>
@@ -47,7 +48,7 @@ export default function Raising() {
           allows, warns on or refuses each act.
         </p>
 
-        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands (2026-12-20)</h2>
+        <h2 id="status" style={{ marginTop: "1.5rem" }}>Where each claim stands</h2>
         <div style={{ overflowX: "auto" }}>
           <table style={{ width: "100%", fontSize: "0.8125rem", borderCollapse: "collapse" }}>
             <thead>
@@ -125,7 +126,11 @@ export default function Raising() {
           <a href="/notebook/raising/ledger#models-or-trajectories" style={{ color: "var(--color-accent)" }}>open since 2026-11-09</a>,
           and was sent to cbp-pm for dp on 2026-12-18. Second, the offline scramble control, the window-free test closest to the developmental claim, runs on a
           line&apos;s session history. No line has published a session since 2026-09-27 (publication stopped under the
-          2026-09-19 ruling, some lines earlier), so only the lab can run it on current data. A version that permutes what
+          2026-09-19 ruling, some lines earlier), so only the lab can run it on current data. The older public records do not get around this, in this page&apos;s reading (added 2026-12-25). On the scripted lines, the stretch where earlier material probably did reach the model is Legion and McNugget before 2026-06-07. (On the adaptive runner some can
+          come back through the{" "}
+          <a href="/notebook/raising/ledger#discarded-context" style={{ color: "var(--color-accent)" }}>tutor</a>, whose prompts vary, so it is no cleaner.) For the scripted stretch the exact prompts were not saved, the
+          records do not name the model or its settings, and no task measure exists. What the model was shown was also a
+          short window of quotes and notes, so reordering older sessions would change little of it. A version that permutes what
           the being wrote itself (notes, settled answers) would also need files that left SAGE main on 2026-12-17
           (<a href="/notebook/autonomy#private-writing-1009" style={{ color: "var(--color-accent)" }}>the rulings</a>).
           Whether the lab may use a copy of that private writing is with dp (asked 2026-12-17), and until dp answers,

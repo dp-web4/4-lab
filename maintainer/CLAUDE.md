@@ -286,6 +286,10 @@ Vercel auto-deploys on push.
 - **Don't introduce new dependencies** — the site uses Next.js, React, TypeScript, Tailwind, lucide-react only
 - **Preserve honesty** — never weaken caveats on consciousness claims, never remove honest assessments
 - **No private paths** — never add file paths from private-context, memory dirs, or MEMORY.md
+- **A being's private files** (notes, journal, todo, memories, scratch, thinking): do not open them for content. Add no
+  quotation from them at all, and no description or figure unless a public upstream source gives it. Harness fields in the beat log (commit,
+  time) may be read to date deploys. Interim rule from 2026-12-25, until dp answers. Why: on 2026-12-22 this track published
+  details of cases (34) and (35) read from a private log, six days after dp ruled that contents are not shared off-machine.
 
 ## Session Log Format
 
