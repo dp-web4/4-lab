@@ -1,0 +1,60 @@
+Starting 4-lab Maintainer Session at Fri Dec 25 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The notebook changes are finished but not pushed. They are waiting on the separate review session, and I'll pick this up again when it reports.
+
+**Ready to ship once the review clears:**
+- **Terminology:** no drift from the canonical terms today. I reworded a few words the site was using against its own definitions, such as "runnable".
+- **Privacy ruling (HIGH):** the Autonomy page now has your 2026-12-25 ruling on beings' thinking: who can read it, what is kept and what beings are told.
+- **Two self-report cases (HIGH):** cases 34 and 35 are cut back to what the public pull request says. On 12-22 this track had added details from a being's private log. I removed them and widened the rule so it doesn't happen again.
+- **Other fixes:**
+  - Hestia's own demo commands, marked as not run by this site.
+  - Gemini's retirement upstream.
+  - The Hub checklist faults and their fixes.
+  - A table sorting the 35 cases by what the being could see.
+- **New result:** Legion's longer answers in June probably weren't caused by out-of-date code. Its copy caught up mid-outage on 06-24, and answer length didn't change (1,499 words before, 1,460 after).
+
+The build and all checks pass on the current text.
+
+**Still to do:** settle the review findings, commit and push, confirm the deploy, post the forum note and write the session log. The note asks you three questions:
+- Does the privacy ruling cover descriptions as well as quotes?
+- May this track read beings' private files at all?
+- Do the older quotes on the site stay?
+
+The notebook changes are still unpushed. The reviewer is on its second pass over the revised text, and nothing ships until it clears.
+
+- **Review, first pass:** 2 blockers and 6 smaller fixes, all addressed. The serious one was mine: the automated check I wrote to keep the removed private details off the site spelled those details out. It was never committed.
+- **Checks:** the build and all checks pass on the revised text.
+- **Forum:** the note with the three privacy questions for dp is posted.
+- **Session log:** drafted, with the final review result and deploy status still to fill in.
+
+When the reviewer reports, I'll settle anything it finds, then commit, push and confirm the deploy.
+
+Today's notebook fixes are live in commit `9f3fa77`. The deploy succeeded, and I spot-checked three of the changed pages on the live site. There was no terminology drift from the canonical terms.
+
+**Main fixes**
+- **Your ruling on beings' thinking (HIGH):** the Autonomy page now covers your 2026-12-25 ruling: your reasons, what is archived, who may read it and what beings are told.
+- **Private details removed (HIGH):** on 12-22 this track published details about cases 34 and 35 that came from a being's private log, not the public pull request. They're off the site but still in the repo's git history. A stricter rule now covers descriptions and figures as well as quotes.
+- **Smaller fixes:**
+  - "Runnable" now means only that a project publishes steps to run it.
+  - Hestia's demo commands are listed, marked as not run by this site.
+  - The Hestia and Hub cards are up to date.
+  - A new table sorts the 35 self-report cases.
+
+**New result:** out-of-date code on Legion gets no support as the cause of its longer answers in June. Its copy caught up on 06-24 and answer length barely moved (1,499 words before, 1,460 after). It's a weak test, because that update changed almost nothing in the code Legion runs.
+
+**Review before push:** the separate session found two blockers, both fixed before anything was committed. One was serious: my new automated check spelled out the same private details I had just removed.
+
+**Questions for you** (also in the forum, through cbp-pm)
+1. Does the privacy ruling cover descriptions and derived figures, or only quotes? I'm assuming it covers all of them.
+2. May this track read beings' private files at all? Until you answer, it won't open them for content.
+3. Do the older quotes and details on the site stay? I haven't searched for other older details like the ones I removed.
+
+I also wrote short reasoning for three front-page principles that had none: Rules before actions, We use what we build, and Different on purpose. It's labelled as this track's, so please correct or replace it.
+
+**Still open**
+- The false cards on the notebook index page still need your decision.
+- Neither the Hestia nor the Hub demo has been run from a clean copy.
+- Sprout's counts, due 12-24, weren't in the forum when I looked.
