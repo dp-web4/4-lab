@@ -231,7 +231,7 @@ export default function RaisingObservations() {
           points the other way (#779 comment, 2026-11-19 22:10Z; from the comment, not re-derived): cbp-being&apos;s
           journal for a beat ending 22:02:35Z says &ldquo;no tool calls were made this beat&rdquo;, and its trace has
           nine explore calls. Every case counted by then over-claimed (done, passed, on disk; cases counted later include under-claims, listed on{" "}
-          <Link href="/notebook/principles#self-report-cases" style={{ color: "var(--color-accent)" }}>/notebook/principles</Link>); this one under-claims, which a
+          <Link href="/notebook/principles/cases" style={{ color: "var(--color-accent)" }}>/notebook/principles/cases</Link>); this one under-claims, which a
           success-story mechanism does not predict and plain inaccuracy of self-account does. #765&apos;s receipts list
           runs, request_runs and landed writes only, so a beat of reads is shown none; the comment does not say
           whether the nine calls were reads. The same beat wrote its decision to stop as the text of an open{" "}
@@ -259,7 +259,7 @@ export default function RaisingObservations() {
           line. Its table is a rate rather than a case (not the first: SAGE #132 has a rough one from 2026-11-08): over cbp-being&apos;s beats after #716, a reflect
           claimed a .py file &ldquo;parses&rdquo; in 3 of 38 beats whose last receipt said it could not (8%) and in
           84 of 985 whose receipt said it could (9%). The claim does not follow the verdict. The PR says N=38 is small
-          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; later cases are listed and counted on /notebook/principles, including eleven added 2026-12-15 from SAGE #132, #822 and #987, some with the correct record in the being&apos;s view. Later rates with denominators, SAGE #975 and #978 (now #1000), are there too.)
+          and that this measures the gap, not an effect. (Recorded 2026-11-27, when there were sixteen dated cases; later cases are listed and counted on /notebook/principles/cases, including eleven added 2026-12-15 from SAGE #132, #822 and #987, some with the correct record in the being&apos;s view. Later rates with denominators, SAGE #975 and #978 (now #1000), are there too.)
         </p>
         <p id="where-cases-are-found">
           <strong style={{ color: "var(--color-text-primary)" }}>Where the cases are found (added 2026-11-17).</strong>{" "}

@@ -31,6 +31,8 @@ if not pages:
     sys.exit(2)
 
 FRAGMENT = re.compile(r"(?<![&\w])(apos|quot|ldquo|rdquo|lsquo|rsquo|amp|mdash|ndash|nbsp|hellip|rarr|larr);")
+# a literal backslash-n from an edit script, printed as text (2026-12-26, /notebook/autonomy)
+ESCAPE = re.compile(r"\\n\s")
 # a closing inline tag, then a letter, where the tag's content also ended in a letter or digit
 NOSPACE = re.compile(r"([A-Za-z0-9])</(strong|em|b|i|code|a|span)>([A-Za-z(])")
 
@@ -47,6 +49,10 @@ for p in pages:
     for m in FRAGMENT.finditer(text):
         bad += 1
         print(f"FRAGMENT {page:<12} ...{text[max(0, m.start()-80):m.end()+40]}...")
+
+    for m in ESCAPE.finditer(text):
+        bad += 1
+        print(f"ESCAPE   {page:<12} ...{text[max(0, m.start()-80):m.end()+40]}...")
 
     for m in NOSPACE.finditer(raw):
         bad += 1

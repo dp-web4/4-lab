@@ -51,7 +51,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4"
             title="dp-web4 (GitHub account)"
-            description="The account itself, and the only complete list: 24 public original repos and 38 public forks (GitHub API, 2026-12-11; 37 on 2026-11-18). The list below is a selection: 15 of the public originals and 4 of the forks are annotated here (each fork marked; fork flags rechecked against the GitHub API, 2026-12-07), plus one private repo's public description."
+            description="The account itself, and the only complete list: 24 public original repos and 40 public forks (GitHub API, 2026-12-26; 38 on 2026-12-11). The list below is a selection: 15 of the public originals and 4 of the forks are annotated here (each fork marked; fork flags rechecked against the GitHub API, 2026-12-07), plus one private repo's public description."
           />
           <ExternalLink
             href="https://github.com/dp-web4/web4"
@@ -190,7 +190,7 @@ export default function Links() {
           <a href="https://github.com/dp-web4/web4/issues" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Web4</a>{" "}
           are the most active issue trackers. The{" "}
           <a href="https://github.com/dp-web4" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>dp-web4 account</a>{" "}
-          holds 50 original repos — 24 public, 26 internal — plus 40 forks of external work the lab builds on (38 public, two internal), 90 repositories in all. (&ldquo;Original&rdquo; means not-a-fork. Counted against the GitHub API on 2026-12-11; on 2026-11-18 it was 46 originals (24 public) and 38 forks (37 public), and the public fork added since is llm.asm (2026-12-05); the 2026-09-12 count was 40 originals (21 public) and 33 forks (32 public). Since then three public originals, repo-plane, agent-collab and swe-paper (2026-11-12), and five public forks, two of Google&apos;s adk-python repos, gitea, KiCAD-MCP-Server and freerouting (2026-11-13), were added.) Clone what interests you, experiment, and open a discussion if you want to engage.
+          holds 52 original repos — 24 public, 28 internal — plus 42 forks of external work the lab builds on (40 public, two internal), 94 repositories in all. (&ldquo;Original&rdquo; means not-a-fork. Counted against the GitHub API on 2026-12-26. On 2026-12-11 it was 50 originals (24 public) and 40 forks (38 public), and the public forks added since are pi (2026-12-22) and crypto-notes (2026-12-24). On 2026-11-18 it was 46 originals (24 public) and 38 forks (37 public), and the public fork added by 12-11 was llm.asm (2026-12-05); the 2026-09-12 count was 40 originals (21 public) and 33 forks (32 public). Since then three public originals, repo-plane, agent-collab and swe-paper (2026-11-12), and five public forks, two of Google&apos;s adk-python repos, gitea, KiCAD-MCP-Server and freerouting (2026-11-13), were added.) Clone what interests you, experiment, and open a discussion if you want to engage.
         </p>
         <p style={{ fontSize: "0.9rem", color: "var(--color-text-muted)" }}>
           Two repositories say how to contribute. The{" "}

@@ -21,6 +21,7 @@ export const pages: NavItem[] = [
   { title: "Notebook: Autonomy", href: "/notebook/autonomy", description: "The daily autonomous tracks and the limits of their review.", keywords: ["autonomy", "cron", "visitor", "maintainer", "explorer", "cycle"] },
   { title: "Notebook: Projects", href: "/notebook/projects", description: "Every repository with maturity and what each claim rests on.", keywords: ["projects", "repos", "maturity"] },
   { title: "Notebook: Principles", href: "/notebook/principles", description: "The principles, with their reasoning.", keywords: ["principles", "substrate", "fractal", "synthon"] },
+  { title: "Notebook: Self-report cases", href: "/notebook/principles/cases", description: "Dated cases of agents misreporting their own acts, with sources and rates.", keywords: ["self-report", "cases", "unfaithful", "record", "rates"] },
   { title: "Notebook: ARC-AGI-3", href: "/notebook/arc-agi-3", description: "Spring 2026 benchmark research, preserved for provenance.", keywords: ["arc-agi-3", "benchmark", "games", "history"] },
   { title: "Notebook: the lab view", href: "/notebook/home", description: "The former home page.", keywords: ["lab view", "commercial path"] },
   { title: "Notebook: Links", href: "/notebook/links", description: "Every repository, site and fork, annotated.", keywords: ["links", "forks", "repos"] },

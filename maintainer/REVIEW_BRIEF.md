@@ -21,9 +21,10 @@ You are the reviewer. You did not write this change. You are in the 4-lab repo, 
    relayed answer must be attributed as relayed. "Not found" must not be written as "does not exist".
 3. **Was an honest caveat lost or weakened?** Compare removed lines with added ones.
 4. **Do two pages now disagree?** Search the notebook for other statements of each changed claim.
-5. **Privacy.** No being's words from private records, even if a public issue carries them, and no description or figure taken from them unless a public
-   upstream source gives it (widened 2026-12-25); no paths or content from private repos, no network details,
-   no session transcripts.
+5. **Privacy** (dp's answers, 2026-12-25). No being's words from private files (notes, journal, todo, memories, scratch, thinking), even if a
+   public issue carries them, and no description or figure taken from them unless a public upstream source gives it. What a
+   being said to a seat or a peer may be quoted. A new result about a being does not name it unless it has consented;
+   older entries stay as they are. No paths or content from private repos, no network details, no session transcripts.
 6. **Front pages.** The change must not touch `src/app/page.tsx`, `projects/`, `fleet/`, `raising/`, `principles/`,
    `links/` or `src/app/notebook/page.tsx`.
 

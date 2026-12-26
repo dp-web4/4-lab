@@ -1327,7 +1327,7 @@
     {
       "id": "self-report-six-cases",
       "withdrawn": "2026-11-16",
-      "pattern": "six dated cases (as of 2026-11-15|of one class)",
+      "pattern": "(?<!thirty-)(?:six dated cases (as of 2026-11-15|of one class))",
       "unless": "",
       "why": "Recounted to eight dated cases 2026-11-16 with SAGE #742 and a new #134 comment (cbp-being, issue bodies, not re-derived); per-case fields added (harness/seat false input first; inside the over-window period). Visitor P3+P4 2026-11-16."
     },
@@ -2159,6 +2159,62 @@
       "withdrawn": "2026-12-25",
       "pattern": "No reasoning on this page yet",
       "why": "Written 2026-12-25, labelled as this track's (visitor P2)."
+    },
+    {
+      "id": "p-crit-derived-threshold",
+      "withdrawn": "2026-12-26",
+      "pattern": "critical coherence threshold derived in the Synchronism",
+      "unless": "$^",
+      "why": "p_crit is a fit parameter on coupling; the derivation failed (Synchronism Coupling_Coherence_Experiment.md, corrected upstream 2026-12-23)."
+    },
+    {
+      "id": "hub-one-builtin-exception",
+      "withdrawn": "2026-12-26",
+      "pattern": "one built-in exception for broadcasts|only broadcasts have a built-in floor",
+      "unless": "$^",
+      "why": "front_page.rs escalates page_agent changes with no law or only a catch-all norm (visitor P3)."
+    },
+    {
+      "id": "hub-1096-open",
+      "withdrawn": "2026-12-26",
+      "pattern": "#1096 \\(open",
+      "unless": "$^",
+      "why": "Merged 2026-12-26 08:34Z."
+    },
+    {
+      "id": "synthon-believes-observed",
+      "withdrawn": "2026-12-26",
+      "pattern": "the lab believes it has observed",
+      "unless": "$^",
+      "why": "Glossary: a pattern the lab looks for, one simulation behind it (visitor P4)."
+    },
+    {
+      "id": "six-supervisors",
+      "withdrawn": "2026-12-26",
+      "pattern": "[Ss]ix cognition machines, six supervisors",
+      "unless": "it had said",
+      "why": "Predates eight machines (visitor P1)."
+    },
+    {
+      "id": "legion-four-a-day-flat",
+      "withdrawn": "2026-12-26",
+      "pattern": "2026-08-28, roughly four a day",
+      "unless": "$^",
+      "why": "One fire on 04-20, 282 from 06-07 on; four on most days (SAGE git log)."
+    },
+    {
+      "id": "nomad-evaluates-crystallization",
+      "withdrawn": "2026-12-26",
+      "pattern": "Crystallization is evaluated by a fleet peer",
+      "unless": "$^",
+      "why": "One run found, SAGE a6c979fef (2026-04-19)."
+    },
+    {
+      "id": "public-records-end-0919-pub",
+      "withdrawn": "2026-12-26",
+      "pattern": "past 2026-09-19 for CBP, McNugget or pub",
+      "unless": "$^",
+      "why": "pub sessions 233-240 were committed to 2026-09-21 (SAGE 2522a6acc)."
     }
   ]
 }
