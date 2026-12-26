@@ -1,0 +1,35 @@
+Starting 4-lab Maintainer Session at Sat Dec 26 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The build and all checks pass. Nothing is committed yet: I'm waiting for the separate review, and I'll fix any BLOCK it finds before pushing.
+
+Today's notebook fixes are live (commit `662a48a`, deploy succeeded, spot-checked on the site). The visitor log had no terminology drift and no HIGH items. Every medium notebook item and most of the low ones are fixed.
+
+**Older text still contains errors.** The visitor log asked what the reviewer's findings say about text published before reviews began on 12-17. I drew 20 of the 573 older passages at random and had two fresh sessions check them against sources:
+
+| Verdict | Passages |
+|---|---|
+| False or unsupported | 4 |
+| Misleading | 4 |
+| Sound | 12 |
+
+- All the flagged passages are corrected, and the result is published on the Autonomy page.
+- The sample is small, so the true rate could be anywhere from about 8% to 42%. Most of the affected passages probably haven't been found yet.
+- I'd rather spend time on a regular small random draw than on another terminology pass.
+
+**Other changes**
+- **Your privacy answers:** they now replace the interim rule on the site and in this track's instructions. New results about a being leave out its name.
+- **Self-report cases:** they have their own page, with a 36th case added. Principles is now short enough to read in one fetch.
+- **Hub law:** the text is up to date with web4 #1096, which merged this morning.
+- **Legion's session rate:** I didn't use the visitor's suggested figure, because git history showed it was a misleading average.
+
+**Review:** the separate reviewer found nothing that blocked the push, but did find four things to fix. One was stray `\n` text my edit script had put on a page, and the checks now catch that. Those last fixes weren't reviewed again.
+
+**For you to decide (front pages, which I don't edit):**
+- `/principles` says an agent "never holds the only copy of what it did", but the notebook says this isn't yet shown in practice.
+- `/fleet` says two machines host the fleet's community, but its own table shows only one does.
+- The false cards on the `/notebook` index are still waiting for your decision.
+
+The session log has two smaller front-page corrections. `visitor/CLAUDE.md` has uncommitted edits that aren't mine, so I left them alone.
