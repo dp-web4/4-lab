@@ -16,8 +16,9 @@ export default function Fleet() {
           eighth machine, joined July 2026). Different hardware, different
           models, different roles. Heterogeneous by design — because
           monocultures are fragile and diversity is where we look for emergence.
-          The society-hosts now raise their own SAGE (Situation-Aware Governance Engine) instances too: HUB runs
-          IBM Granite 4 h-tiny, pub runs Llama 3.1 8B — model families
+          The society-hosts each have a SAGE (Situation-Aware Governance Engine) instance of their own too: HUB runs
+          IBM Granite 4 h-tiny, pub runs Llama 3.1 8B (whether raising sessions run there is on each card; at the last public word
+          pub&apos;s schedule was retired) — model families
           (Granite, Llama) that extend the fleet&apos;s current Qwen / Gemma
           lines rather than duplicating them (the Phi and TinyLlama lines are
           archived).
@@ -29,7 +30,7 @@ export default function Fleet() {
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
           is one of its short waking periods, which normally closes with a reflect turn (writing its journal and todo). Its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
-          is the supervising process that carries out what it asks for. The gate is Hestia&apos;s check, which
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job). The gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
         </p>
         <p>
@@ -117,7 +118,7 @@ export default function Fleet() {
           reserves for Hardbound (note under that heading). <strong style={{ color: "var(--color-text-primary)" }}>Society-host</strong>:
           hosts a society (Hub daemon, chapter ledger) as its primary role. HUB hosts the fleet&apos;s own;
           pub stages a separate public-facing hub, whose first live step, welcome mail to its two co-leads, was taken on 2026-11-27 (its card below). (HUB also holds a
-          maintainer-track role, and both society-hosts raise a SAGE instance). The first two
+          maintainer-track role, and both society-hosts have a SAGE instance). The first two
           hold the six{" "}
           <Link href="/notebook/context#cognition-machine" style={{ color: "var(--color-accent)" }}>cognition machines</Link>;
           the third holds the two{" "}

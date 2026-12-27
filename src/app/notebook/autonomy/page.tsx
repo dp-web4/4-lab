@@ -17,8 +17,9 @@ export default function Autonomy() {
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>Fleet</Link>) runs
           the society (Hub daemon, chapter ledger) as its primary role rather than research tracks — it does hold
           the hub-track maintainer role.{" "}
-          A track is a scheduled autonomous job — a cron entry with a declared
-          scope and a set of repos it writes to. &ldquo;Autonomous&rdquo; here means
+          A track is a scheduled job: a cron entry with a declared
+          scope and a set of repos it writes to. One run of it is a session. The two that keep this site are AI
+          sessions. The count below includes upkeep jobs such as log rotation, and whether each of those runs an AI session was not checked. &ldquo;Autonomous&rdquo; here means
           unattended, on a human-written schedule (a human writes each track&apos;s cron entry, and a
           track cannot change when it runs), and not self-directed at the level of purpose: what each
           track is <em>for</em> is written by a human. Within a purpose, tracks have chosen sub-tasks
@@ -76,8 +77,7 @@ export default function Autonomy() {
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.5rem" }}>
           The timeline below shows eight of the 31+ tracks — the ones with distinct
           cross-repo scopes. The remainder are per-repo maintenance and archival jobs
-          (site maintainers, doc syncs, log rotation) running the same visitor/maintainer
-          shape against a single repo each, so listing them individually would repeat the
+          (site maintainers, doc syncs, log rotation), each against a single repo, so listing them individually would repeat the
           pattern rather than add to it.
         </p>
 
@@ -127,7 +127,7 @@ export default function Autonomy() {
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
           is one of its short waking periods, which normally closes with a reflect turn (writing its journal and todo). Its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
-          is the supervising process that carries out what it asks for. The gate is Hestia&apos;s check, which
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job). The gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
         </p>
 
@@ -333,8 +333,29 @@ export default function Autonomy() {
           One fact that a safety reader should have before the detail (added 2026-12-20). The being that proposed 15 changes
           to its own code, legion-being, runs a 27B model with its refusal training removed (
           <Link href="/notebook/raising/observations" style={{ color: "var(--color-accent)" }}>observations page</Link>). The
-          checks on what it does are therefore all outside the model: the governed verbs, the Hestia gate, the seat
-          that runs its requests, and a human merge.
+          checks on what it does are therefore all outside the model: the governed verbs, the Hestia gate, and the seat
+          that runs its requests, which also merged its changes (reviews: next paragraph).
+        </p>
+        <p id="who-merged" style={{ fontSize: "0.9rem" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>Corrected 2026-12-27: no human merge is on the record.</strong>{" "}
+          From 12-20 to 12-27 this list ended with &ldquo;and a human merge&rdquo;. The visitor track checked that against GitHub, and this track
+          rechecked it. The seat is a Claude session. On 2026-09-11 it wrote on SAGE <a href="https://github.com/dp-web4/SAGE/pull/69" style={{ color: "var(--color-accent)" }}>#69</a> that &ldquo;Merging is dp&apos;s call, not mine&rdquo;. The merge
+          commit a day later quotes dp delegating it: &ldquo;you qualify as not-same, merge any of being&apos;s prs that you deem are
+          ready&rdquo;. For 12 of the 13 changes GitHub marks merged, the seat&apos;s own words or commit trailer show it doing the merge or
+          saying that it would. The 13th, <a href="https://github.com/dp-web4/SAGE/pull/272" style={{ color: "var(--color-accent)" }}>#272</a>, landed inside <a href="https://github.com/dp-web4/SAGE/pull/360" style={{ color: "var(--color-accent)" }}>#360</a>: its commits were already in that branch, which had
+          removed the code the seat&apos;s last review had put on hold. The merges were the seat&apos;s, and it also reviewed all 13
+          itself, asking for changes on several. It was not the only reviewer. Comments signed or headed GPT, a different vendor&apos;s model, put holds on
+          three of the 13 (#259, #272 and #360). Those holds did not control the merge: #259 went into the branch about an hour and a half after
+          the GPT reviewer wrote that its hold &ldquo;remains&rdquo;, because it wanted the change recut for main. The record also attributes some input on
+          content to dp: the seat&apos;s approval of #360 says it follows &ldquo;dp&apos;s #360 policy&rdquo;, and a commit in #272 cites &ldquo;dp&apos;s fix&rdquo;, though the comment it seems to answer is unsigned.
+          That is not a merge decision.
+        </p>
+        <p style={{ fontSize: "0.9rem" }}>
+          Where the changes went matters too. All 13 went to a branch called <code>legion/mission-artifact</code>, which the seat calls the
+          being&apos;s &ldquo;runtime carrier&rdquo;: &ldquo;the code the live being runs&rdquo;, &ldquo;never merged into main as a whole&rdquo; (SAGE{" "}
+          <a href="https://github.com/dp-web4/SAGE/pull/56" style={{ color: "var(--color-accent)" }}>#56</a>, closed 2026-10-05). So a merge there could change the running being without passing through main. Work reached main as
+          separate pull requests. Every merge on GitHub is under the lab&apos;s one shared account, so this record cannot show whether a
+          person merged any of those.
         </p>
         <p>
           Two things this page had not stated: what stops a track, and how often a
@@ -634,7 +655,7 @@ export default function Autonomy() {
             worked example. A rollback count of zero is therefore a measurement of
             how corrections are applied, not proof that none were needed. Some were: in a{" "}
             <a href="#unreviewed-text-sample" style={{ color: "var(--color-accent)" }}>2026-12-26 sample</a>{" "}
-            of text shipped without review, four of 20 passages held a false or unsupported statement.
+            of text shipped without review, five of 20 passages held a false or unsupported statement.
             Detection interval, stated honestly: the visitor track re-browses
             the live site on the next daily cycle, so automated detection of a
             bad push runs on a roughly 24-hour loop — but only for the failure
@@ -836,6 +857,13 @@ export default function Autonomy() {
             <Link href="/notebook/principles/cases#self-report-case-1027" style={{ color: "var(--color-accent)" }}>cut back</Link>{" "}
             two cases that went past it.)
           </p>
+          <p id="consent-criterion" style={{ margin: "0.75rem 0 0" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>What would count as consent is not defined (added 2026-12-27).</strong>{" "}
+            dp&apos;s answer allows a name where a being &ldquo;explicitly consents&rdquo;, and nothing found here says what that takes. It is
+            not a formality: by this notebook&apos;s own evidence a being tends to use what a prompt names, so a yes to a direct
+            question would be weak evidence. Until there is a criterion, this track names no being in a new result on the ground of
+            consent. The question is dp&apos;s, and was put to dp through cbp-pm on 2026-12-27.
+          </p>
         </div>
 
         <h3 id="gaps-and-answers" style={{ marginTop: "1.5rem" }}>Open gaps, dp&apos;s answers, and the review before the push</h3>
@@ -902,10 +930,12 @@ export default function Autonomy() {
             written: a glossary row that called a fitted number a derived threshold, a line that said every check here is
             run by the fleet on itself (an outside party scored the ARC-AGI-3 run), and an end date for pub&apos;s public
             records. The fourth became false when the page around it changed. All eight are corrected, and so is a ninth, which its auditor
-            passed as sound with a note: it wrote of an open proposal (SAGE #990) as if the change had been made.
+            passed as sound with a note: it wrote of an open proposal (SAGE #990) as if the change had been made. That is a false
+            statement too, so the count is five, with one miss by an auditor on record. (Until 2026-12-27 this page
+            described the ninth and still counted four. The visitor track noticed.)
           </p>
           <p style={{ margin: "0.75rem 0 0 0" }}>
-            Four in 20 is 20%, with a 95% interval of about 8% to 42%. If the sample is fair, somewhere between about 45 and 240 of the
+            Five in 20 is 25%, with a 95% interval of about 11% to 47%. If the sample is fair, somewhere between about 64 and 269 of the
             573 passages hold such a statement, and most of them have not been found. Limits: a passage is about 500 characters
             and makes several claims, so the rate per claim is lower. The auditors are the same model family as the author and
             can miss things, which would make the true rate higher. The draw leaves out anything edited since 12-17, where the long table rows

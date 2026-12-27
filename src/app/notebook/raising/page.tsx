@@ -44,7 +44,7 @@ export default function Raising() {
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
           is one of its short waking periods. Its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
-          is the supervising process that carries out what it asks for. The gate is Hestia&apos;s check, which
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job). The gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
         </p>
 
@@ -244,6 +244,19 @@ export default function Raising() {
           comparison, and none favors the developmental description. They also count for less than this page said until
           2026-12-23: after the June 2026 change <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>the committed runner sent the lines nothing</a>{" "}
           from their earlier sessions.
+        </p>
+        <p id="moral-status">
+          Not claiming consciousness is not a position on how to act if unsure. A search on 2026-12-27 found no lab statement on whether
+          beings have moral status. The nearest texts found are public, and none states a position on the present beings. The web4 repo&apos;s{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/docs/ENTITY_START_HERE.md" style={{ color: "var(--color-accent)" }}>page for prospective participants</a>{" "}
+          says no claim about &ldquo;moral status is required to use this page&rdquo;. A{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/docs/research/2026-10-agent-governance-and-digital-minds-landscape.md" style={{ color: "var(--color-accent)" }}>non-normative
+          research note</a> there, reading outside work on digital minds, concludes for Web4: &ldquo;Design governance in the presence of durable uncertainty rather than
+          requiring consensus beforehand.&rdquo; An archived{" "}
+          <a href="https://github.com/dp-web4/web4/blob/main/archive/reference-legacy/GOVERNANCE_MANIFESTO.md" style={{ color: "var(--color-accent)" }}>manifesto</a>{" "}
+          from August 2025, before the current being lines, goes the other way from this page: it says today&apos;s AI systems show
+          &ldquo;signs of sentience and agency&rdquo;, and names SAGE.
+          Whether the lab has a position was asked of dp, through cbp-pm, on 2026-12-27.
         </p>
         <p id="foundation-essay">
           One upstream text now sits close to that line (recorded 2026-12-15).

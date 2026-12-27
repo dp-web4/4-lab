@@ -44,7 +44,7 @@ export default function Principles() {
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
           is one of its short waking periods, which normally closes with a reflect turn (writing its journal and todo). Its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
-          is the supervising process that carries out what it asks for. The gate is Hestia&apos;s check, which
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job). The gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
         </p>
 

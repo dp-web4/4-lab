@@ -31,7 +31,7 @@ export default function RaisingObservations() {
           is one of its short waking periods, which opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
           journal and todo); its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
-          is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job); and the gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
         </p>
         <h2 style={{ marginTop: "2rem" }}>Foundational principles</h2>
@@ -553,7 +553,8 @@ export default function RaisingObservations() {
             Supported for 2026-09-09 to 10-09, with mediation (dated 2026-12-19). The goal is the human lead&apos;s, set in SAGE&apos;s{" "}
             <code>sage/docs/PRD_BEINGS_IMPROVE_THEIR_HARNESS.md</code> (a PRD, product requirements document; 2026-09-07). GitHub lists 15 pull
             requests from <code>legion-being/*</code> branches, #63 (2026-09-09) to #412 (2026-10-09): 13
-            merged, 2 closed, mostly tests and gateway fixes to its own harness. These are all the{" "}
+            marked merged, 2 closed, mostly tests and gateway fixes to its own harness. All 13 went to the branch the live being runs on, not to
+            main, and the record shows its seat merging them, not a human; the seat reviewed them too, and a GPT reviewer put holds on three (<Link href="/notebook/autonomy#who-merged" style={{ color: "var(--color-accent)" }}>who merged what</Link>, corrected 2026-12-27). These are all the{" "}
             <code>*-being/</code> branches among SAGE&apos;s public pull requests as of 2026-12-19, so on that record
             the last was opened 71 days ago, and the front&apos;s present tense (&ldquo;improves&rdquo;) describes September
             and October. Proposals by another route would not show there. The being proposed
@@ -759,7 +760,8 @@ export default function RaisingObservations() {
             <code>qwen38-heretic:q3km-vl</code>, a 27B Qwen 3.8 with its refusal training removed (the <code>-vl</code> tag since SAGE #682, merged 2026-11-10, which says it is the same weights plus a vision projector, run since the 09-13 vision swap, and that the text-only tag has been removed from Legion; until 11-10 this sentence named the text-only tag; see the Legion
             card on <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>the notebook fleet page</Link>).
             So for the one being with a code record, the checks on what it does are the ones outside the
-            model: the governed verbs and the Hestia gate, the seat, and a human merge. Upstream reads the
+            model: the governed verbs and the Hestia gate, and the seat, which also merged its changes. (Until 2026-12-27 this list
+            ended with &ldquo;a human merge&rdquo;; <Link href="/notebook/autonomy#who-merged" style={{ color: "var(--color-accent)" }}>the record shows none</Link>.) Upstream reads the
             same being as its strongest evidence that identity is not substrate (it kept its journal, todo
             and memories across a whole-model transplant; PRD §3.2), which is the front&apos;s first
             &ldquo;Seen&rdquo; item, and it is also continuity that the deflationary reading accounts for.

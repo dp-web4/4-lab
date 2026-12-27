@@ -2215,6 +2215,34 @@
       "pattern": "past 2026-09-19 for CBP, McNugget or pub",
       "unless": "$^",
       "why": "pub sessions 233-240 were committed to 2026-09-21 (SAGE 2522a6acc)."
+    },
+    {
+      "id": "human-merge-as-check",
+      "withdrawn": "2026-12-27",
+      "pattern": "a human merge",
+      "unless": "ended with|no human merge is on the record",
+      "why": "SAGE #69 merge commit (dp's delegation, 2026-09-12) and the seat's closing comments on #73 to #94, #360 and #412, and the seat trailer on #259's merge commit: the Claude seat merged legion-being's changes into the carrier branch; #272 landed inside #360. GPT also reviewed #259, #272 and #360."
+    },
+    {
+      "id": "hub-law-matches-still-no-op",
+      "withdrawn": "2026-12-27",
+      "pattern": "still says the .matches. operator is",
+      "unless": "$^",
+      "why": "HUB-LAW.md fixed by web4 #1101 (merged 2026-12-26)."
+    },
+    {
+      "id": "society-hosts-now-raise",
+      "withdrawn": "2026-12-27",
+      "pattern": "society-hosts now raise|both society-hosts raise|they also raise their own SAGE instances",
+      "unless": "$^",
+      "why": "HUB's raising was blocked from 2026-07-29 to its move; pub's schedule is retired (SAGE #934)."
+    },
+    {
+      "id": "sample-four-of-twenty",
+      "withdrawn": "2026-12-27",
+      "pattern": "four of 20 passages|Four in 20 is",
+      "unless": "$^",
+      "why": "The ninth correction was a false statement its auditor passed; five of 20."
     }
   ]
 }

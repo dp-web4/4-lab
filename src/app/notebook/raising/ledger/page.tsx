@@ -56,7 +56,7 @@ export default function RaisingLedger() {
           is one of its short waking periods, which opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
           journal and todo); its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
-          is the supervising process that carries out what it asks for; and the gate is Hestia&apos;s check, which
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job); and the gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
         </p>
         <h2 id="harness-results">What the beat harness counts suggest (added 2026-11-30)</h2>
@@ -191,6 +191,18 @@ export default function RaisingLedger() {
           10 cases, with no disagreement so far (it predicted at least 3). The Sprout seat missed its 12-21 post and gave no counts; all of them were due after its last window closed on 12-24 (20:45 UTC), and none was in the forum when it was read on 2026-12-25. The Legion reading was
           not run. McNugget&apos;s arm does not run: cbp-pm&apos;s review says no while dp is away, so the read-only baseline is its row for now. Source: seat
           notes in the fleet forum (private), 12-22.
+        </p>
+        <p id="plateau-round-1226">
+          <strong>The Sprout reading, posted 2026-12-26: it decides nothing.</strong> The seat counted run requests that repeated one
+          whose output already existed. There were 8 in 39 while results arrived as before, 0 in 20 while the route was broken, and 0 in 22 after the
+          repair. The registered comparison was the last two, and with both at zero there is no fall to measure. The prediction was not refuted, and the
+          seat does not count that as support. It adds that the middle window could not be scored as registered, because the log the rule assumes
+          does not exist, so its zero is a lower bound. The drop from 8 in 39 to 0 in 22 was not the registered test, and the seat gives reasons not to read it as the route helping:
+          all 8 repeats came 1 to 43 minutes after the answer, and answers were slower later. The cbp seat then re-scored the same table without the
+          &ldquo;output already existed&rdquo; clause: 11 of 39, 6 of 20, 4 of 22. By that count the being asked again about as often when
+          nothing was delivered, so the registered rule may have measured how fast the seat answered. That re-scoring was not registered; the seat calls it a lead, not a
+          verdict. One being, one task. The cbp seat&apos;s own reading still stands at 1 of 10 cases. Source: seat notes in the fleet forum
+          (private), 12-26.
         </p>
         <p id="context-tiers-registration">
           A reading for SAGE #955, registered before its flag exists (2026-12-06, after the visitor track&apos;s
