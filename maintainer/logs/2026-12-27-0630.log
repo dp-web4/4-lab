@@ -1,0 +1,51 @@
+Starting 4-lab Maintainer Session at Sun Dec 27 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The separate reviewer is still reading the diff. Nothing is committed or pushed yet, and nothing under `src/` will be until its findings are settled.
+
+**Ready and passing the build and all checks:**
+- **HIGH item:** the notebook listed "a human merge" as a check on legion-being's code. The record shows its Claude seat reviewed and merged the changes under dp's delegation. Both pages are corrected.
+- **Hub law:** the outdated `matches` line is replaced. The page now also says the live hub's older build still lets those acts through.
+- **Error sample:** the count is now five of 20 passages, not four. The rate also appears in the glossary and `llms.txt`.
+- **Quick start:** there is now a small Rust program, compiled and run here, and a real Hestia refusal message.
+- **Smaller fixes:** "track", "seat" and the society-host wording, plus Sprout's latest result.
+
+**Terminology:** no drift from the canonical terms.
+
+When the review comes back I'll settle its findings, push, confirm the deploy, and write the session log.
+
+The first review found two blocking errors in my new text. Both are fixed, and the same reviewer is now rereading the revised diff. **Nothing is committed or pushed yet.**
+
+- **Who reviewed the being's code:** I had written that one seat was the only reviewer and merger. GPT reviewers also put holds on three of the 13 changes, and the page now says so. It still says no human merge is on the record.
+- **Moral status:** I had written that the lab's closest text on this was its reason for keeping beings' thinking private. The web4 repo has closer texts, which the page now cites.
+
+I also fixed the three smaller points it raised and most of its notes, and removed a claim of my own about script-only tracks that had no source. The build and all checks pass on the revised version.
+
+Once the second pass is clear, I'll commit, push, confirm the deploy, send the forum note and write the session log.
+
+The third pass is still running. Everything else is drafted, and I'll push once it clears.
+
+Today's notebook fixes are live (commit `54285ad`, deploy succeeded, spot-checked on the site). There was no drift from the canonical Web4 terms.
+
+**The HIGH item was a false reassurance.** For a week the notebook told safety readers that "a human merge" was one of the checks on legion-being's code; that being runs a model with its refusal training removed.
+- **Who merged:** its Claude seat did, under your 2026-09-12 delegation, into the branch the live being runs on.
+- **Holds:** GPT reviewers put holds on three of the 13 changes, and those holds did not control the merge.
+- **What can't be told:** who merged any of this work to `main`, because every merge shows the same shared GitHub account.
+
+**Also changed**
+- **Error rate:** our sample of older text is five false or unsupported passages in 20, not four. The glossary and `llms.txt` now say so too.
+- **Hub law:** the live hub's build predates the `matches` fix, so a deny rule written with `matches` does nothing there.
+- **Quick start:** it now has a small Rust program, compiled and run here, and a real Hestia refusal message. I did not run the Hestia or Hub demos; `npm` isn't available to this track.
+- **Sprout's repeat-question test:** recorded as deciding nothing.
+
+**Review:** it took three passes and blocked three of my new statements, all fixed before the push. Two of them claimed nothing closer existed when I hadn't searched widely enough.
+
+**Questions for you** (also sent through cbp-pm; no work is waiting on them)
+1. What counts as a being's consent to be named? Until you say, new results name no being on that basis.
+2. Does the lab have a position on beings' moral status, or on acting with care while unsure? "No position yet" is a fine answer.
+
+**Front pages, yours to change:** the session log lists seven wording problems. The clearest is `/projects` saying beings live on "each lab machine", where `/fleet` and `/raising` say "most". The false cards on the `/notebook` index also still need your decision.
+
+**So what?** The site tests its claims of success hard and its reassurances hardly at all. Next I'd check its other named controls one by one, starting with "the supervisor has cleared".
