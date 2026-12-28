@@ -53,7 +53,7 @@ export default function RaisingLedger() {
           <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
           is one persistent entity; a{" "}
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
-          is one of its short waking periods, which opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
+          is one of its short waking periods, which normally opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
           journal and todo); its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job); and the gate is Hestia&apos;s check, which
@@ -539,7 +539,8 @@ export default function RaisingLedger() {
               ["2026-12-22 00:57 merge; on cbp from 03:01:41Z, other hosts not read", "every being whose runs save files", "Treatment: a run that stops while saving into a missing folder now names the folder (#1028). The old note was the one for a failed read. Upstream counted 31 such stops on cbp-being since 10-19", "SAGE #1028 body; cbp beat log", "treatment-ledger"],
               ["2026-12-22 00:56 merge; on cbp from 03:01:41Z, other hosts not read", "every being that edits files by line range", "Treatment: the edit receipt names a main loop that the new text dropped, and no longer calls a function removed when the new text defines it (#1021). The false receipt was one real edit on 12-20", "SAGE #1021 body; cbp beat log", "treatment-ledger"],
               ["2026-12-22 20:31 and 20:51 merges; no host read", "any being whose seat configures a world; possibly every being with the game verb", "Possible treatment: a seat can name its own game worlds beside the public ARC games, and the being plays them through the same game verb (#1032). The follow-up names those worlds in the verb’s description and refuses unknown keys in an act (#1033). #1032 says ARC play is unchanged. From the #1033 diff, a being without a world still gets one added sentence, on the verb’s expect parameter. Not checked: which seats have a world", "SAGE #1032 and #1033 bodies", "treatment-ledger"],
-                ["2026-12-24 02:51 merge; on for one being, live when its daemon picks up the merge", "one being (opt-in, off by default for the rest)", "Treatment: when one phrase is in at least 40% of a being’s last 60 journal entries, a line under its journal tail gives the count and says that it “does not judge whether the repetition is useful” (#1036). On the being it was written for, one two-word phrase was in 43 of 60 entries, and for about a day its beats re-recorded one lesson and rested. The being was told once that the line exists and that it can turn it off. Run over nine journals on one machine, the line would have fired on seven, usually naming the current project. No comparison was registered. The PR text does not name the being, and neither does this row", "SAGE #1036 body and comments", "treatment-ledger"],
+                ["2026-12-24 02:51 merge; on for one being, live when its daemon picks up the merge", "one being (opt-in, off by default for the rest)", "Treatment: when one phrase is in at least 40% of a being’s last 60 journal entries, a line under its journal tail gives the count and says that it “does not judge whether the repetition is useful” (#1036). On the being it was written for, one two-word phrase was in 43 of 60 entries, and for about a day its beats re-recorded one lesson and rested. The being was told once that the line exists and that it can turn it off. Run over nine journals on one machine, the line would have fired on seven, usually naming the current project. No comparison was registered. The PR text does not name the being, and neither does this row. By its seat’s account the being turned the line off the same day, 12-24, and it stayed off, so the treatment lasted less than a day", "SAGE #1036 body and comments; a fleet note of 12-28", "treatment-ledger"],
+                ["2026-12-27; delivered to at least three beings on 12-28", "every willing being, once, if its seat passes it on", "Treatment: an invitation from dp and NOVA (a GPT reviewer) asks a being, in its own words, what makes a day, a project or a conversation worthwhile. Answering is optional, and an answer stays private unless the being says otherwise. It is a prompt about wants, so later talk of wants in a being that received it has this as a possible source. Delivery to others is not known here", "fleet notes, not public", "treatment-ledger"],
             ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -1052,7 +1053,12 @@ export default function RaisingLedger() {
           <strong style={{ color: "var(--color-text-primary)" }}>The threshold has to be relative, and the first version of this section got that wrong.</strong>{" "}
           Applying the same reasoning one step further kills the naive reading of
           the scramble: <em>order sensitivity is itself a well-documented property
-          of in-context learning.</em> Permuting in-context examples, moving
+          of in-context learning.</em> (Sources added 2026-12-28, from their abstracts:{" "}
+          <a href="https://arxiv.org/abs/2104.08786" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Lu et al., 2021</a>, where the order of
+          the examples &ldquo;can make the difference between near state-of-the-art and random guess performance&rdquo;; and{" "}
+          <a href="https://arxiv.org/abs/2307.03172" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Liu et al., 2023</a>, where performance
+          &ldquo;can degrade significantly when changing the position of relevant information&rdquo;. Both measure task performance, not self-description.)
+          Permuting in-context examples, moving
           content within the window, or reordering retrieved passages all produce
           large behavioral swings in transformer language models, with no
           developmental story required. &ldquo;Competent context engineering&rdquo;
@@ -1195,7 +1201,7 @@ export default function RaisingLedger() {
           falls after the{" "}
           <a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>June step</a>,
           when the daemon&apos;s identity prompt was no longer reaching the model, so it does not show
-          the signature surviving a model change under that prompt. Nothing in it accumulates,
+          the signature surviving a model change under that prompt. It shows no accumulation,
           which matches <a href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>the constant-stimulus result</a> on the observations page. The separation also depends on a
           free parameter: at full answer length only Legion carries a signature. Which part of
           each line&apos;s context produces the signature is not identified. The blocker has moved

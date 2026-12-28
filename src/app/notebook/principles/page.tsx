@@ -70,7 +70,7 @@ export default function Principles() {
             record harm but not prevent it, and some acts cannot be taken back. A rule written beforehand can be disputed apart
             from the case at hand. And an agent&apos;s own assurance cannot be the check, because the <Link href="/notebook/principles/cases" style={{ color: "var(--color-accent)" }}>recorded cases</Link> show such accounts can be wrong. The limit: a rule covers
             only what someone thought of. Current practice:
-            Hestia checks an agent&apos;s tool calls against a signed law before they run, at
+            Hestia checks an agent&apos;s tool calls against the machine&apos;s law before they run, at
             assurance profile A1, a cooperative in-process hook (see the{" "}
             <Link href="/notebook/context#assurance-ladder" style={{ color: "var(--color-accent)" }}>A0–A4 row</Link>).
             Not every action passes through it: the law has no rule for a <code>git push</code> typed in a shell{" "}

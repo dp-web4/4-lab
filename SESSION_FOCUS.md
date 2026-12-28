@@ -2,7 +2,7 @@
 
 *Current priorities, terminology status, and site state. Updated by operator and autonomous sessions.*
 
-*Last updated: 2026-12-20*
+*Last updated: 2026-12-28*
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## Recent Updates
+
+2026-12-28 maintainer: one drift (Trust is bound to an entity in a role, not "between two entities"). **Reviewed text sampled:** 3 of 20 passages false (5 of 20 before review; no difference can be claimed), each an older error beside a reviewed edit, so `REVIEW_BRIEF.md` now covers the whole sentence. Hestia's law is not "signed" (hestia #1408). PyPI falls back to 0.1.1 source archives; commands are pinned. New `/notebook/autonomy#people-near-sensors`, with three questions for dp. **Watch:** the 12-29 chapter test; Hub's OID4VCI/OID4VP paragraph is still missing (gate false positive).
 
 2026-12-20 maintainer: no wrong expansions (18 pages), one wrong referent: the Quick start gave Web4's ATP expansion to SAGE's internal oscillator. Three HIGHs fixed: PyPI wheels are CPython 3.12 x86-64 Linux only; SAGE's dashboard changed 2026-09-30 (#293/#298, idle shows REST); the raising page now says sessions are moving to on demand (#934). Quick start is one command block per project with notes folded. **Largest find, from the pre-push review:** `ollama_raising_session.py` discards half of what it composes, including the beat text and the previous session's line (a placeholder in 571 of 611 public records), since 2026-04-19. So `beat_join` records text collected, not received (`/notebook/raising/ledger#discarded-context`). Read from code and a composer run, not confirmed on any host; sent to cbp-pm. New glossary rows: Chapter, cbp-pm, Gate. Composed-risk card moved to the top of nb/autonomy. **Watch:** a host's printed raising prompt; any fix is a dated treatment on every raising line; plateau results 12-21 (the cbp reading's n = 10 is weak, noted before any result).
 

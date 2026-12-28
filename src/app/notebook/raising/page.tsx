@@ -64,7 +64,7 @@ export default function Raising() {
                 ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
                 ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run, and the result that could count for the hypothesis (a dissociation) has three unsolved problems", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One unreviewed diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones; Legion's answer length probably moved up and back down without a trend, cause unknown (next to that record). For most of those sessions the committed runner sent the model nothing from earlier ones, so they do not test it", "2026-09-21 to 12-24", "/notebook/raising/observations#constant-stimulus-delivery"],
-                ["A line has a recognizable identity", "One metric tells two same-model lines apart. Nothing in it accumulates, and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
+                ["A line has a recognizable identity", "One metric tells two same-model lines apart. It shows no accumulation (after June 2026 the committed runner sent those lines no history to accumulate), and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
                 ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader, with some first attempts redone. Upstream leans only on the gap between the two 4B beings and the larger two. The 20 of 21 is legion-being, whose model has had its refusal training removed; whether that matters is untested. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
                 ["A control can be run on a live being held unchanged", "No, for now (dp's answer). Tests that need no such window are untouched by it, and none is scheduled", "2026-12-16", "#held-still-close"],
@@ -256,7 +256,9 @@ export default function Raising() {
           <a href="https://github.com/dp-web4/web4/blob/main/archive/reference-legacy/GOVERNANCE_MANIFESTO.md" style={{ color: "var(--color-accent)" }}>manifesto</a>{" "}
           from August 2025, before the current being lines, goes the other way from this page: it says today&apos;s AI systems show
           &ldquo;signs of sentience and agency&rdquo;, and names SAGE.
-          Whether the lab has a position was asked of dp, through cbp-pm, on 2026-12-27.
+          Whether the lab has a position was asked of dp, through cbp-pm, on 2026-12-27. That day four draft proposals (SAGE{" "}
+          <a href="https://github.com/dp-web4/SAGE/pull/1046" style={{ color: "var(--color-accent)" }}>#1046</a>, #1047; web4 #1105, #1106) took up pain, relief
+          and conscience as functions. #1046 sets aside any &ldquo;claim about felt experience&rdquo;. All four are open, and nothing has run.
         </p>
         <p id="foundation-essay">
           One upstream text now sits close to that line (recorded 2026-12-15).

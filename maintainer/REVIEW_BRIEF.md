@@ -15,7 +15,8 @@ You are the reviewer. You did not write this change. You are in the 4-lab repo, 
 
 ## What to check, in this order
 
-1. **Is each new or changed statement true?** Check numbers, dates, states (open, merged) and quotations against
+1. **Is each new or changed statement true?** Check the whole of any sentence the change touches, including the words that
+   were there before (added 2026-12-28: in a sample of reviewed text, all three false passages held an old error beside a new edit). Check numbers, dates, states (open, merged) and quotations against
    the source. A quotation must match word for word. Note any sentence next to the quoted one that changes its meaning.
 2. **Is each statement as strong as its evidence, and no stronger?** Inference must be labelled as inference. A
    relayed answer must be attributed as relayed. "Not found" must not be written as "does not exist".

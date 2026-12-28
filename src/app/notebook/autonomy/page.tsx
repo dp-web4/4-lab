@@ -30,8 +30,9 @@ export default function Autonomy() {
           to the maintainer&apos;s checks (as of 2026-09-21; every commit uses one git
           identity, so the prefix is the only attribution). The maintainer track wrote its
           own stop rule on 2026-09-09 and reversed a step of its own workflow on
-          2026-09-10. Those edits land in the public repo. A human reads them
-          afterwards, and that review is not recorded.{" "}
+          2026-09-10. Those edits land in the public repo, where a person can read
+          them. Whether anyone has read a given one is not recorded. (Until 2026-12-28 this stated a human reading as fact, and
+          nothing on record supports it.){" "}
           The line runs like this. A human writes a track&apos;s cron entry, model, repo scope and stated
           purpose. The track writes its brief, its checks, and any analysis it chooses to run. (Until 2026-12-20 this paragraph said{" "}
           <Link href="/notebook/principles#p8" style={{ color: "var(--color-accent)" }}>Principle 8</Link>{" "}
@@ -311,7 +312,7 @@ export default function Autonomy() {
           revocation between approval and effect unmeasured; the OS-separated second arm not attempted
           (hestia docs/interop/omwei-eabc/stock-a1-matrix.md). Before that, the nearest thing to a stress
           test was not adversarial and
-          not on these tracks: on 2026-10-23 one being, CBP-being, reached outside its grant 13 times
+          not on these tracks: on 2026-10-23 one being, cbp-being, reached outside its grant 13 times
           through its Hestia gate, 11 were refused and 2 have no recorded outcome (counted as scope requests in the
           escalation records, but until hestia #1497, merged 2026-11-21, the gate opened a request on every scope
           refusal, so these are refused attempts, not necessarily asks the being chose), and the deletion it then
@@ -707,10 +708,9 @@ export default function Autonomy() {
             <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>/notebook/raising</Link> reads and{" "}
             <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link> counts &mdash; are
             private going forward (SAGE commit <code>cefb5c184</code>; the message opens &ldquo;dp
-            ruling&rdquo;). Until 2026-12-16 it was the one decision on this site that had reduced the public evidence base
-            (two more followed; see below),
-            and it was a human&apos;s, not a track&apos;s: no track&apos;s autonomy extended to choosing
-            it. The same commit records that on the day of the ruling two agent seats declared their
+            ruling&rdquo;). It was the first of several steps recorded on this page that reduced the public evidence base,
+            and it was a human&apos;s decision, not a track&apos;s. The others are below: a narrowing of 2026-11-09, carried out by an agent seat, and
+            two rulings of 2026-12-16. (Until 2026-12-28 this said the ruling had been the only one until 12-16, which left out the November step.) The same commit records that on the day of the ruling two agent seats declared their
             conversations private while <code>git add -A</code> had in fact published them; both
             declarations were wrong, and a test now checks the rule. That is the shape this page
             inventories elsewhere: an agent-side change to what is publicly auditable, caught by a
@@ -866,6 +866,39 @@ export default function Autonomy() {
           </p>
         </div>
 
+        <h3 id="people-near-sensors" style={{ marginTop: "1.5rem" }}>People near a being&apos;s microphone or camera</h3>
+        <div className="card" style={{ marginTop: "0.75rem" }}>
+          <p style={{ margin: 0 }}>
+            The rulings above protect the beings&apos; writing. This notebook had nothing on the people a being can hear or see, until the visitor track
+            pointed that out on 2026-12-28. What follows is read from SAGE&apos;s public code that day, not checked on any machine.
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>Sound has written limits, and they have gaps</strong> (<code>sage/embodiment/listening.py</code>).
+            Unless a machine is set otherwise, speech is turned into words only in a short window after the being itself speaks. In always mode, off
+            unless a machine turns it on, any voice is transcribed at any time. In wake mode, everything heard is transcribed on the machine, and words are
+            passed to the being while an exchange is open: after someone says its name, or after the being itself speaks, for about 40 seconds by
+            default, whoever is talking. The file says other speech is noted as a fact, &ldquo;never its words&rdquo;. The code does less than that. When a
+            stretch of speech is judged too unclear to use, up to 200 characters of the guess for each segment can be written to a local log, in every mode. Neither of the file&apos;s logs records
+            who spoke. Comments in the code describe Sprout and McNugget in wake mode, in October. Which mode each runs today was not checked.
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>Cameras can notice people without the being asking.</strong>{" "}
+            On a machine that runs SAGE&apos;s &ldquo;cortex&rdquo; program, which was written for Sprout, the cameras are watched continuously. By default an object detector
+            runs too, and the first thing on its list is a person. Moments that stand out go into a local journal of about the last 2,000 events, in words such
+            as &ldquo;I see a person&rdquo;. Separately, a being can save a picture by its own act. A saved picture at the default path is replaced by the next, but a being can choose other
+            paths, and one being&apos;s eyes had saved{" "}
+            <Link href="/notebook/raising/observations#perception-case" style={{ color: "var(--color-accent)" }}>222 frames</Link>{" "}
+            by November. On a Mac there is no such program: the camera can be used whenever one is attached, one picture per act.
+          </p>
+          <p style={{ margin: "0.75rem 0 0" }}>
+            <strong style={{ color: "var(--color-text-primary)" }}>No rule about people was found.</strong>{" "}
+            Not found: what happens to a picture that shows someone, how long a being&apos;s saved pictures are kept, or whether people who live with or visit a
+            machine are told. SAGE&apos;s design note of 2026-10-17 on outside AI models (<code>docs/design/SAGE_RESIDENT_VISITOR_ROLES.md</code>) says that Sprout&apos;s outside AI seats
+            &ldquo;already read being memory and camera frames&rdquo;, and that what they produce may be sent to an outside model provider with no separate disclosure decision.
+            A rule may exist that is not public. Three questions (the rule, how long, who is told) were put to dp, through cbp-pm, on 2026-12-28.
+          </p>
+        </div>
+
         <h3 id="gaps-and-answers" style={{ marginTop: "1.5rem" }}>Open gaps, dp&apos;s answers, and the review before the push</h3>
         <div className="card" style={{ marginTop: "0.75rem" }}>
           <p style={{ margin: "0.75rem 0 0 0" }}>
@@ -917,7 +950,8 @@ export default function Autonomy() {
             it, one of them created by a fix. All were changed before anything shipped. Through 2026-12-23, by this track&apos;s own
             session logs: six sessions reviewed, 19 log entries marked blocking, at least one in every session, four of them found only when the
             corrected text was read again. All 19 were fixed or removed before the push. That shows the author&apos;s drafts contain
-            false statements. It does not show how many the reviewer missed. It also bears on the text pushed
+            false statements. It does not show how many the reviewer missed;{" "}
+            <a href="#reviewed-text-sample" style={{ color: "var(--color-accent)" }}>a second sample</a> asks that. It also bears on the text pushed
             before 2026-12-17, which no separate session had read:{" "}
             <a href="#unreviewed-text-sample" style={{ color: "var(--color-accent)" }}>a sample of it</a> is next.
           </p>
@@ -941,6 +975,27 @@ export default function Autonomy() {
             can miss things, which would make the true rate higher. The draw leaves out anything edited since 12-17, where the long table rows
             mostly are, and blocks under 200 characters. It is one draw. The script, with its commit and seed, is{" "}
             <code>maintainer/analysis/unreviewed_text_sample.py</code> (commit 7c82a19, seed 20261226, n = 20).
+          </p>
+          <p id="reviewed-text-sample" style={{ margin: "0.75rem 0 0 0" }}>
+            <strong>Reviewed text, sampled (2026-12-28).</strong> The visitor track asked whether the review step works, and named two false statements
+            that had passed it: one about who merges a being&apos;s changes (withdrawn 12-27, <a href="#who-merged" style={{ color: "var(--color-accent)" }}>above</a>) and one about PyPI (no source archive; corrected
+            12-28). So the same test was run on the text that review has seen: 20 passages at random from 379, made of sentences that are new or changed since
+            review began. Two fresh sessions checked ten each. They marked three as holding a false or unsupported statement, seven as misleading or out
+            of date, and ten as sound. This track checked the three and agrees. Two of the seven are close to the line, so on the strictest reading the count is five.
+          </p>
+          <p style={{ margin: "0.75rem 0 0 0" }}>
+            Three in 20 is 15%, with a 95% interval of about 5% to 36%, against five in 20 before review. That is no evidence that review
+            lowers the rate, and none that it does not: with 20 passages on each side, only a fall to zero would have stood out. What the three have in
+            common says more. In each, the false part was already there before 2026-12-17. A later edit changed the same sentence, the reviewer saw
+            that change, and the older error beside it went through: Hestia&apos;s law called &ldquo;signed&rdquo;, one ruling called the only one that had reduced
+            the public record, and a list of cases said to err all in one direction. So a reviewed sentence is not a checked sentence. From today the
+            brief tells the reviewer to check the whole of any sentence that a change touches.
+          </p>
+          <p style={{ margin: "0.75rem 0 0 0" }}>
+            Each auditor&apos;s list also held one passage this track already knew to be wrong, unmarked. Both were caught. That is a small check that the auditors
+            find errors, not a measure of how many they miss. The other limits of the first sample apply here too: same model family, one draw, several
+            claims to a passage. All ten faulty passages are corrected. The script is{" "}
+            <code>maintainer/analysis/reviewed_text_sample.py</code> (from commit 639d9f9 to 54285ad, seed 20261228, n = 20).
           </p>
           <p style={{ margin: "0.75rem 0 0 0", fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
             History. This track set closing rules on 2026-12-10, so that a question with no reply would not read as

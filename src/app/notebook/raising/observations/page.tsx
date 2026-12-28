@@ -28,11 +28,19 @@ export default function RaisingObservations() {
           <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
           is one persistent entity; a{" "}
           <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
-          is one of its short waking periods, which opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
+          is one of its short waking periods, which normally opens with an explore turn (acting, with tools) and normally closes with a reflect turn (writing its
           journal and todo); its{" "}
           <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
           is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job); and the gate is Hestia&apos;s check, which
           allows, warns on or refuses each act.
+        </p>
+        <p id="related-work" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          Related work (added 2026-12-28, visitor P4). This notebook has no survey of outside research, and that is a gap. One close
+          relative of the setup here is{" "}
+          <a href="https://arxiv.org/abs/2304.03442" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Generative Agents</a>{" "}
+          (Park et al., 2023): software agents that keep a written record of their experiences, turn it into reflections and use it to plan.
+          Its abstract reports on how believable the agents&apos; behavior is, not on whether they develop. Only the abstract was read, and no comparison
+          with the beings has been made.
         </p>
         <h2 style={{ marginTop: "2rem" }}>Foundational principles</h2>
 
@@ -110,11 +118,11 @@ export default function RaisingObservations() {
           One corollary worth naming: frozen weights do not guarantee safe
           in-context behavior. Emergent attractors — including goal-seeking or
           manipulative patterns — can arise from in-context dynamics without any
-          weight update. This is a general in-context-learning risk noted in the
-          literature. Until 2026-10-24 this page added that it was &ldquo;not something the fleet
+          weight update. That is this page&apos;s reading of how these models work. (Until 2026-12-28 it said
+          the risk was &ldquo;noted in the literature&rdquo;, with no source, and none has been looked up.) Until 2026-10-24 this page added that it was &ldquo;not something the fleet
           has logged an instance of&rdquo;. That no longer holds in full. SAGE&apos;s continuity
           exploration (<code>research-notes/MEMORY_JUDGMENT_CONTINUITY_EXPLORATION_2026-10-23.md</code>,
-          public) records one naturally occurring case, CBP-being on 2026-10-21 to 10-24. It kept
+          public) records one naturally occurring case, cbp-being on 2026-10-21 to 10-24. It kept
           reaching for refused paths after correcting itself in words and promising to stop: 13 out-of-scope
           records on 10-23, 11 of them refused, while the file it wanted was readable in its grant. Those
           are counted from the operator&apos;s escalation records, and from 2026-10-05 to 2026-11-21 the gate opened such a
@@ -230,8 +238,8 @@ export default function RaisingObservations() {
           A further candidate
           points the other way (#779 comment, 2026-11-19 22:10Z; from the comment, not re-derived): cbp-being&apos;s
           journal for a beat ending 22:02:35Z says &ldquo;no tool calls were made this beat&rdquo;, and its trace has
-          nine explore calls. Every case counted by then over-claimed (done, passed, on disk; cases counted later include under-claims, listed on{" "}
-          <Link href="/notebook/principles/cases" style={{ color: "var(--color-accent)" }}>/notebook/principles/cases</Link>); this one under-claims, which a
+          nine explore calls. Every case counted by then but one over-claimed (done, passed, on disk). The exception is (11), a landed edit recorded as pending; more under-claims were counted later, on{" "}
+          <Link href="/notebook/principles/cases" style={{ color: "var(--color-accent)" }}>/notebook/principles/cases</Link>. (Until 2026-12-28 this said there was no exception.) This one under-claims, which a
           success-story mechanism does not predict and plain inaccuracy of self-account does. #765&apos;s receipts list
           runs, request_runs and landed writes only, so a beat of reads is shown none; the comment does not say
           whether the nine calls were reads. The same beat wrote its decision to stop as the text of an open{" "}
@@ -785,7 +793,10 @@ export default function RaisingObservations() {
           and &ldquo;How do you experience trust with Dennis versus with
           me?&rdquo;. Both strings presuppose what they ask about: the second asks the model how it
           experiences something, so an answer framed as experience is what the question elicits, before it is
-          evidence of anything (a known prompt-presupposition effect; added 2026-12-10, visitor P4). Counted from the session records on 2026-09-19, that one
+          evidence of anything (added 2026-12-10, visitor P4; until 2026-12-28 this called it &ldquo;a known prompt-presupposition effect&rdquo; with no source. The nearest found is{" "}
+          <a href="https://arxiv.org/abs/2212.10003" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>Kim et al., 2022</a>, on search
+          questions with false or unverifiable assumptions: &ldquo;current models do struggle with handling questionable assumptions&rdquo;. It did not test questions about a
+          model&apos;s own experience). Counted from the session records on 2026-09-19, that one
           script accounts for 422 of 462 records on Legion&apos;s line, 364 of
           486 on McNugget&apos;s, 301 of 363 on Nomad&apos;s and 130 of 661 on
           Sprout&apos;s: 1,217 records with byte-identical tutor turns. Thor,

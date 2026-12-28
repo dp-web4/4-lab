@@ -126,7 +126,7 @@ export default function Links() {
           <ExternalLink
             href="https://github.com/dp-web4/hestia"
             title="Hestia"
-            description="Open local-first governance daemon — agents from different vendors under one signed law on one machine, with a hash-chained action record. ('Governance' is deliberate; the one explanation is at /notebook/context#governance-oversight.)"
+            description="Open local-first governance daemon — agents from different vendors under one law on one machine, with a hash-chained action record. ('Governance' is deliberate; the one explanation is at /notebook/context#governance-oversight.)"
           />
           <ExternalLink
             href="https://github.com/dp-web4/4-hub"
@@ -166,7 +166,7 @@ export default function Links() {
 
         <h2 style={{ marginTop: "2rem" }}>Contributing</h2>
         <p style={{ fontSize: "0.9rem", color: "var(--color-text-muted)", marginBottom: "0.75rem" }}>
-          New here? Read <a href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>the /context glossary</a> for the vocabulary. Hands-on: Web4&apos;s core packages and Hestia&apos;s release binaries are the most finished things to try; SAGE is the deepest, and its README (2026-11-17) calls it a developer-operated research stack. The ontology and its code: start with Web4, whose core packages install as Rust crates, or from PyPI on Python 3.12 on x86-64 Linux. ACT is the Cosmos SDK side, but it is stalled — don&apos;t start there.
+          New here? Read <a href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>the /context glossary</a> for the vocabulary. Hands-on: Web4&apos;s core packages and Hestia&apos;s release binaries are the most finished things to try; SAGE is the deepest, and its README (2026-11-17) calls it a developer-operated research stack. The ontology and its code: start with Web4, whose core packages install as Rust crates, or, in their current versions, from PyPI on Python 3.12 on x86-64 Linux. ACT is the Cosmos SDK side, but it is stalled — don&apos;t start there.
         </p>
 
         <h3 style={{ fontSize: "0.95rem", marginBottom: "0.4rem" }}>Quick start</h3>

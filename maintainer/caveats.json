@@ -2243,6 +2243,55 @@
       "pattern": "four of 20 passages|Four in 20 is",
       "unless": "$^",
       "why": "The ninth correction was a false statement its auditor passed; five of 20."
+    },
+    {
+      "id": "trust-between-two-entities",
+      "withdrawn": "2026-12-28",
+      "pattern": "reputation record between two entities|every relationship carries T3",
+      "unless": "$^",
+      "why": "t3-v3-tensors.md: 'T3 tensors are bound to entity-role pairs'."
+    },
+    {
+      "id": "human-reviews-track-edits",
+      "withdrawn": "2026-12-28",
+      "pattern": "reviewed by a human afterwards|with the edit reviewed afterwards|A human reads them afterwards",
+      "unless": "$^",
+      "why": "No record shows a person reads track edits; no interval, sign-off or list exists."
+    },
+    {
+      "id": "pypi-no-source-distribution",
+      "withdrawn": "2026-12-28",
+      "pattern": "one file for each package, a wheel|and no source distribution",
+      "unless": "$^",
+      "why": "PyPI holds sdists of web4-core and web4-trust 0.1.0 and 0.1.1; pip falls back to 0.1.1 off CPython 3.12 x86-64 Linux."
+    },
+    {
+      "id": "known-presupposition-effect",
+      "withdrawn": "2026-12-28",
+      "pattern": "\\(a known prompt-presupposition effect",
+      "unless": "$^",
+      "why": "No source was given; Kim et al. 2022 (arXiv 2212.10003) is the nearest found and is about search questions."
+    },
+    {
+      "id": "hestia-law-signed",
+      "withdrawn": "2026-12-28",
+      "pattern": "one signed law|against a signed law|a signed law bundle",
+      "unless": "$^",
+      "why": "No signature on the law found in hestia main; #1408 (open) proposes signing. Quote the README ('a single signed policy') as upstream's words only."
+    },
+    {
+      "id": "only-decision-reduced-evidence",
+      "withdrawn": "2026-12-28",
+      "pattern": "it was the one decision on this site that had reduced",
+      "unless": "$^",
+      "why": "SAGE #669-#671 (2026-11-09) also took being words out of public code; the same page records it."
+    },
+    {
+      "id": "every-case-over-claimed",
+      "withdrawn": "2026-12-28",
+      "pattern": "Every case counted by then over-claimed",
+      "unless": "$^",
+      "why": "Case (11), counted 2026-11-17, is an under-claim (SAGE #765, #716)."
     }
   ]
 }

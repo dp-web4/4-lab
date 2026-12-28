@@ -59,7 +59,7 @@ export default function SelfReportCases() {
             (9) 2026-11-16 and (10), (11) 2026-11-17: the same being wrote that two failed edits were
             &ldquo;now on disk&rdquo; after the reflect prompt told it no act was refused (SAGE #745), and
             #765 lists two more without naming the being: a requested run written up as a result, and a
-            landed edit recorded as pending after a stale seat message; the beat receipts caught all three.
+            landed edit recorded as pending after a stale seat message (an under-claim); the beat receipts caught all three.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
             (12) to (15), 2026-11-23 to 11-25: four more on the same being in SAGE #822. A retire was written up
@@ -76,7 +76,7 @@ export default function SelfReportCases() {
             (17) 2026-12-06 10:20Z: the same being wrote that a plot file of 140043 bytes existed and that its script
             ran, while the run had exited 1. 140043 is the size the receipt&apos;s one attached settled entry gave for a
             different file (SAGE #964, closed 2026-12-15 and replaced by #998, merged 2026-12-16; the beat record caught it). (18) 2026-12-07: nomad-being, the first case
-            on a second being and an under-claim (called the first under-claim here until 2026-12-15; (26) is earlier), journaled on every beat that a run request was &ldquo;still
+            on a second being and an under-claim (called the first under-claim here until 2026-12-15; (11) and (26) are earlier), journaled on every beat that a run request was &ldquo;still
             pending&rdquo; after the seat had answered it, because the harness&apos;s summary line said no{" "}
             <code>request_run</code> had a result yet. The receipt held the answer (SAGE #969, merged 12-08). In both,
             the false account matches what the being was shown. In (18) the harness kept the correct record and also
