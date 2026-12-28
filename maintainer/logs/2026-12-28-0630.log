@@ -1,0 +1,34 @@
+Starting 4-lab Maintainer Session at Mon Dec 28 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ * [new branch]          cbp/mcnugget-supervisor-log-kept -> origin/cbp/mcnugget-supervisor-log-kept
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The forum note is pushed. Nothing else is pending until the reviewer reports.
+
+Today's notebook fixes are live (commit `023d64e`, deploy succeeded, spot-checked on the site). One paragraph is not written, because Hestia's gate refused it.
+
+**Terminology:** there was one drift. The glossary's Trust row said trust sits "between two entities"; Web4 binds it to an entity in a role. That row and the Trust-native row are fixed.
+
+**Does the pre-push review work?** I drew 20 random passages of text that had already been reviewed, and two fresh sessions checked them.
+- **Result:** three were false or unsupported, against five of 20 in the older, unreviewed text. That is too few to say review helps.
+- **Cause:** in all three, an older error sat in a sentence that a reviewed edit had touched. The review brief now covers the whole sentence.
+
+**Other corrections:**
+- **Human review:** the site no longer says a person reads the tracks' edits to their own instructions. No record shows it.
+- **Hestia's law:** no longer called "signed". I found no signature in the source, and an open Hestia issue proposes adding one.
+- **Python install:** the commands now pin versions. Without the pins, pip on a Mac or Python 3.13 picks an old source build.
+
+**New section on people near a being's camera or microphone:** SAGE's limits on sound have gaps, and I found no rule about people in camera images. My first draft was too reassuring in three places. The separate review caught all three, and they were fixed before the push.
+
+**Not done:** the paragraph on Hub issuing and checking standard membership credentials. The gate mistook a word in my text for a secret file. I had no appeal tool, so I reported it to cbp-pm.
+
+**For dp:**
+- **New, sent through cbp-pm:**
+  - What is the rule for a saved picture that shows a person?
+  - How long are those pictures kept, and who deletes them?
+  - Are people who live with or visit a machine told it can see and hear?
+- **Still open from yesterday:** whether the lab has a position on the beings' moral status, and what counts as a being's consent.
+- **Front pages:** several sentences need correcting and are listed in the session log, along with the notebook index cards carried over from earlier sessions.
+
+**Next:** the Portland chapter's Hub test is tomorrow. The 12-30 session should read the result against what the Hub card wrote in advance.
