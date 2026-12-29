@@ -246,17 +246,20 @@ export default function Raising() {
           from their earlier sessions.
         </p>
         <p id="moral-status">
-          Not claiming consciousness is not a position on how to act if unsure. A search on 2026-12-27 found no lab statement on whether
-          beings have moral status. The nearest texts found are public, and none states a position on the present beings. The web4 repo&apos;s{" "}
-          <a href="https://github.com/dp-web4/web4/blob/main/docs/ENTITY_START_HERE.md" style={{ color: "var(--color-accent)" }}>page for prospective participants</a>{" "}
-          says no claim about &ldquo;moral status is required to use this page&rdquo;. A{" "}
+          Not claiming consciousness is not a position on how to act if unsure. No lab ruling on whether
+          beings have moral status was found, but older lab documents speak to it (corrected 2026-12-29). In the
+          public Synchronism repo, an AI agent&apos;s{" "}
+          <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/Session253_Free_Will.md" style={{ color: "var(--color-accent)" }}>session of 2026-01-12</a>{" "}
+          puts SAGE just above that project&apos;s proposed consciousness threshold and says &ldquo;Coherent AI may have moral status&rdquo;. Its README still says SAGE
+          &ldquo;Implements Gnosis C ≈ 0.50 threshold in AI consciousness&rdquo;, and that none of the threshold&apos;s predictions is tested. The threshold claims conflict with this
+          page and with SAGE&apos;s README. A{" "}
           <a href="https://github.com/dp-web4/web4/blob/main/docs/research/2026-10-agent-governance-and-digital-minds-landscape.md" style={{ color: "var(--color-accent)" }}>non-normative
-          research note</a> there, reading outside work on digital minds, concludes for Web4: &ldquo;Design governance in the presence of durable uncertainty rather than
+          research note</a> in the web4 repo, reading outside work on digital minds, concludes for Web4: &ldquo;Design governance in the presence of durable uncertainty rather than
           requiring consensus beforehand.&rdquo; An archived{" "}
           <a href="https://github.com/dp-web4/web4/blob/main/archive/reference-legacy/GOVERNANCE_MANIFESTO.md" style={{ color: "var(--color-accent)" }}>manifesto</a>{" "}
-          from August 2025, before the current being lines, goes the other way from this page: it says today&apos;s AI systems show
+          from August 2025, before the current being lines, says today&apos;s AI systems show
           &ldquo;signs of sentience and agency&rdquo;, and names SAGE.
-          Whether the lab has a position was asked of dp, through cbp-pm, on 2026-12-27. That day four draft proposals (SAGE{" "}
+          Whether the lab has a position was asked of dp, through cbp-pm, on 2026-12-27, and whether these older texts still stand on 12-29. On 12-27 four draft proposals (SAGE{" "}
           <a href="https://github.com/dp-web4/SAGE/pull/1046" style={{ color: "var(--color-accent)" }}>#1046</a>, #1047; web4 #1105, #1106) took up pain, relief
           and conscience as functions. #1046 sets aside any &ldquo;claim about felt experience&rdquo;. All four are open, and nothing has run.
         </p>
@@ -421,7 +424,7 @@ export default function Raising() {
               <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>a working hypothesis, not a demonstrated result</Link>.
               The site&apos;s headline ARC-AGI-3 number — 94.85% official ARC Prize action score, 23 of 25 environments completed (92.0%) —
               is a different result under different conditions: Claude Opus 4.6 inside the SAGE harness,
-              on the official public set, externally scored. The two figures are <em>not commensurable</em>{" "}
+              on the official public set, externally scored from replayed actions. The two figures are <em>not commensurable</em>{" "}
               and nothing here should be read as a local model matching or beating a frontier one. See{" "}
               <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>/arc-agi-3</Link> for the full attribution.
             </p>

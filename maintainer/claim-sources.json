@@ -1,0 +1,83 @@
+{
+  "_comment": "Read by claim-sources.py. 'read' is the origin/main commit at which these paths were last read for this claim. The 2026-12-29 entries are starting points: the parts that bear on each claim were read, not every file end to end.",
+  "claims": {
+    "arc-score": {
+      "page": "/notebook/arc-agi-3",
+      "claim": "94.85% on the public set, from replayed actions, engine source read; best later Kaggle score 31.82",
+      "sources": [
+        {
+          "repo": "ARC-SAGE",
+          "paths": [
+            "README.md",
+            "REPRODUCE.md",
+            "paper",
+            "paper-track-2026"
+          ],
+          "read": "d2aa0f71251ad77be53f3df42b0036d1bf5087b9"
+        },
+        {
+          "repo": "SAGE",
+          "paths": [
+            "README.md"
+          ],
+          "read": "31c9b3b0838b6bd0aa19da53c9c6a65fa723cfa1"
+        }
+      ]
+    },
+    "sage-boundary": {
+      "page": "/notebook/projects",
+      "claim": "A2-shaped boundary, achieved assurance A1; 37 registered intents",
+      "sources": [
+        {
+          "repo": "SAGE",
+          "paths": [
+            "AGENTS.md",
+            "README.md",
+            "sage/docs/LATEST_STATUS.md",
+            "sage/docs/EFFECTORS.md",
+            "sage/docs/FLEET_OBSERVATIONS.md"
+          ],
+          "read": "31c9b3b0838b6bd0aa19da53c9c6a65fa723cfa1"
+        }
+      ]
+    },
+    "consciousness-non-claim": {
+      "page": "/notebook/raising",
+      "claim": "No claim of consciousness; older lab documents say otherwise",
+      "sources": [
+        {
+          "repo": "Synchronism",
+          "paths": [
+            "README.md",
+            "Research/Session253_Free_Will.md",
+            "Research/THEORETICAL_STATUS_DEC2025.md"
+          ],
+          "read": "ca0eaf436bf676af7e0b2617fc27d55edfb70921"
+        },
+        {
+          "repo": "SAGE",
+          "paths": [
+            "docs/why"
+          ],
+          "read": "31c9b3b0838b6bd0aa19da53c9c6a65fa723cfa1"
+        }
+      ]
+    },
+    "web4-definitions": {
+      "page": "/notebook/context",
+      "claim": "Glossary expansions and the trust, ADP and equation readings",
+      "sources": [
+        {
+          "repo": "web4",
+          "paths": [
+            "docs/reference/CANONICAL_TERMS_v1.md",
+            "web4-standard/GLOSSARY.md",
+            "web4-standard/core-spec/t3-v3-tensors.md",
+            "web4-standard/core-spec/atp-adp-cycle.md"
+          ],
+          "read": "460c0cf11529d1474fb21547afc25332695f0fef"
+        }
+      ]
+    }
+  }
+}

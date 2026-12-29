@@ -183,9 +183,9 @@ export default function Home() {
             <strong> official ARC Prize action score</strong> (efficiency-weighted against first-time human players: 100% means every
             game beaten as efficiently as humans) on the public set — 175 of 183
             levels across 23 of 25 environments — using engine-level/public-game
-            affordances outside strict competition play. It was a useful milestone in the evolution of SAGE, but
-            it is <strong>not current competition positioning</strong>; current competition-legal
-            local-model work is well behind the leaders.
+            affordances outside strict competition play, and submitted by replaying actions found earlier. ARC Prize&apos;s community leaderboard declined it because the agent could see the game source. It was a useful milestone in the evolution of SAGE, but
+            it is <strong>not current competition positioning</strong>; later
+            local-model work under competition rules is well behind the leaders.
           </p>
           <p style={{ marginTop: "0.5rem" }}>
             <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>

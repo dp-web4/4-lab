@@ -61,7 +61,7 @@ export default function Principles() {
         <ul style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
           <li>
             <strong>Trust is a track record.</strong> Reasoning: <a href="#p4" style={{ color: "var(--color-accent)" }}>Principle 4</a>{" "}
-            (trust belongs to a relationship in context, not to an entity). The &ldquo;earned from
+            (trust is a relationship that binds an entity and a role in a context, not a property of the entity). The &ldquo;earned from
             witnessed behavior&rdquo; half is the T3/V3 (Trust Tensor / Value Tensor) reading on the{" "}
             <Link href="/notebook/context#glossary" style={{ color: "var(--color-accent)" }}>glossary</Link>.
           </li>
@@ -277,8 +277,8 @@ export default function Principles() {
               T3 (Trust Tensor — Talent / Training / Temperament) / V3 (Value Tensor — Valuation / Veracity / Validity) tensors bind to entity-role pairs via RDF (Resource Description Framework) triples.
             </div>
             <div className="principle-text">
-              Trust is not a property of an entity. It&apos;s a property of
-              the relationship between entities, in a specific context, at a
+              Trust is not a property of an entity. It&apos;s a typed
+              relationship: a tensor bound to an entity in a role, in a specific context, at a
               specific time. The same agent can be highly trusted for code
               review and untrusted for creative writing. This is why trust
               lives in RDF triples, not in

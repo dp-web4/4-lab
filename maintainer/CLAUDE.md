@@ -138,6 +138,14 @@ python3 maintainer/cited-issues.py --uncited  # open SAGE issues the notebook ne
 python3 maintainer/cited-issues.py --stale    # sentences that call a closed or merged item open (added 2026-12-22)
 ```
 
+```bash
+python3 maintainer/claim-sources.py           # public files each headline claim rests on, changed since last read (added 2026-12-29)
+```
+
+Read what it lists before other notebook work, fix the claim if needed, then record it with `--read <claim>`. When a page gains a headline
+claim, add its source files to `claim-sources.json`. Why: the ARC page quoted "0.14 at best" for seven weeks while the lab's own public
+annex listed 31.82, and nothing followed files, only cited issues.
+
 Read the newest few that bear on a notebook claim, then record them with `--read SAGE#132 ...`, only for threads read
 to the last comment. Why: SAGE #132 was open for 86 days, held the cases against a conclusion on
 `/notebook/principles`, and was never cited (found by the visitor track 2026-12-15). Before summarizing a list of

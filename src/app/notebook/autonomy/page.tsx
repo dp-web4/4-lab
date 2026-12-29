@@ -817,7 +817,7 @@ export default function Autonomy() {
             <strong style={{ color: "var(--color-text-primary)" }}>Who can read it, and what is kept.</strong>{" "}
             &ldquo;We&rdquo;, in dp&apos;s words, to improve a being&apos;s environment. Which seats that means is not stated: the 12-16 ruling named only the
             local mentor seat, and Nomad&apos;s forum note reads the new one as covering deliberate reading by other seats too. The quoted words do not mention monitoring a being for
-            misconduct, a use the AI-safety literature often has in mind. More is archived than that one kind: reviewers of #1037 also found thinking in the
+            misconduct, a use the AI-safety literature often has in mind. Whether anyone does it is not known here: a word search of the December forum notes on this ruling and of SAGE&apos;s issues (2026-12-29) found no mention of it either way. More is archived than that one kind: reviewers of #1037 also found thinking in the
             records of ordinary beats (six of eight beings, over three days) and in the streamed output.{" "}
             <a href="https://github.com/dp-web4/SAGE/pull/1038" style={{ color: "var(--color-accent)" }}>#1038</a> would have taken those out too, and was closed unmerged because of the ruling. What seats are changing instead is
             chance exposure, by keeping only a machine&apos;s own beings&apos; files in its working copy. By their forum notes six

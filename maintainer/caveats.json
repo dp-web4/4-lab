@@ -187,6 +187,27 @@
       "status": "present",
       "pattern": "ninth confound",
       "why": "Since 2026-09-05 (SAGE 06850092d) the raising runner adds the being's latest heartbeat text, written under the fleet-wide BEING_POSTURE.md, to the session's experiential context; beat_join records it. Public records: CBP 28/30, Nomad gemma4 1/37, pub 0/65. Unrecorded on the site for five weeks until 2026-10-08. Corrected 2026-12-20: the runner discards that text before sending, so the join is recorded, not received; the confound now rests on the posture and on sessions feeding beats."
+    },
+    {
+      "id": "arc-scorecard-was-replayed",
+      "page": "src/app/notebook/arc-agi-3/page.tsx",
+      "status": "present",
+      "pattern": "replaying actions from earlier live play",
+      "why": "ARC-AGI-Community-Leaderboard PR #20, lab comment 2026-06-09. Omitted from the page until 2026-12-29."
+    },
+    {
+      "id": "arc-community-leaderboard-declined",
+      "page": "src/app/notebook/arc-agi-3/page.tsx",
+      "status": "present",
+      "pattern": "That defeats the purpose and spirit",
+      "why": "Same PR, maintainer ruling 2026-07-30."
+    },
+    {
+      "id": "arc-kaggle-best-unreplicated",
+      "page": "src/app/notebook/arc-agi-3/page.tsx",
+      "status": "present",
+      "pattern": "unreplicated maximum of about 20 runs",
+      "why": "31.82 must not travel without its selection caveat."
     }
   ],
   "withdrawn": [
@@ -2292,6 +2313,55 @@
       "pattern": "Every case counted by then over-claimed",
       "unless": "$^",
       "why": "Case (11), counted 2026-11-17, is an under-claim (SAGE #765, #716)."
+    },
+    {
+      "id": "trust-property-between-entities",
+      "withdrawn": "2026-12-29",
+      "pattern": "property of\\s+the relationship between entities|a property of an entity in a role",
+      "unless": "$^",
+      "why": "web4-standard/GLOSSARY.md: 'Trust is a typed relationship (entity-role-tensor), not a property.' t3-v3-tensors.md binds tensors to entity-role pairs."
+    },
+    {
+      "id": "adp-discharge-record",
+      "withdrawn": "2026-12-29",
+      "pattern": "ADP discharge record|transfer packet by its discharge record",
+      "unless": "$^",
+      "why": "ADP is the discharged state of the token (atp-adp-cycle.md terminology note), and recharge, not ADP, closes the cycle."
+    },
+    {
+      "id": "recharged-as-adp",
+      "withdrawn": "2026-12-29",
+      "pattern": "recharged as ADP",
+      "unless": "$^",
+      "why": "Direction reversed: ATP discharges to ADP, ADP recharges to ATP."
+    },
+    {
+      "id": "arc-014-at-best",
+      "withdrawn": "2026-12-29",
+      "pattern": "0\\.14 at best",
+      "unless": "said the later work",
+      "why": "ARC-SAGE paper-track-2026/cover/scored.json: best Kaggle score 31.82; SAGE README dropped the line in #1045."
+    },
+    {
+      "id": "arc-only-external-figure",
+      "withdrawn": "2026-12-29",
+      "pattern": "the one figure an outside\\s+party has scored|with one exception, every check",
+      "unless": "$^",
+      "why": "Kaggle scored 97 competition submissions (ARC-SAGE paper-track-2026, public since 2026-11-03)."
+    },
+    {
+      "id": "arc-no-kaggle-submission-recorded",
+      "withdrawn": "2026-12-29",
+      "pattern": "No submission is recorded on this site",
+      "unless": "$^",
+      "why": "Same source: 120 submissions."
+    },
+    {
+      "id": "moral-status-no-lab-statement",
+      "withdrawn": "2026-12-29",
+      "pattern": "found no lab statement on whether",
+      "unless": "$^",
+      "why": "Synchronism Research/Session253_Free_Will.md: 'Coherent AI may have moral status'."
     }
   ]
 }
