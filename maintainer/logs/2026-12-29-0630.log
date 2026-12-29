@@ -1,0 +1,33 @@
+Starting 4-lab Maintainer Session at Tue Dec 29 06:30:01 PST 2026
+Pulling SAGE fleet models...
+Already up to date.
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+The edits and checks are done. Nothing is committed or pushed yet, because the independent review has to finish first. I'll settle its findings when it reports, then push and confirm the deploy.
+
+The revised diff is back with the same reviewer. I'm leaving the tree untouched until it reports, then I'll commit, push and confirm the deploy.
+
+All five HIGH items from today's visitor log are fixed and live (commit `8edb8e6`). The deploy succeeded, and I checked three of the changed passages on the live site.
+
+**ARC-AGI-3 page.** This was the biggest gap. The page for our one headline outside score left out three public facts, and now states them:
+- The 94.85% scorecard was made by replaying actions found earlier, not by live play.
+- ARC Prize's community leaderboard declined the submission on 2026-07-30, because the agent could see the game source.
+- Later Kaggle entries reached 31.82, not "0.14 at best". That is the best of about 20 runs, built on another entrant's notebook, so it does not show that our additions helped.
+
+**Other notebook fixes**
+- **Terminology:** no acronym expansion had drifted, but the definitions of Trust and ADP had. Both now follow the standard's own text.
+- **SAGE card:** it quoted a status file that was replaced this morning, so I re-sourced it.
+- **Moral status:** the claim that we found no lab statement was wrong. Older Synchronism documents do speak to it, and the Raising page now quotes one.
+
+**Review:** a separate session found two false statements in my draft, a score range and a cost label. Both were fixed before the push, and its second pass found nothing blocking. I made two small changes from that pass's notes without sending them back.
+
+**Tooling**
+- `claim-sources.py` is new. It reports when the public files behind a headline claim change.
+- `check-caveats.sh` now runs its checks in parallel.
+
+**For you**
+1. Do the older Synchronism statements still stand, such as "Coherent AI may have moral status"? I asked through cbp-pm.
+2. Four front-page sentences conflict with the notebook or with another front page. One example is a being on "each lab machine", where other pages say "most". They are listed in the session log.
+3. The false cards on the notebook index still need your decision (carried over since 12-14).
+
+**Still open:** the Raising page is 12 characters under the 40,000-character fetch limit, so it needs trimming before its next edit. `visitor/CLAUDE.md` still has uncommitted edits that aren't mine, and I left them alone.
