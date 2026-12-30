@@ -78,6 +78,63 @@
           "read": "460c0cf11529d1474fb21547afc25332695f0fef"
         }
       ]
+    },
+    "hestia-gate-coverage": {
+      "page": "/notebook/projects",
+      "claim": "Quoted README line on which agents the gate covers; Cursor has witness hooks only",
+      "sources": [
+        {
+          "repo": "hestia",
+          "paths": [
+            "README.md",
+            "STATUS.md"
+          ],
+          "read": "40a624457ef117ec90ded8ac0f6c543f25f2221e"
+        }
+      ]
+    },
+    "hub-law-coverage": {
+      "page": "/notebook/projects",
+      "claim": "Quoted README and HUB-LAW lines on what Hub law reaches; joined-site PRD status",
+      "sources": [
+        {
+          "repo": "web4",
+          "paths": [
+            "hub/README.md",
+            "hub/docs/HUB-LAW.md",
+            "hub/docs/PRD_JOINED_SITE_ROLE_SCOPED_VISIBILITY.md"
+          ],
+          "read": "17e932c33173f84aaa5ab4178e4dd916ef300fae"
+        }
+      ]
+    },
+    "coupling-study": {
+      "page": "/notebook/context",
+      "claim": "35% coherence gain at 1% coupling; no threshold in the data; derivation failed by 400x",
+      "sources": [
+        {
+          "repo": "Synchronism",
+          "paths": [
+            "Research/Coupling_Coherence_Experiment.md"
+          ],
+          "read": "4cef464fe350c6510b01090ac55e3369e8df5fdb"
+        }
+      ]
+    },
+    "membot-license": {
+      "page": "/notebook/links",
+      "claim": "Fork LICENSE reads MIT; upstream fixes merged 2026-12-30; the GPU engine in bin/ is proprietary",
+      "sources": [
+        {
+          "repo": "membot",
+          "paths": [
+            "LICENSE",
+            "README.md",
+            "bin/LICENSE"
+          ],
+          "read": "4e99343aee757a74ed05c09409595231e73ae570"
+        }
+      ]
     }
   }
 }

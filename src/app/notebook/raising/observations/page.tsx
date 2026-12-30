@@ -521,10 +521,10 @@ export default function RaisingObservations() {
             prevent one. The guard belongs in membot, a fork of an outside author&apos;s project (see{" "}
             <Link href="/notebook/projects" style={{ color: "var(--color-accent)" }}>the Membot card</Link>).
             Upstream membot fixed it on 2026-12-02 (commit a2adb093, &ldquo;save_cartridge: a destination name is
-            not a reason to write&rdquo;), after its 2026-11-17 license change. The dp-web4 fork has not taken the fix:
-            at its main, 95faa5a (2026-12-08), <code>save_cartridge</code> still refuses only when nothing is mounted <em>and</em> no
-            name is given, the condition #611 describes, and CBP&apos;s clone sits on that commit (checked
-            2026-12-14; the two fork commits since 393ab3b, the main read on 12-07, touch only <code>membot_rest_bridge.py</code>).
+            not a reason to write&rdquo;), and the dp-web4 fork took the fix on 2026-12-30 UTC by merging upstream&apos;s main
+            (membot #19). For the four weeks in between, the copy the fleet&apos;s setup script installs still had the fault. Legion&apos;s seat, on the
+            machine that lost the memories, reports that its live server now runs the merged version (2026-12-30, relayed). Seats also
+            report that the servers running on at least two other machines had not yet loaded it, so the same loss was still possible there. The rest were not checked.
             Nobody has counted whether any other being lost memories this way. Recorded 2026-12-07; before
             then this notebook did not mention the loss.
           </li>

@@ -19,13 +19,13 @@ export default function Principles() {
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
           If you would rather check something than read a list of beliefs: the
           code written alongside these principles is public, and one piece of it &mdash; the ARC-SAGE
-          harness (SAGE, Situation-Aware Governance Engine, applied to the ARC-AGI-3 benchmark, Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation) &mdash; is MIT-0 (MIT No Attribution) and carries an
-          independently scored result; see{" "}
+          harness (SAGE, Situation-Aware Governance Engine, applied to the ARC-AGI-3 benchmark, Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation) &mdash; is MIT-0 (MIT No Attribution) and carries a
+          score that ARC Prize computed from replayed actions; see{" "}
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>ARC-AGI-3</Link>.
           Until 2026-09-18 this sentence said the code was MIT-0 without qualification, which was
           wrong in the direction that matters to anyone acting on it: the main repos
           (SAGE, web4, hestia, 4-hub, 4-life) are AGPL-3.0 &mdash; copyleft, not
-          public-domain-equivalent &mdash; while snarc is MIT; membot is a fork of Andy Grossberg&apos;s project-you-apps/membot, whose fork carries MIT but whose upstream has been Business Source License 1.1 since 2026-11-17 (commit ca03d602, not merged into the fork as of 2026-12-07; no legal reading is made here; until 2026-12-07 this sentence called membot MIT without qualification); and ACT&apos;s (Agentic Context Tool) own
+          public-domain-equivalent &mdash; while snarc is MIT; membot is a fork of Andy Grossberg&apos;s project-you-apps/membot, with MIT in both LICENSE files on 2026-12-30, except the optional GPU engine in its bin/ directory, which is proprietary (upstream was under Business Source License 1.1 from 2026-11-17 to 2026-12-25; no legal reading is made here); and ACT&apos;s (Agentic Context Tool) own
           LICENSE file reads Apache-2.0 against AGPL-3.0 in its own repo-index.yaml and AGPL-3.0-or-later in its CITATION.cff (checked 2026-10-27; unresolved upstream).
           Check each repo&apos;s LICENSE file before forking; {" "}
           <Link href="/notebook/links" style={{ color: "var(--color-accent)" }}>/notebook/links</Link>{" "}
@@ -293,12 +293,11 @@ export default function Principles() {
             </div>
             <div className="principle-text">
               The synthon is the concept that bridges component behavior and
-              system emergence. You can&apos;t build a synthon. You can create
-              conditions where synthons form: compatible elements, sufficient
-              coupling density, shared context. Preliminary observation (one simulation study, not independently replicated):
+              system emergence. The working idea is that a synthon cannot be built directly, and that some
+              conditions may favor one: compatible elements, coupling between them, shared context. None of this has been shown. Preliminary observation (one simulation study, not independently replicated):
               in 900 runs of five Bayesian belief agents &mdash; not language models &mdash; on a
               12-node random graph, 1% coupling raised mean coherence from 0.34 to 0.46, a 35%
-              relative gain (<Link href="https://github.com/dp-web4/Synchronism/blob/main/Research/Coupling_Coherence_Experiment.md" style={{ color: "var(--color-accent)" }}>Synchronism, 2026-02-22</Link>) — sparse trust may suffice. Both variables
+              relative gain (<Link href="https://github.com/dp-web4/Synchronism/blob/main/Research/Coupling_Coherence_Experiment.md" style={{ color: "var(--color-accent)" }}>Synchronism, 2026-02-22</Link>) — sparse trust may suffice, and the data show no threshold (Principle 6). Both variables
               (coupling density, coherence) are so far defined only within the
               experiment that produced them — the number quantifies the
               experiment&apos;s internal metric, not any of the{" "}

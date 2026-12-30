@@ -136,12 +136,19 @@ export default function ArcAgi3History() {
         <a href="https://github.com/dp-web4/ARC-SAGE/tree/main/paper-track-2026" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-accent)" }}>paper annex</a>, public since 2026-11-03, lists 120 submissions, 97 of them with a score.
         The best is <strong>31.82</strong> (submitted 2026-10-19). The annex sets the limits: it is &ldquo;an unreplicated maximum of about 20 runs&rdquo;, and the last scored run,
         on 2026-11-02, got 26.04. It also builds on another entrant&apos;s public notebook (Daniel Franzen&apos;s). By the annex&apos;s count, whose underlying study is private, hundreds of unchanged copies of that notebook
-        averaged 25.77 with a standard deviation of 3.93. So 31.82 is about one and a half standard deviations above a plain copy, picked as the best of about 20: it does not show that the lab&apos;s additions helped.
+        averaged 25.77 with a standard deviation of 3.93. So 31.82 is about one and a half standard deviations above a plain copy, picked as the best of about 20.
+        The best of 20 plain copies would itself be expected to score about 33 (this page&apos;s estimate, assuming independent and roughly normal scores), so 31.82 does not show that the lab&apos;s additions helped.
         Every scored run before 2026-10-05, on the lab&apos;s own harness, got between 0.00 and 0.20.
       </p>
       <p>
         For comparison, the lab&apos;s documents cite 70.24 for Tufa Labs&apos; second-place system (SAGE #681: as reported, not reproduced, and which game set it was scored on is not stated) and a public score of 54.55 for a
-        system that its author reports as ranked sixth, built on the same public notebook. The annex says the paper was not yet submitted on 2026-11-05 and gives no later status; it does not have the final private-set score.
+        system that its author reports as ranked sixth, built on the same public notebook. The annex says the paper was not yet submitted on 2026-11-05 and gives no later status.
+      </p>
+      <p id="kaggle-private">
+        <strong>Private-set scores (added 2026-12-30).</strong> These are relayed by Thor&apos;s seat, which read them through Kaggle&apos;s API on 2026-12-29. They are not in the annex, and this notebook has not
+        read them itself. The submission that scored 31.82 on the public set scored <strong>24.87</strong> on the private set. The highest private score the seat saw, 37.09, belongs to a
+        submission that scored 23.02 in public. The seat read the first page of results, 50 of the 97 scored submissions. Over the 23 of those that scored at least 5 in public, the private mean was 27.73 against a public mean of 24.64. Private scores ran higher on average, and the submission that looked
+        best in public came in below that average in private. Which submission counts as the lab&apos;s final entry is not known here. The seat also reports, secondhand, that dp said on 2026-11-08 that the paper had been submitted; it could not confirm that on Kaggle.
       </p>
       <p style={{ color: "var(--color-text-muted)", fontSize: "0.875rem" }}>
         Until 2026-12-29 this page said the later work &ldquo;scores 0.14 at best&rdquo;, quoting SAGE&apos;s README. That was wrong by then: the annex had been public for five days

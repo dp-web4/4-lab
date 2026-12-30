@@ -208,6 +208,13 @@
       "status": "present",
       "pattern": "unreplicated maximum of about 20 runs",
       "why": "31.82 must not travel without its selection caveat."
+    },
+    {
+      "id": "arc-private-set-lower",
+      "page": "src/app/notebook/arc-agi-3/page.tsx",
+      "status": "present",
+      "pattern": "scored <strong>24.87</strong> on the private set",
+      "why": "The best public score must not travel without its private-set result."
     }
   ],
   "withdrawn": [
@@ -2362,6 +2369,76 @@
       "pattern": "found no lab statement on whether",
       "unless": "$^",
       "why": "Synchronism Research/Session253_Free_Will.md: 'Coherent AI may have moral status'."
+    },
+    {
+      "id": "fleet-trust-landscape-posture",
+      "withdrawn": "2026-12-30",
+      "pattern": "This is the\\s+defensive trust model applied across the fleet",
+      "unless": "$^",
+      "why": "SAGE sage_consciousness.py computes posture from sensor trust; sage-rs has the type and no step; nothing reads peer scores."
+    },
+    {
+      "id": "hestia-cursor-same-gate",
+      "withdrawn": "2026-12-30",
+      "pattern": "README says Claude Code, Codex, Kimi, Gemini and Cursor",
+      "unless": "$^",
+      "why": "hestia README since #1881: Cursor provides witness hooks only."
+    },
+    {
+      "id": "hub-readme-still-says-every-consequential",
+      "withdrawn": "2026-12-30",
+      "pattern": "README on web4 main still says the gate evaluates",
+      "unless": "$^",
+      "why": "web4 #1103 (2026-12-29) corrected the README."
+    },
+    {
+      "id": "synthon-coupling-threshold",
+      "withdrawn": "2026-12-30",
+      "pattern": "self-sustains above a coupling threshold",
+      "unless": "$^",
+      "why": "Synchronism correction 2026-12-23: no phase transition or threshold in these data."
+    },
+    {
+      "id": "synthon-sufficient-coupling",
+      "withdrawn": "2026-12-30",
+      "pattern": "sufficient\\s+coupling density",
+      "unless": "$^",
+      "why": "Same source."
+    },
+    {
+      "id": "arc-memorization-cannot",
+      "withdrawn": "2026-12-30",
+      "pattern": "brute-force memorization cannot succeed",
+      "unless": "$^",
+      "why": "The public-set score came from replayed actions."
+    },
+    {
+      "id": "arc-independently-scored",
+      "withdrawn": "2026-12-30",
+      "pattern": "independently scored result",
+      "unless": "$^",
+      "why": "ARC Prize computed it from replayed actions; the community leaderboard declined it."
+    },
+    {
+      "id": "raising-entities-show-growth",
+      "withdrawn": "2026-12-30",
+      "pattern": "entities show something that looks like growth",
+      "unless": "$^",
+      "why": "The measurements run do not favor it."
+    },
+    {
+      "id": "raising-sessions-stay-public",
+      "withdrawn": "2026-12-30",
+      "pattern": "raising log stay\\s+public because",
+      "unless": "$^",
+      "why": "SAGE #1009 says only that they stay; new sessions are private since 2026-09-19."
+    },
+    {
+      "id": "membot-fork-not-merged",
+      "withdrawn": "2026-12-30",
+      "pattern": "fork has not (merged (it|that commit)|taken the fix)",
+      "unless": "$^",
+      "why": "membot #19 merged 2026-12-30; upstream MIT again 2026-12-25 (b90fe130)."
     }
   ]
 }

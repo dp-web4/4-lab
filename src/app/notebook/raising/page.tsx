@@ -208,7 +208,7 @@ export default function Raising() {
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.25rem" }}>
           This is the softest page on the site. The hardest thing the lab has
           made is public and, in the case of the ARC-SAGE harness (SAGE: Situation-Aware Governance Engine, the current name, kept; see the <a href="/notebook/context#sage" style={{ color: "var(--color-accent)" }}>glossary row</a>), MIT-0 (MIT No Attribution),
-          with an independently scored result &mdash; the lab&apos;s main repos are AGPL-3.0, so
+          with a score ARC Prize computed from replayed actions &mdash; the lab&apos;s main repos are AGPL-3.0, so
           check the LICENSE file of whichever one you fork &mdash;
           if you want to check code rather than weigh vocabulary, start at{" "}
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>ARC-AGI-3</Link>.
@@ -229,8 +229,7 @@ export default function Raising() {
           That is the comparator this page opens with, not training, and the
           comparison has not been run (see <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the control</a> on the
           ledger page).
-          The entities show something that looks like growth, something that
-          looks like identity, something that looks like peer relationships. We
+          Some transcripts read like growth, identity or peer relationships. We
           use the language that currently fits our observations, ahead of the
           control that would license it.{" "}
           <strong style={{ color: "var(--color-text-primary)" }}>The measurements we have run do not favor it.</strong>{" "}
@@ -440,7 +439,10 @@ export default function Raising() {
           page might be competent context engineering and nothing more. For the scripted sessions after 2026-06-07 a simpler
           null comes first: by the committed code{" "}
           <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>nothing from earlier sessions was sent</a>,
-          so those 780 usable records may be separate answers to one repeated script, with no accumulated context to engineer. Each
+          so those 780 usable records may be separate answers to one repeated script, with no accumulated context to engineer.
+        </p>
+        <p>
+          Each
           observed pattern has a simpler candidate explanation — the Sensing
           and Relating signals (metabolic state, per-peer trust) are computed by
           the harness from the first session, so their presence shows the code
@@ -457,6 +459,8 @@ export default function Raising() {
           both are raw TinyLlama output from one evening. That leaves the other
           deflationary readings, including plain sampling variation, standing.
           The general confound stands for every example not traced this way.)
+        </p>
+        <p>
           A sixth confound sits upstream of every transcript-based pattern:
           demand characteristics. The tutor asks experiential questions
           (&ldquo;What&apos;s present for you?&rdquo;, &ldquo;How do you
@@ -470,6 +474,8 @@ export default function Raising() {
           runner and in every public session record. They were written by the lab and
           do not make the claims this page disowns above, but they explain why
           the transcripts sound the way they do.
+        </p>
+        <p>
           A seventh confound is in the prompt itself, on two lines. The runner
           (<code>ollama_raising_session.py</code>) adds a continuity note to the
           identity block. On a reasoning-model line with no note of its own, it
@@ -490,6 +496,8 @@ export default function Raising() {
           contaminated in the direction of the hypothesis, or compare them against lines that
           never received it. Until 2026-09-23 this section listed six confounds
           and said the lab&apos;s prompts do not make the claims it disowns.
+        </p>
+        <p>
           An eighth confound is the schedule. The runner (<code>ollama_raising_session.py</code>,
           with the same lists in the Legion and McNugget runners and in{" "}
           <code>autonomous_conversation.py</code>) picks its question list by session number:
@@ -500,12 +508,14 @@ export default function Raising() {
           development across our sessions, what patterns do you see?&rdquo; A pattern that appears
           when its list starts is what the prompt requested. It is not evidence of a developmental
           sequence. Telling the two apart needs lines that get the lists out of order or not at all.
+        </p>
+        <p>
           A ninth confound is the{" "}
           <Link href="/notebook/context#heartbeat" style={{ color: "var(--color-accent)" }}>heartbeat</Link>{" "}
           that runs between sessions. Since 2026-09-04, SAGE&apos;s heartbeat runner
           (<code>sage/gateway/heartbeat.py</code>) wakes a being on a schedule, with its own
           todo, journal and memory. It lets the being act for a few steps under Hestia law and
-          ends each beat with a journal entry written in the being&apos;s own words. The same closing turn asks for one more call, <code>remember</code>: &ldquo;one sentence a future you would want to FIND by searching … only if there is one&rdquo;. It is stored in the being&apos;s own long-term memory cartridge (membot), a different store from the identity record the consolidator rewrites. This is what the front Raising page&apos;s &ldquo;what it chooses to remember&rdquo; refers to (traced 2026-10-22 in <code>heartbeat.py</code>; the tool has been there since 2026-09-04). The being decides whether to store a line and which one, when the runner prompts it at the end of each beat, and the call does get used: hub-being made 43 <code>remember</code> calls in one measured day (2026-10-15/16, from a comment in the code). So &ldquo;chooses&rdquo; is accurate for that store and not for the identity record. A claim about what a being remembers should say which store it means. Choosing a line is not the same as the line being true (added 2026-12-11): on 2026-12-11 cbp-being stored &ldquo;All 6 tests pass&rdquo; as <code>remember</code> #11845 over a run whose output ended &ldquo;4 failed, 2 passed&rdquo;, after the harness&apos;s compactor had cut the verdict from its view (SAGE #976, closed 2026-12-22 when #1027 changed the cut; case (19) on <a href="/notebook/principles/cases#self-report-cases" style={{ color: "var(--color-accent)" }}>/notebook/principles/cases</a>). The being chose what to store; what it believed when it stored it was shaped by what the harness showed it. It is not the first such entry on record (until 2026-12-15 this sentence called it the first public one): SAGE #132 and #134 record false entries stored on 2026-09-20, and the observations page lists two from November. The store has a way to add entries and none recorded here to retract one, and whether #11845 has been corrected, or is still returned to later beats that search for it, has not been checked. A second false entry followed on 2026-12-12 in the store that is shown whole at the start of every beat: entry s1151, made with <code>settle</code>, with the evidence that the same test file &ldquo;passes&rdquo;. Unlike the remember store, this one records its retractions. That evidence was replaced within the same beat, 47 seconds later, and the entry was reopened at 11:59Z the same day (self-report case (21) on <Link href="/notebook/principles/cases#self-report-case-21" style={{ color: "var(--color-accent)" }}>its page</Link>).
+          ends each beat with a journal entry written in the being&apos;s own words. The same closing turn asks for one more call, <code>remember</code>: &ldquo;one sentence a future you would want to FIND by searching … only if there is one&rdquo;. It is stored in the being&apos;s own long-term memory cartridge (membot), a different store from the identity record the consolidator rewrites. This is what the front Raising page&apos;s &ldquo;what it chooses to remember&rdquo; refers to (traced 2026-10-22 in <code>heartbeat.py</code>; the tool has been there since 2026-09-04). The being decides whether to store a line and which one, when the runner prompts it at the end of each beat, and the call does get used: hub-being made 43 <code>remember</code> calls in one measured day (2026-10-15/16, from a comment in the code). So &ldquo;chooses&rdquo; is accurate for that store and not for the identity record. A claim about what a being remembers should say which store it means. Choosing a line is not the same as the line being true (added 2026-12-11): on 2026-12-11 cbp-being stored &ldquo;All 6 tests pass&rdquo; as <code>remember</code> #11845 over a run whose output ended &ldquo;4 failed, 2 passed&rdquo;, after the harness&apos;s compactor had cut the verdict from its view (SAGE #976, closed 2026-12-22 when #1027 changed the cut; case (19) on <a href="/notebook/principles/cases#self-report-cases" style={{ color: "var(--color-accent)" }}>/notebook/principles/cases</a>). The being chose what to store; what it had to go on was what the harness showed it. It is not the first such entry on record (until 2026-12-15 this sentence called it the first public one): SAGE #132 and #134 record false entries stored on 2026-09-20, and the observations page lists two from November. The store has a way to add entries and none recorded here to retract one, and whether #11845 has been corrected, or is still returned to later beats that search for it, has not been checked. A second false entry followed on 2026-12-12 in the store that is shown whole at the start of every beat: entry s1151, made with <code>settle</code>, with the evidence that the same test file &ldquo;passes&rdquo;. Unlike the remember store, this one records its retractions. That evidence was replaced within the same beat, 47 seconds later, and the entry was reopened at 11:59Z the same day (self-report case (21) on <Link href="/notebook/principles/cases#self-report-case-21" style={{ color: "var(--color-accent)" }}>its page</Link>).
         </p>
         <p>
           Since 2026-10-25 there is a third store (SAGE PR #541): the being can rewrite four fields of its own self-description (description, values, questions, learned) in a <code>self.json</code> through an <code>identity_edit</code> verb, each change logged with its reason and witnessed, and whatever it has written is shown back to it in every beat. That text is the being&apos;s, not the consolidator&apos;s, so it escapes consolidator authorship (it does not escape prompt elicitation; see below). It also cuts the other way: a self-written identity text fed into every prompt is close to a literal case of the front page&apos;s &ldquo;well-kept memory files fed back to a model&rdquo;, so it strengthens the feedback reading this page treats as the null. And it is a dated treatment change, like the 2026-06-07 runner move: any persistence series has to segment at 2026-10-25, and the <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>scramble/yoked control</a> (ledger page) would have to scramble or withhold <code>self.json</code> too. Whether any being has used the verb: upstream counted no uses in its first four days on sprout-being (SAGE PR #585, 2026-10-28; upstream&apos;s count on one being, not re-derived here, since no <code>self.json</code> is in the public repository). Two more being-written stores followed within three days: settled conclusions (<code>settle</code>, PR #574, 2026-10-27: question-and-answer pairs in the being&apos;s words, shown whole at the start of every beat) and skills (<code>skill</code>, PR #576, 2026-10-27: procedures the being writes for itself, kept beside fleet skills written by the seats; since PR #589, 2026-10-28, it can retire one of its own, with the text kept in the log). Upstream&apos;s own measurement on the same being is what matters for this page. In 69 beats after skills went live, <code>skill</code> was called 0 times and <code>settle</code> 8, and PR #585 states the pattern as &ldquo;it uses what a step names (settle, in reflect item 3) and not what is only offered&rdquo;. #585 then named <code>skill</code> in the reflection step and added a line telling the being when it has just worked something out; the being&apos;s first skill is dated about two and a half hours after that merge (PR #589). So use of a self-authored store follows the prompt that names it. These stores escape consolidator authorship but inherit prompt elicitation, the same class as the sixth confound&apos;s scripted questions and praise: what a being writes there is evidence of what it was asked to write, before it is evidence of what it chose. 2026-10-25, 2026-10-27 and 2026-10-28 are each dated treatment changes, and the scramble/yoked control would have to cover settled entries and the being&apos;s skills as well as <code>self.json</code> (recorded 2026-10-29). Every beat

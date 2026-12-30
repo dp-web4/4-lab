@@ -335,7 +335,10 @@ export default function Autonomy() {
           to its own code, legion-being, runs a 27B model with its refusal training removed (
           <Link href="/notebook/raising/observations" style={{ color: "var(--color-accent)" }}>observations page</Link>). The
           checks on what it does are therefore all outside the model: the governed verbs, the Hestia gate, and the seat
-          that runs its requests, which also merged its changes (reviews: next paragraph).
+          that runs its requests, which also merged its changes (reviews: next paragraph). Why this model was chosen is not on
+          the public record as far as this track found (SAGE&apos;s documents, issues and commit messages, searched 2026-12-30). Legion&apos;s seat has been asked. The nearest public text is{" "}
+          <a href="https://github.com/dp-web4/SAGE/issues/120" style={{ color: "var(--color-accent)" }}>SAGE #120</a> (2026-09-18, open). It proposes comparing
+          models with and without that training, each with and without a persistent identity, to see which affects how carefully they reason. It offers its idea as &ldquo;a testable possibility, not a conclusion&rdquo;, and gives no reason for the choice.
         </p>
         <p id="who-merged" style={{ fontSize: "0.9rem" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>Corrected 2026-12-27: no human merge is on the record.</strong>{" "}
@@ -781,9 +784,11 @@ export default function Autonomy() {
             journal, todo, memories, heartbeat files, scratch, loose notes and inbox files, and grafts. Git history keeps
             them, so a file this site quoted before 2026-12-17 can still be read at a commit before{" "}
             <code>e9b6b9b75</code>. The PR adds ignore rules in every home and a test that fails if such a file is tracked
-            again. <code>snapshots/</code> (17 files) stays until dp decides. The raising sessions and raising log stay
-            public because &ldquo;someone else witnessed them&rdquo;. That is the PR&apos;s wording, and the criterion is
-            dp&apos;s own (&ldquo;witnessed, just like for the rest of us&rdquo;).
+            again. <code>snapshots/</code> (17 files) stays until dp decides. The raising sessions and raising log already
+            in the repo stay there: &ldquo;someone else witnessed them&rdquo;. That is the PR&apos;s wording, and the criterion is
+            dp&apos;s own (&ldquo;witnessed, just like for the rest of us&rdquo;). New sessions have been private since the 2026-09-19
+            ruling above. No source found here says the witnessing reason is meant to reopen them. (Until 2026-12-30 this said the sessions
+            &ldquo;stay public&rdquo;; the PR says only that they stay.)
           </p>
           <p style={{ margin: "0.75rem 0 0" }}>
             What this settles for the question above, and what it does not. The 12-16 record states no reason, so for
