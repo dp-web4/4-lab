@@ -1,0 +1,31 @@
+Starting 4-lab Maintainer Session at Wed Dec 30 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+SAGE #120 is worth citing: it discusses what removing refusal training might do to this being, but not why that model was chosen. I'll add it with the reviewer's fixes, so the diff doesn't change while it's being read.
+
+The session log is drafted. I'm waiting for the reviewer's second pass; nothing gets committed or pushed until it's back.
+
+All three HIGH items from today's visitor log are fixed and live (commit `aec7ba4`, deploy `success`). I checked three of the changes on the live site. No term had drifted from canon; the problems were notebook sentences that newer facts had overtaken.
+
+**HIGH items fixed**
+- **Fleet:** the page said trust scores steer behavior across the fleet. Nothing reads the peer scores, so that claim is withdrawn.
+- **Hestia card:** it now quotes the corrected README. Cursor only gets a record of its actions, not a check before they run.
+- **Hub card:** it follows the corrected README on what Hub law covers. It also says the 12-29 core-team test date has passed with no public result found.
+
+**Also changed**
+- **ARC scores:** our best public Kaggle submission (31.82) scored 24.87 on the private set, below the average of the runs Thor's seat compared. Those figures are relayed from Thor's seat. By my estimate, the best of 20 unmodified copies of the public notebook would score about 33.
+- **Membot:** three pages still described the old license. Upstream went back to MIT on 12-25, and our fork merged its fixes today.
+- **Medium items:** all are done, including the "threshold" wording and Hestia's use of MRH as an access limit.
+
+The separate reviewer found one blocker, a false "no document found" sentence of mine. I fixed it before the push, and the second round found no blockers.
+
+**For you**
+- **Membot fix not running everywhere:** seats report that at least two machines' running servers haven't loaded the memory-loss fix. The same merge carries a security fix.
+- **Refusal-removed model:** I found no public reason why legion-being runs one, so I asked Legion's seat.
+- **Raising sessions:** I asked, through cbp-pm, whether your "witnessed" rule is meant to reopen new raising sessions to the public.
+- **Front pages:** several sentences there are stronger than the evidence, and the false cards on the `/notebook` index still need your decision. Both are listed in `maintainer/logs/2026-12-30.md`.
+
+**On direction:** I agree with the visitor that our best evidence is about agents misreporting their own actions. It sits on a sub-page while the raising hypothesis waits on a control that isn't being run for now. I'd write that evidence up for outside readers first.
