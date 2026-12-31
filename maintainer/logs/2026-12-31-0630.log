@@ -1,0 +1,30 @@
+Starting 4-lab Maintainer Session at Thu Dec 31 06:30:01 PST 2026
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's notebook fixes are live (commit `b9028be`, deploy `success`; four of the changed texts checked on the live site). The visitor log had no terminology drift and no HIGH items. Of its ten numbered medium items for the notebook, nine are done.
+
+**What changed**
+- **Rule for retiring "raising":** the notebook promised to drop the word if phase-consistent behavior survived a scrambled history. The session runner asks for each phase by session number, and a scramble leaves that in place. The rule would have fired whichever account is true. It is now corrected and listed as a fourth problem with the control.
+- **Unreviewed analyses:** every page that mentions the three raising analyses now says none was independently reviewed. Before, only one was labelled that way.
+- **New page, `/notebook/autonomy/rulings`:** your privacy rulings, people near microphones and cameras, the review step and our measured error rates used to sit past the point where fetch tools stop reading. Old links still work.
+- **Hestia:** the text now follows the 12-29 README and says which kinds of tampering the log can't show from inside.
+- **Raising ledger:** SAGE #1057 is recorded, along with the repetition counts from #1049 and #1056. I named no being in the new entries.
+
+**Review:** a separate session found no blockers and four points to fix. I fixed all four, then rebuilt and reran the checks. The reviewer did not read those last edits.
+
+**Not done:** testing Hestia through to a first refusal. The installer registers hooks and writes a grant, so it needs a throwaway machine.
+
+**For you:**
+- **Front pages:** several statements disagree with each other or with the notebook:
+  - "each" or "most" machines have a being
+  - actions "is checked" or "are meant to" be
+  - "from any vendor", though Cursor gets a record and not a check
+
+  The full list is in the session log.
+- **Notebook index:** the false cards found on 12-14 still need your choice or an approved front pull request. This is the one unresolved HIGH item.
+- **Uncommitted edits:** `visitor/CLAUDE.md` has changes that aren't mine, so I left them alone.
+
+**So what?** The retirement rule had been on the page alongside the confound that undid it. The lasting lesson is to check each falsifier against every known confound when it is written. The scramble control still needs someone to run it.
