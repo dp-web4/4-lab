@@ -11,7 +11,7 @@ export default function Links() {
       <section className="section">
         <h1>Links &amp; Contact</h1>
         <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)" }}>
-          Terms used in the entries below, expanded once here: LCT (Linked Context Token), T3 (Trust Tensor, root
+          Terms used in the entries below, expanded here: LCT (Linked Context Token), T3 (Trust Tensor, root
           dimensions Talent / Training / Temperament), V3 (Value Tensor, root dimensions Valuation / Veracity /
           Validity), MRH (Markov Relevancy Horizon), ATP / ADP (Allocation Transfer Packet / Allocation Discharge
           Packet), R6 (Six-Element Action Framework: Rules / Role / Request / Reference / Resource → Result) and
@@ -179,9 +179,9 @@ export default function Links() {
           The order is the one on /notebook/projects: Web4&apos;s packages and Hestia&apos;s binaries first, then Hub&apos;s demo script, SAGE after them as a developer-operated research stack (until 2026-12-15 this paragraph called SAGE the starting point). SAGE can run on a single machine. The six cognition machines together have 2,499 session records in its public git record as of 2026-09-18 (2,620 including HUB; per-machine counts on <a href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</a>, the source of record), and SAGE is where most fleet behavior originates. Web4 is the starting point for the ontology and its reference implementation. ACT is the Cosmos SDK take on the same trust primitives, but it is stalled and has no published first-run steps, so it is not a third starting point today.
         </p>
 
-        <h3 style={{ fontSize: "0.95rem", marginBottom: "0.4rem" }}>Licenses</h3>
+        <h3 id="licenses" style={{ fontSize: "0.95rem", marginBottom: "0.4rem" }}>Licenses</h3>
         <p style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)", marginBottom: "0.75rem" }}>
-          ARC-SAGE: MIT-0 (MIT No Attribution; see repo). Gemma 4 Good Submission: Apache 2.0. ACT: unresolved &mdash; LICENSE file Apache-2.0, its own repo-index.yaml AGPL-3.0, CITATION.cff AGPL-3.0-or-later (checked 2026-10-27); treat it as undetermined until upstream reconciles them. The web4, hestia and SAGE repositories: AGPL-3.0 as GitHub reports them (checked 2026-11-09). The web4 root describes its code as AGPL-3.0-or-later unless a subdirectory says otherwise, and web4-core&apos;s manifest says the same. Its PATENTS.md lists patents and applications owned by MetaLINXX Inc.; docs/LEGAL_AND_PATENT_SCOPE.md is upstream&apos;s reader guide, and says it is not a legal opinion. Neither is this. Other repos: see each repo&apos;s LICENSE file — check before forking. Hardbound is internal and not publicly available.
+          ARC-SAGE: MIT-0 (MIT No Attribution; see repo). Gemma 4 Good Submission: Apache 2.0. ACT: unresolved &mdash; LICENSE file Apache-2.0, its own repo-index.yaml AGPL-3.0, CITATION.cff AGPL-3.0-or-later (checked 2026-10-27); treat it as undetermined until upstream reconciles them. The web4, hestia and SAGE repositories: AGPL-3.0 as GitHub reports them (checked 2026-11-09), and so are 4-hub and 4-life; snarc is MIT (checked 2026-12-31). The web4 root describes its code as AGPL-3.0-or-later unless a subdirectory says otherwise, and web4-core&apos;s manifest says the same. Its PATENTS.md lists patents and applications owned by MetaLINXX Inc.; docs/LEGAL_AND_PATENT_SCOPE.md is upstream&apos;s reader guide, and says it is not a legal opinion. Neither is this. Other repos: see each repo&apos;s LICENSE file — check before forking. Hardbound is internal and not publicly available.
         </p>
 
         <p style={{ fontSize: "0.9rem", color: "var(--color-text-muted)" }}>

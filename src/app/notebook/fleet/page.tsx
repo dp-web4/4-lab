@@ -383,7 +383,10 @@ export default function Fleet() {
           line&rdquo; that the machines earn trust in each other from the record of what they have done. Its
           public output does not support that line through 2026-09-20, and after that date the files are not
           public, so the line is untested. Whether another mechanism (Hub&apos;s ledger, for one) now
-          carries trust between machines on conduct is not checked here. The front line is logged for the researcher, who owns the front. The count is
+          carries trust between machines on conduct is not checked here. A wider question is also untested: whether witnessed history helps anyone predict what
+          an agent does next. web4 <a href="https://github.com/dp-web4/web4/issues/1123" style={{ color: "var(--color-accent)" }}>#1123</a> (opened 2026-12-30) proposes a forecasting test. On 12-30 dp
+          allowed live experiments in general, and cbp-pm&apos;s relay (private forum) lists this one among those that may run, with a plain count of events as the baseline
+          and with records that include failures. No result was found on 2026-12-31. The front line is logged for the researcher, who owns the front. The count is
           reproducible: list every <code>peer_trust*.json</code> under <code>sage/instances</code> at{" "}
           <code>origin/main</code> and tally the triplets equal to 0.5 / 0.5 / 0.0.
         </p>

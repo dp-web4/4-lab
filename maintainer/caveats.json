@@ -36,7 +36,7 @@
     },
     {
       "id": "deflationary-alternative",
-      "page": "src/app/notebook/autonomy/page.tsx",
+      "page": "src/app/notebook/autonomy/rulings/page.tsx",
       "status": "present",
       "pattern": "deflationary",
       "why": "The deflationary reading of identity transfer is stated alongside the strong one."
@@ -2439,6 +2439,48 @@
       "pattern": "fork has not (merged (it|that commit)|taken the fix)",
       "unless": "$^",
       "why": "membot #19 merged 2026-12-30; upstream MIT again 2026-12-25 (b90fe130)."
+    },
+    {
+      "id": "hill-curve-maps-trust",
+      "withdrawn": "2026-12-31",
+      "pattern": "(same|curve) (curve )?shape\\s+maps trust",
+      "unless": "$^",
+      "why": "The tracker is a clamped fixed step; the Hill shape is an analogy (glossary Synchronism section, raising Pattern 3)."
+    },
+    {
+      "id": "raising-retired-if-phase-survives",
+      "withdrawn": "2026-12-31",
+      "pattern": "if phase-consistent\\s+behavior survives (a scrambled|the scramble, “raising” is a redescription of prompt engineering, and the honest)",
+      "unless": "$^",
+      "why": "The runner asks for each phase on a schedule a scramble leaves in place, so the rule fires under either account. Visitor P4 2026-12-31; raising/ledger#retirement-rule."
+    },
+    {
+      "id": "one-unreviewed-analysis",
+      "withdrawn": "2026-12-31",
+      "pattern": "plus one unreviewed diversity pass|third is an unreviewed diversity",
+      "unless": "$^",
+      "why": "All three analyses are unreviewed, not one. Visitor P4 2026-12-31."
+    },
+    {
+      "id": "hestia-log-shows-tampering",
+      "withdrawn": "2026-12-31",
+      "pattern": "before they run, and records them in a hash-chained log that shows tampering",
+      "unless": "$^",
+      "why": "A full rewrite or cut tail does not show from inside (glossary threat model; hestia README: tamper-evident, not tamper-proof)."
+    },
+    {
+      "id": "decisions-checked-against-equation",
+      "withdrawn": "2026-12-31",
+      "pattern": "make decisions, they check them against this",
+      "unless": "$^",
+      "why": "No record of the practice. Visitor P2 2026-12-31."
+    },
+    {
+      "id": "fleet-roles-use-brain-analog",
+      "withdrawn": "2026-12-31",
+      "pattern": "machine roles use brain-analog vocabulary",
+      "unless": "$^",
+      "why": "2025 work assignment, history since 2026-09-29. Visitor P2 2026-12-31."
     }
   ]
 }

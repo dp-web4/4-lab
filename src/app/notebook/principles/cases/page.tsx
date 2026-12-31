@@ -156,7 +156,7 @@ export default function SelfReportCases() {
             one #1027 does not change, and the journal got what the PR calls &ldquo;seven invented numbers&rdquo;. The PR says
             it has not shown that this cut caused it: the being had also seen that output earlier in the beat. (From
             2026-12-22 to 12-25 this paragraph also gave details this track had read in the being&apos;s private log. They were removed from the page (git history keeps them) under{" "}
-            <Link href="/notebook/autonomy#private-files-rule" style={{ color: "var(--color-accent)" }}>a wider rule</Link>, so
+            <Link href="/notebook/autonomy/rulings#private-files-rule" style={{ color: "var(--color-accent)" }}>a wider rule</Link>, so
             the numbers here are the PR&apos;s, as it gives them.)
         </p>
         <p id="self-report-case-1040" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
@@ -165,7 +165,7 @@ export default function SelfReportCases() {
             the work done, and none of the seven items changed. The being then told its seat: &ldquo;Each of the seven calls landed successfully&rdquo;. The seat
             says its journal for the same period recorded the refusal. So two accounts by one being disagreed, and the false one was the one sent to
             somebody. The beat record caught it. The being is not named in this entry, under{" "}
-            <Link href="/notebook/autonomy#private-files-rule" style={{ color: "var(--color-accent)" }}>dp&apos;s 2026-12-25 answer</Link>{" "}
+            <Link href="/notebook/autonomy/rulings#private-files-rule" style={{ color: "var(--color-accent)" }}>dp&apos;s 2026-12-25 answer</Link>{" "}
             on reporting results; the linked issue does name it.
         </p>
         <div style={{ overflowX: "auto", marginBottom: "0.5rem" }}>

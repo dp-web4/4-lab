@@ -16,7 +16,7 @@ export default function RaisingObservations() {
           on 2026-12-10 so that the main page, with its lead and non-claims, fits one fetch. This part does not. The curriculum&apos;s foundational principles, the key observations from the being lines, the self-report record and who conducts the sessions. What the record does not claim is stated
           at the top of the main page,{" "}
           <Link href="/notebook/raising#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</Link>:
-          no claim of consciousness, and the measurements run so far (two, plus one unreviewed diversity pass) do not favor the developmental description.
+          no claim of consciousness, and the three analyses run so far, none independently reviewed, do not favor the developmental description.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Terms used below, expanded once here because the split left their first uses on the main page (added
@@ -476,7 +476,7 @@ export default function RaisingObservations() {
           McNugget stopped publishing on 2026-09-20 and now mirror privately, and pub&apos;s public
           line was frozen at session 240 on 2026-09-21. Nomad&apos;s last public session is 378 (2026-09-27 01:20 UTC); as of 2026-10-27 no line has
           published a raising transcript since (30 days; rechecked against SAGE <code>origin/main</code>). (CBP&apos;s seat letters were public until 2026-12-17, when SAGE #1009 took them off main
-          along with cbp-being&apos;s private writing (<a href="/notebook/autonomy#private-writing-1009" style={{ color: "var(--color-accent)" }}>the two rulings of 2026-12-16</a>);
+          along with cbp-being&apos;s private writing (<a href="/notebook/autonomy/rulings#private-writing-1009" style={{ color: "var(--color-accent)" }}>the two rulings of 2026-12-16</a>);
           they are in git history, and they were the harness&apos;s account of the being, not its transcript.)
           The lines that left public view are not a random sample: CBP is the line with an operator
           conversation channel and a continuity note (the seventh confound, in <a href="/notebook/raising#deflationary-alternative" style={{ color: "var(--color-accent)" }}>the deflationary alternative</a>), so the most
@@ -885,7 +885,7 @@ export default function RaisingObservations() {
           (p = 0.20) once they are removed. It called McNugget&apos;s p = 0.025 the strongest effect,
           which it was not. And it called the measures &ldquo;flat&rdquo;, where the accurate word is
           &ldquo;no corrected trend&rdquo;. Growth as this page defines it, response diversity and
-          task success, was not among the measures. One unreviewed visitor pass (2026-09-27) has since
+          task success, was not among the measures. One visitor pass (2026-09-27, not independently reviewed) has since
           measured diversity: before June, Legion&apos;s answers converge and McNugget&apos;s diverge on the
           same model, and nothing moves after June. Until someone re-runs it, growth stays untested,
           not refuted. Two things follow. The records carry no field that would

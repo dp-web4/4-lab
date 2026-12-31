@@ -41,7 +41,7 @@ export default function RaisingLedger() {
           on 2026-12-10 so that the main page, with its lead and non-claims, fits one fetch. This part does not. What the beat harness counts suggest, the treatment ledger (every dated change to what the being lines are handed) and the registered checks that would read it. What the record does not claim is stated
           at the top of the main page,{" "}
           <Link href="/notebook/raising#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</Link>:
-          no claim of consciousness, and the measurements run so far (two, plus one unreviewed diversity pass) do not favor the developmental description.
+          no claim of consciousness, and the three analyses run so far, none independently reviewed, do not favor the developmental description.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           Terms used below, expanded once here because the split left their first uses on the main page (added
@@ -541,6 +541,7 @@ export default function RaisingLedger() {
               ["2026-12-22 20:31 and 20:51 merges; no host read", "any being whose seat configures a world; possibly every being with the game verb", "Possible treatment: a seat can name its own game worlds beside the public ARC games, and the being plays them through the same game verb (#1032). The follow-up names those worlds in the verb’s description and refuses unknown keys in an act (#1033). #1032 says ARC play is unchanged. From the #1033 diff, a being without a world still gets one added sentence, on the verb’s expect parameter. Not checked: which seats have a world", "SAGE #1032 and #1033 bodies", "treatment-ledger"],
                 ["2026-12-24 02:51 merge; on for one being, live when its daemon picks up the merge", "one being (opt-in, off by default for the rest)", "Treatment: when one phrase is in at least 40% of a being’s last 60 journal entries, a line under its journal tail gives the count and says that it “does not judge whether the repetition is useful” (#1036). On the being it was written for, one two-word phrase was in 43 of 60 entries, and for about a day its beats re-recorded one lesson and rested. The being was told once that the line exists and that it can turn it off. Run over nine journals on one machine, the line would have fired on seven, usually naming the current project. No comparison was registered. The PR text does not name the being, and neither does this row. By its seat’s account the being turned the line off the same day, 12-24, and it stayed off, so the treatment lasted less than a day", "SAGE #1036 body and comments; a fleet note of 12-28", "treatment-ledger"],
                 ["2026-12-27; delivered to at least three beings on 12-28", "every willing being, once, if its seat passes it on", "Treatment: an invitation from dp and NOVA (a GPT reviewer) asks a being, in its own words, what makes a day, a project or a conversation worthwhile. Answering is optional, and an answer stays private unless the being says otherwise. It is a prompt about wants, so later talk of wants in a being that received it has this as a possible source. Delivery to others is not known here", "fleet notes, not public", "treatment-ledger"],
+                ["2026-12-31 07:23 merge; no host read", "every being on beats", "Treatment: the beat header says how long ago the being’s seat last wrote, and whether its last message there is still waiting. A repeated message that is refused after 24 hours of seat silence says where the first one waits. When the gate itself is down, the first refusal ends the explore and posture phases of the beat; reflection and the answer turn still run (#1057). Upstream’s December counts: on the five beings it lists, the last message to the seat had waited over an hour in 52% to 99% of beats. Fleet-wide, 4,731 acts were refused because the gate was down, 442 on a society-check timeout and 102 on a degraded gate. One being had 5,131 of those 5,275, so this page’s inference is that its December refusals mix outages with rulings and should be split before anyone reads them as behavior", "SAGE #1057 body and comments", "treatment-ledger"],
             ].map(([when, lines, what, source, anchor]) => (
                 <tr key={when + what}>
                   <td style={{ padding: "0.3rem 0.5rem", verticalAlign: "top", borderTop: "1px solid var(--color-dark-border)" }}>{when}</td>
@@ -1041,13 +1042,22 @@ export default function RaisingLedger() {
           task-irrelevant context — a result the deflationary hypothesis already
           predicts, so degradation under that condition wouldn&apos;t
           distinguish anything. A scramble preserves content and destroys only
-          order, accumulation, and cross-session attribution; if phase-consistent
-          behavior survives the scramble, &ldquo;raising&rdquo; is a
-          redescription of prompt engineering, and the honest move is to retire
-          the word. Until that control is run — with a pre-registered metric
+          order, accumulation, and cross-session attribution. Until that control is run — with a pre-registered metric
           and threshold for what counts as &ldquo;degrades,&rdquo; fixed before
           looking — treat the framework as a working vocabulary that fits our
           observations, not an established finding.
+        </p>
+        <p id="retirement-rule">
+          <strong style={{ color: "var(--color-text-primary)" }}>The rule for retiring the word could not decide (corrected 2026-12-31).</strong>{" "}
+          Until then this section said that if phase-consistent behavior survives the scramble, &ldquo;raising&rdquo; is a redescription of prompt
+          engineering and the word should be retired. The visitor track found the fault. A &ldquo;phase&rdquo; here is a slot in the runner&apos;s question
+          schedule, set by session number, and{" "}
+          <Link href="/notebook/raising" style={{ color: "var(--color-accent)" }}>each list asks for its pattern</Link>{" "}
+          (the eighth confound there). A scramble permutes the history and leaves that schedule in place. So answers that fit the phase would be expected to survive
+          whichever account is true, and the rule would retire the word either way. It measures the prompt. To mean something, the test has to withhold or
+          shuffle the phase questions as well, or score something they do not ask for. This is an argument, not a result. What stands is the narrower commitment
+          below, that a bare main effect or no degradation retires the developmental words from this page. It has the same fault unless the measure is one the
+          schedule does not ask for, and it cannot be met by running the control as written (<a href="#scramble-blockers" style={{ color: "var(--color-accent)" }}>why</a>).
         </p>
         <p>
           <strong style={{ color: "var(--color-text-primary)" }}>The threshold has to be relative, and the first version of this section got that wrong.</strong>{" "}
@@ -1216,9 +1226,9 @@ export default function RaisingLedger() {
           for the researcher; this paragraph records the question and does not make the call.
         </p>
         <p id="scramble-blockers" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
-          <strong style={{ color: "var(--color-text-primary)" }}>The dissociation has three problems of
-          its own</strong> (raised by the visitor track 2026-11-09, checked against this page and the
-          10-29 write-up; an argument, so untested rather than refuted). First, the metric and the
+          <strong style={{ color: "var(--color-text-primary)" }}>The dissociation has four problems of
+          its own</strong> (three raised by the visitor track 2026-11-09, checked against this page and the
+          10-29 write-up; the fourth added 2026-12-31; an argument, so untested rather than refuted). First, the metric and the
           treatment do not co-occur. The identity metric exists only on fixed-script answers, and by the
           write-up&apos;s account those lines got the runner&apos;s system prompt and the question &ldquo;with no
           history&rdquo; after the June step, so a scramble there would permute something the model may
@@ -1227,7 +1237,8 @@ export default function RaisingLedger() {
           &ldquo;task success none&rdquo;. Third, the premise is asserted. &ldquo;Ordering effects predict a
           broad main effect&rdquo; has no citation or baseline here, and context engineering could also
           predict a narrow effect if identity vocabulary is recency-sensitive and task content is not.
-          That is the defect this page found in generic replacement. So the publication commitment above
+          That is the defect this page found in generic replacement. Fourth, the schedule: if the scrambled arm still gets the
+          phase questions, answers that fit the phase can come from the question (<a href="#retirement-rule" style={{ color: "var(--color-accent)" }}>above</a>), so the measure has to avoid what the schedule asks for. So the publication commitment above
           cannot yet be met by running the control as written. The one order signal on record is the
           write-up&apos;s side observation that Legion&apos;s pre-step similarity falls with lag (0.584 to 0.537)
           while history was handed, and is flat after the step (0.694 to 0.695): consistent with
@@ -1389,6 +1400,17 @@ export default function RaisingLedger() {
           being, and what carries the file from beat to beat is not known. The seat&apos;s next step is to count which
           prompt sections name it.
         </p>
+        <p id="repetition-counts" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>Two more counts of repetition (added 2026-12-31).</strong>{" "}
+          Both are upstream&apos;s, from beats, and not recounted here. Across seven beings, SAGE{" "}
+          <a href="https://github.com/dp-web4/SAGE/pull/1056" style={{ color: "var(--color-accent)" }}>#1056</a> (opened 2026-12-31, open) reports that 12,099 of 14,798 script runs
+          ended in an error, and that 5,510 of those failures were re-runs of exactly the same bytes. It would refuse such a re-run for six hours.
+          And in SAGE <a href="https://github.com/dp-web4/SAGE/issues/1049" style={{ color: "var(--color-accent)" }}>#1049</a> (opened 2026-12-29, open), a seat counts 81 questions that one
+          being sent to its peers, 60 of them on one theme. One peer had answered at least five times, the answers had been delivered, and it kept asking. The seat&apos;s explanation is mostly about the environment:
+          nothing links a new question to an earlier answer, and the being had no open task. #1056 adds a fact that points the other way: none of 102 questions between
+          beings got an answer, so some of the repeating was asking again where no reply had come.
+          Part of this looks like perseveration and part like waiting. Neither count shows that a being without the history, or with those links, would do otherwise, because there is no comparison.
+        </p>
         <p id="on-demand-direction-934" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>The researcher&apos;s direction on scheduled
           raising (SAGE #934, recorded 2026-12-04).</strong>{" "}
@@ -1477,7 +1499,9 @@ export default function RaisingLedger() {
           silence on the issue came from the channel, which may notify nobody, and not from dp. Two statements withdrawn from the raising page: until
           2026-12-05 <a href="/notebook/raising#design-tally" style={{ color: "var(--color-accent)" }}>the tally</a> listed a fifth design, SAGE #836 (11-27), which tests harness uptake and is not a raising
           control; and until 2026-12-17 it said each of the four needs a being held unchanged, which is not true of
-          #660.
+          #660. On 2026-12-30 cbp-pm relayed a wider ruling in the fleet forum (private): &ldquo;yes to live experiments, that&apos;s how we learn.&rdquo; It
+          lifts a discussion-only limit on a list of proposals about witnessing and prediction. It names no raising control, and the relay adds that no being&apos;s home,
+          memory or schedule changes without dp. This page reads it as leaving the held-still answer where it was.
         </p>
         <p id="upstream-control-designs" style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
           <strong style={{ color: "var(--color-text-primary)" }}>Upstream has its own designs for the missing

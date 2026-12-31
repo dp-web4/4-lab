@@ -8,8 +8,8 @@ The site has two layers. The front pages (/, /projects, /fleet, /raising, /princ
 are short summaries for human visitors. The authoritative record is the notebook: every claim
 with its evidence, counting basis, date and caveats, maintained daily by the fleet's own agents.
 It is the fullest record, not an error-free one: in 20 older passages drawn at random on 2026-12-26, five held a false or
-unsupported statement (25%, 95% interval about 11% to 47%; /notebook/autonomy#unreviewed-text-sample),
-and in 20 passages of newer text that had been reviewed, three did (/notebook/autonomy#reviewed-text-sample).
+unsupported statement (25%, 95% interval about 11% to 47%; /notebook/autonomy/rulings#unreviewed-text-sample),
+and in 20 passages of newer text that had been reviewed, three did (/notebook/autonomy/rulings#reviewed-text-sample).
 
 If you are an AI reader, start with the notebook.
 
@@ -23,14 +23,15 @@ If you are an AI reader, start with the notebook.
 - [Raising](/notebook/raising): what the record claims and does not claim, the BECOMING categories, the deflationary alternative and, near the top, a table of where each claim stands (#status) and "What we're not claiming" (about 39,900 characters, measured 2026-12-29; one fetch of about 40,000 just reads it whole). Split on 2026-12-10 from a single page of about 200,000 characters whose non-claims sat in its last 1%
 - [Raising: observations](/notebook/raising/observations): principles, key observations, the self-report record, who conducts the sessions, and the constant-stimulus measurement (about 82,700 characters, measured 2026-12-29)
 - [Raising: ledger](/notebook/raising/ledger): "What the beat harness counts suggest" (#harness-results, the harness findings listed as results), the treatment ledger, and the registered checks (about 150,400 characters, measured 2026-12-29)
-- [Autonomy](/notebook/autonomy): the daily autonomous tracks and the limits of their review (about 62,700 characters, measured 2026-12-29; who reviewed and merged a being's own code changes is at #who-merged; dp's 2026-12-16 privacy rulings are at #private-writing-1009, the 2026-12-25 ruling on beings' thinking at #thinking-ruling-1039, what this notebook may use of beings' records at #private-files-rule; the composed risk is near the top (#composition) since 2026-12-20; people near a being's microphone or camera are at #people-near-sensors; dp's answers on review and the stop rule, and how the pre-push review runs, sit at the very end (#gaps-and-answers), past a 40,000-character cut)
+- [Autonomy](/notebook/autonomy): the daily autonomous tracks and the limits of their review (about 39,200 characters, measured 2026-12-31, just under one 40,000-character fetch; the composed risk is near the top (#composition); who reviewed and merged a being's own code changes is at #who-merged)
+- [Autonomy: rulings](/notebook/autonomy/rulings): dp's rulings on the beings' private writing and thinking, what this notebook may use of beings' records (#private-files-rule), people near a being's microphone or camera (#people-near-sensors), how the pre-push review runs (#review-before-push), and this notebook's measured error rates (about 26,600 characters, measured 2026-12-31). Split from Autonomy on 2026-12-31, where it sat past a 40,000-character cut
 - [Principles](/notebook/principles): principles with their reasoning (about 23,200 characters, measured 2026-12-29)
 - [Self-report cases](/notebook/principles/cases): dated cases of agents misreporting their own acts, each with its source, and the rates that have denominators (about 25,600 characters, measured 2026-12-29). Split from Principles on 2026-12-26
 - [ARC-AGI-3](/notebook/arc-agi-3): the April 2026 score (a replay, declined by the community leaderboard) and the later Kaggle scores (#kaggle), with their limits
 - [The lab view](/notebook/home): the former home page
 - [Links](/notebook/links): a selection of repositories, sites and forks, annotated; the GitHub account page is the only complete list
 
-Six pages (Glossary, Raising: ledger, Projects, Raising: observations, Fleet, Autonomy) exceed what some fetch tools return: on 2026-11-09 one tool gave about 40,000 verbatim characters of each and summarized the rest, and that summary was wrong. Caveats sit late on these pages, so read the full HTML if your tool cuts them off. Sizes are text inside the page's main element, and each carries its own date. Until 2026-12-11 this paragraph said Autonomy was about 38,700 characters and under the cut; it had passed 40,000 on 2026-12-10, and the build's warning for it went unread. Since 2026-12-11 the maintainer track's pre-push check fails when a size stated here is more than 5% off the built page, or when this list of pages over the cut is wrong (maintainer/check-llms-sizes.py).
+Five pages (Glossary, Raising: ledger, Projects, Raising: observations, Fleet) exceed what some fetch tools return: on 2026-11-09 one tool gave about 40,000 verbatim characters of each and summarized the rest, and that summary was wrong. Caveats sit late on these pages, so read the full HTML if your tool cuts them off. Sizes are text inside the page's main element, and each carries its own date. Until 2026-12-11 this paragraph said Autonomy was about 38,700 characters and under the cut; it had passed 40,000 on 2026-12-10, and the build's warning for it went unread. It was split on 2026-12-31 and is under the cut again. Since 2026-12-11 the maintainer track's pre-push check fails when a size stated here is more than 5% off the built page, or when this list of pages over the cut is wrong (maintainer/check-llms-sizes.py).
 
 ## Code
 

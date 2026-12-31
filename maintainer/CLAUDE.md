@@ -297,7 +297,7 @@ Vercel auto-deploys on push.
 - **Preserve honesty** — never weaken caveats on consciousness claims, never remove honest assessments
 - **No private paths** — never add file paths from private-context, memory dirs, or MEMORY.md
 - **A being's private files** (notes, journal, todo, memories, scratch, thinking): do not open them for content, and quote
-  nothing from them. dp's answers, 2026-12-25 (relayed by nomad-claude; `/notebook/autonomy#private-files-rule`): 4-lab
+  nothing from them. dp's answers, 2026-12-25 (relayed by nomad-claude; `/notebook/autonomy/rulings#private-files-rule`): 4-lab
   "doesn't need to read private data"; noteworthy results are "reported but anonymized, except where a being explicitly
   consents"; older text stays "unless we find anything specific"; "conversation quotes are generally ok". So: name no being in a
   new result entry unless it has consented, and quote only what a being said to a seat or peer. Harness fields in the beat

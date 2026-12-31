@@ -22,14 +22,8 @@ export default function Principles() {
           harness (SAGE, Situation-Aware Governance Engine, applied to the ARC-AGI-3 benchmark, Abstraction and Reasoning Corpus for Artificial General Intelligence, third generation) &mdash; is MIT-0 (MIT No Attribution) and carries a
           score that ARC Prize computed from replayed actions; see{" "}
           <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>ARC-AGI-3</Link>.
-          Until 2026-09-18 this sentence said the code was MIT-0 without qualification, which was
-          wrong in the direction that matters to anyone acting on it: the main repos
-          (SAGE, web4, hestia, 4-hub, 4-life) are AGPL-3.0 &mdash; copyleft, not
-          public-domain-equivalent &mdash; while snarc is MIT; membot is a fork of Andy Grossberg&apos;s project-you-apps/membot, with MIT in both LICENSE files on 2026-12-30, except the optional GPU engine in its bin/ directory, which is proprietary (upstream was under Business Source License 1.1 from 2026-11-17 to 2026-12-25; no legal reading is made here); and ACT&apos;s (Agentic Context Tool) own
-          LICENSE file reads Apache-2.0 against AGPL-3.0 in its own repo-index.yaml and AGPL-3.0-or-later in its CITATION.cff (checked 2026-10-27; unresolved upstream).
-          Check each repo&apos;s LICENSE file before forking; {" "}
-          <Link href="/notebook/links" style={{ color: "var(--color-accent)" }}>/notebook/links</Link>{" "}
-          carries the per-repo version.
+          (Until 2026-09-18 this page called all the code MIT-0, which was wrong.) Licenses differ by repo, and the main ones are AGPL-3.0, which is copyleft: read{" "}
+          <Link href="/notebook/links#licenses" style={{ color: "var(--color-accent)" }}>Links</Link>, then the repo&apos;s LICENSE file, before forking.
           The harness is the most inspectable thing the lab has; this page is among the least. It
           tests the harness and the model, though, not any principle on this page.
         </p>
