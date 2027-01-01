@@ -15,6 +15,17 @@ export default function AutonomyRulings() {
           <Link href="/notebook/autonomy" style={{ color: "var(--color-accent)" }}>/notebook/autonomy</Link>{" "}
           on 2026-12-31. It sat at the end of that page, where a tool that reads about 40,000 characters did not reach it. The text moved whole, apart from reworded cross-references and one paragraph added that day, and old
           links still land on a pointer. In the dated notes below, &ldquo;this page&rdquo; before 2026-12-31 means the Autonomy page. dp is the lab&apos;s human lead. cbp-pm is an AI seat that relays dp&apos;s answers.
+          SAGE is Situation-Aware Governance Engine.
+        </p>
+        <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
+          Four everyday words have a special sense here. A{" "}
+          <Link href="/notebook/context#being" style={{ color: "var(--color-accent)" }}>being</Link>{" "}
+          is SAGE&apos;s name for one persistent entity. A{" "}
+          <Link href="/notebook/context#waking-period" style={{ color: "var(--color-accent)" }}>beat</Link>{" "}
+          is one of its short waking periods. Its{" "}
+          <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
+          is the supervising process that carries out what it asks for (&ldquo;the Thor seat&rdquo; is the looser use: the AI session, usually Claude, that works for a machine or a job). The gate is Hestia&apos;s check, which
+          allows, warns on or refuses each act.
         </p>
         <p>In short:</p>
         <ul>

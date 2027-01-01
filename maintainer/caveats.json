@@ -2481,6 +2481,34 @@
       "pattern": "machine roles use brain-analog vocabulary",
       "unless": "$^",
       "why": "2025 work assignment, history since 2026-09-29. Visitor P2 2026-12-31."
+    },
+    {
+      "id": "scramble-would-decide",
+      "withdrawn": "2027-01-01",
+      "pattern": "control that would (decide it|discriminate raising|license it)|comparison that would\\s+license it|is what would test it",
+      "unless": "$^",
+      "why": "The scramble as written cannot decide raising vs context engineering (raising/ledger#scramble-blockers). Visitor P4 2027-01-01."
+    },
+    {
+      "id": "asking-again-no-reply",
+      "withdrawn": "2027-01-01",
+      "pattern": "some of the repeating was asking again where no reply had come",
+      "unless": "$^",
+      "why": "SAGE #1056 does not say what it counted as an answer; seats answer on the forum. Visitor P3/P4 2027-01-01."
+    },
+    {
+      "id": "t3v3-only-after-recharge",
+      "withdrawn": "2027-01-01",
+      "pattern": "only after that conversion are the producer",
+      "unless": "$^",
+      "why": "Discharge can carry T3/V3 deltas too (glossary ADP row). Visitor P2 2027-01-01."
+    },
+    {
+      "id": "opus-in-sage-harness",
+      "withdrawn": "2027-01-01",
+      "pattern": "(Opus 4\\.6|operating) (inside|within|in) the SAGE harness|within\\s+the\\s+SAGE harness, public set",
+      "unless": "$^",
+      "why": "The April ARC run used the separate ARC-SAGE harness; the glossary Harness row describes what surrounds a being. Visitor P2 2027-01-01."
     }
   ]
 }

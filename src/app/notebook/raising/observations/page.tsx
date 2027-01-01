@@ -77,7 +77,7 @@ export default function RaisingObservations() {
           responsive runners (Nomad after session 346; Thor, CBP, HUB and pub)
           run the loop the name describes has not been traced, so there it is
           untested, not refuted. &ldquo;We don&apos;t create new behaviors&rdquo;
-          is a hypothesis too. <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>The scramble control</a> (ledger page) is what would test it,
+          is a hypothesis too. <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>The scramble control</a> (ledger page) was specified to test it and cannot decide it as written,
           and the archived Sprout LoRA (low-rank adaptation: training a small set of added weights) line did update weights on the model&apos;s
           own outputs. One more place where the records and the paragraph part: since 2026-11-21 the posture (<Link href="/notebook/context#being-posture" style={{ color: "var(--color-accent)" }}>glossary</Link>)
           every being reads on every beat names one behavior and asks for it (&ldquo;When nothing seems to be

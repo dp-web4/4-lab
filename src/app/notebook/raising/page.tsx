@@ -2,7 +2,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Notebook: Raising — the claim and its limits", description: "What the raising record claims about SAGE beings, what it does not claim, the BECOMING categories, and the deflationary alternative with the controls that would decide it." };
+export const metadata: Metadata = { title: "Notebook: Raising — the claim and its limits", description: "What the raising record claims about SAGE beings, what it does not claim, the BECOMING categories, and the deflationary alternative, which no control has tested." };
 
 export default function Raising() {
   return (
@@ -63,7 +63,7 @@ export default function Raising() {
               {[
                 ["The beings are conscious", "Not claimed", "—", "#not-claiming"],
                 ["Developmental words describe the beings better than context engineering does", "Working hypothesis. For identity, not yet testable: the page does not say how an arm handed a line's history should differ from the line itself, so no result of the control could count against it there. For the rest, untested: the comparison has not been run, and the result that could count for the hypothesis (a dissociation) has four unsolved problems", "control specified 2026-07-24; identity gap found 2026-10-29", "/notebook/raising/ledger#identity-metric-attempt"],
-                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One diversity pass was mixed, and task success has not been measured. Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones; Legion's answer length probably moved up and back down without a trend, cause unknown (next to that record). For most of those sessions the committed runner sent the model nothing from earlier ones, so they do not test it", "2026-09-21 to 12-24", "/notebook/raising/observations#constant-stimulus-delivery"],
+                ["Beings grow over sessions", "Untested, not refuted. Growth here means response diversity and task success. One diversity pass was mixed, and task success has not been measured (nearest count: 18% of script runs on beats exited 0 in December, SAGE #1056; exit 0 is not success). Other measures (length, wording) showed no trend that survived correction, in a test that could see only large ones; Legion's answer length probably moved up and back down without a trend, cause unknown (next to that record). For most of those sessions the committed runner sent the model nothing from earlier ones, so they do not test it", "2026-09-21 to 12-24", "/notebook/raising/observations#constant-stimulus-delivery"],
                 ["A line has a recognizable identity", "One metric tells two same-model lines apart. It shows no accumulation (after June 2026 the committed runner sent those lines no history to accumulate), and there is no control", "2026-09-24", "/notebook/raising/ledger#identity-metric-attempt"],
                 ["Identity carries over to another model", "Seen once, not measured, and partly true by construction, because the same files were copied", "2026-02", "/notebook/raising/observations#port-identity"],
                 ["Beings act on a correction", "Counted upstream on four beings: 20 of 21, 17 of 18, 10 of 40 and 1 of 34, each by a different reader, with some first attempts redone. Upstream leans only on the gap between the two 4B beings and the larger two. The 20 of 21 is legion-being, whose model has had its refusal training removed; whether that matters is untested. The cause is not known", "2026-12-17", "/notebook/raising/ledger#correction-following-1010"],
@@ -99,11 +99,9 @@ export default function Raising() {
         <p>
           A second caveat
           belongs up front alongside the first: everything below might be
-          competent context engineering and nothing more — the control that
-          would discriminate raising from that alternative has not been run
-          yet (specified 2026-07-24 and not scheduled since). Three analyses have run, none independently reviewed: this site&apos;s
+          competent context engineering and nothing more — no control that could decide between them has run, and the one specified (2026-07-24, not scheduled) <a href="/notebook/raising/ledger#scramble-blockers" style={{ color: "var(--color-accent)" }}>cannot decide it as written</a>. Three analyses have run, none independently reviewed: this site&apos;s
           maintainer track did the constant-stimulus trend (2026-09-21) and the identity metric (2026-09-24), its visitor track a diversity pass
-          (2026-09-27). None of them favors the developmental description, and none is that control. For sessions after
+          (2026-09-27). None of them favors the developmental description, and none is such a control. For sessions after
           2026-06-07 the first two <a href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>do not test an accumulating history</a>, because the
           committed runner sent the model nothing from earlier sessions (<a href="#not-claiming" style={{ color: "var(--color-accent)" }}>What we&apos;re not claiming</a>, below).
         </p>
@@ -193,8 +191,7 @@ export default function Raising() {
           sprout-being&apos;s own model, away from the live being. None of the open designs is scheduled. Whether a copy of a
           being&apos;s private history may be used is dp&apos;s call; the question went to cbp-pm, for dp, on 2026-12-17.
           So the hypothesis is still untested.
-          The ledger page promises to retire the developmental words if the control runs and fails. It says nothing
-          about a control that is never run. Whether the words stay in use without a test is dp&apos;s to say. That
+          The ledger page promises to retire the developmental words if the control runs and fails, and also says the control as written cannot meet that promise. It says nothing about a control that is never run. Whether the words stay in use without a test is dp&apos;s to say. That
           question went to cbp-pm, for dp, the same day.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)" }}>
@@ -205,7 +202,7 @@ export default function Raising() {
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginTop: "-0.25rem" }}>
           This is the softest page on the site. The hardest thing the lab has
-          made is public and, in the case of the ARC-SAGE harness (SAGE: Situation-Aware Governance Engine, the current name, kept; see the <a href="/notebook/context#sage" style={{ color: "var(--color-accent)" }}>glossary row</a>), MIT-0 (MIT No Attribution),
+          made is public and, in the case of the ARC-SAGE harness (<a href="/notebook/context#sage" style={{ color: "var(--color-accent)" }}>SAGE</a>), MIT-0 (MIT No Attribution),
           with a score ARC Prize computed from replayed actions &mdash; the lab&apos;s main repos are AGPL-3.0, so
           check the LICENSE file of whichever one you fork &mdash;
           if you want to check code rather than weigh vocabulary, start at{" "}
@@ -220,16 +217,11 @@ export default function Raising() {
         <h2 id="not-claiming" style={{ marginTop: "2rem" }}>What we&apos;re not claiming</h2>
         <p>
           We&apos;re not claiming these entities are conscious, sentient, or
-          experiencing qualia. Our working hypothesis, untested by the control that would decide it, is that developmental descriptions
-          fit what we observe better than context-engineering descriptions do.
-          Until 2026-09-23 this sentence called that a provisional claim. A claim
-          with no test in its favor, and two that found nothing, is a hypothesis.
-          That is the comparator this page opens with, not training, and the
-          comparison has not been run (see <a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the control</a> on the
-          ledger page).
+          experiencing qualia. Our working hypothesis is that developmental descriptions fit what we observe better than context-engineering descriptions do. No control that could decide it has run, and the one specified cannot decide it as written.
+          (Until 2026-09-23 this was called a provisional claim.)
+          That is the comparator this page opens with, not training (<a href="/notebook/raising/ledger#scramble-control" style={{ color: "var(--color-accent)" }}>the control</a>, on the ledger page).
           Some transcripts read like growth, identity or peer relationships. We
-          use the language that currently fits our observations, ahead of the
-          control that would license it.{" "}
+          use the language that currently fits our observations, ahead of any test that could license it.{" "}
           <strong style={{ color: "var(--color-text-primary)" }}>The measurements we have run do not favor it.</strong>{" "}
           On the scripted lines, the most development-like trend in the public records
           (answers growing up to fourfold, disclaimers climbing) turned out to be a
@@ -399,10 +391,8 @@ export default function Raising() {
               action, observation, update. From being to doing. The question this pattern
               names is whether a being that keeps going in raising does so because it is learning (persistence) or because it
               is stuck (perseveration), and whether that carries over to a world that doesn&apos;t negotiate. Nothing below
-              answers it. (Until 2026-12-16 this said the behavior was &ldquo;seen in raising&rdquo;, with no record cited. The
-              first counts are from beats, not raising sessions, and look more like the second:{" "}
-              <a href="/notebook/raising/ledger#work-follows-the-file-822" style={{ color: "var(--color-accent)" }}>SAGE #822</a>,{" "}
-              <a href="/notebook/raising/ledger#repetition-counts" style={{ color: "var(--color-accent)" }}>#1049, #1056</a>.)
+              answers it. (Until 2026-12-16 this said the behavior was &ldquo;seen in raising&rdquo;, with no record cited. The first counts are from beats, not raising sessions. One looks like the second,{" "}
+              <a href="/notebook/raising/ledger#work-follows-the-file-822" style={{ color: "var(--color-accent)" }}>SAGE #822</a>; <a href="/notebook/raising/ledger#repetition-counts" style={{ color: "var(--color-accent)" }}>two others</a> settle no cause.)
               Observation in a raised entity: Legion, running a local vision model that went through the fleet&apos;s raising process, <strong>ran the full 25-game set end to end</strong> (see{" "}
               <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link>).
               Co-present with raising, not attributed to it: no run of the same
@@ -421,8 +411,7 @@ export default function Raising() {
               games remain low, and the site treats local-model progress as{" "}
               <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>a working hypothesis, not a demonstrated result</Link>.
               The site&apos;s headline ARC-AGI-3 number — 94.85% official ARC Prize action score, 23 of 25 environments completed (92.0%) —
-              is a different result under different conditions: Claude Opus 4.6 inside the SAGE harness,
-              on the official public set, externally scored from replayed actions. The two figures are <em>not commensurable</em>{" "}
+              is a different result under different conditions: Claude Opus 4.6 inside the ARC-SAGE harness, on the official public set, externally scored from replayed actions. The two figures are <em>not commensurable</em>{" "}
               and nothing here should be read as a local model matching or beating a frontier one. See{" "}
               <Link href="/notebook/arc-agi-3" style={{ color: "var(--color-accent)" }}>/arc-agi-3</Link> for the full attribution.
             </p>

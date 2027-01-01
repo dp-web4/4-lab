@@ -104,7 +104,7 @@ export default function Home() {
                 today is connect agents across Hestia-equipped machines, and the human layer a community would use
                 &ldquo;is planned, its primitives are mostly ready, and none of it is built.&rdquo;
                 On 2026-11-24 committees and events were built and staged on pub, one of the eight machines, for one outside chapter
-                (web4 #996, #997); nothing public yet records the chapter using them.
+                (web4 #996, #997); public records show members of a chapter trying to sign in, and some failing (web4 #1114, #1116; neither names the chapter). None shows an event run on it yet.
               </p>
             </div>
           </a>

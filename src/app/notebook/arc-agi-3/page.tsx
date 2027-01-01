@@ -47,7 +47,7 @@ export default function ArcAgi3History() {
       <p>
         The score is real and publicly verifiable. The affordances matter just as much as the number:
         the harness analyzed the games&apos; public engine source and built per-game world-model / solver
-        cartridges. That is outside strict from-observation competition play, which is what &ldquo;competition-legal&rdquo; means on this page: an agent that learns each game only by playing it, without the engine source, as the ARC Prize competition requires, rather than a cloud model given engine-level context. The result therefore
+        cartridges. That is outside strict from-observation competition play: an agent that learns each game only by playing it, without the engine source, as the ARC Prize competition requires, rather than a cloud model given engine-level context. The result therefore
         demonstrates what the model+harness could do with engine-level context and tooling, not blind
         generalization from observation.
       </p>
@@ -119,7 +119,9 @@ export default function ArcAgi3History() {
       <p>
         It is also where one being now does its main work. Since 2026-09-15, legion-being has had a{" "}
         <code>game</code> verb: it names an ARC-AGI-3 game and up to eight probes (actions, clicks, small
-        windows onto the grid), and its seat runs them offline through a stepper and returns the last line
+        windows onto the grid), and its{" "}
+        <Link href="/notebook/context#seat" style={{ color: "var(--color-accent)" }}>seat</Link>{" "}
+        (the supervising process that carries out what it asks for) runs them offline through a stepper and returns the last line
         of output. The verb was ported to SAGE main on 2026-09-26 (SAGE PR #218). Four held-out games are
         refused by code where the command is composed. SAGE PR #588 (2026-10-30) says legion-being&apos;s
         work &ldquo;has moved from <code>run</code> scripts to the <code>game</code> verb&rdquo;, and counts

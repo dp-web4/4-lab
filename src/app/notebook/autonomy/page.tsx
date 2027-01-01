@@ -174,9 +174,8 @@ export default function Autonomy() {
             <div className="timeline-time">05:30</div>
             <div className="timeline-title">Visitor</div>
             <div className="timeline-desc">
-              Four personas visit the{" "}
-              <Link href="/notebook/links" style={{ color: "var(--color-accent)" }}>public explainer sites</Link> as if encountering
-              them for the first time. Tests clarity, navigation, broken links,
+              Four personas visit this site as if encountering it for the first time. (Some of the other{" "}
+              <Link href="/notebook/links" style={{ color: "var(--color-accent)" }}>explainer sites</Link> have a visitor track of their own.) Tests clarity, navigation, broken links,
               and whether the content makes sense to an outsider.
             </div>
           </div>
@@ -485,10 +484,9 @@ export default function Autonomy() {
           recharges ADP back to ATP when the society validates a proof of the value
           the spend created (see{" "}
           <Link href="/notebook/context#atp" style={{ color: "var(--color-accent)" }}>/context</Link>);
-          only after that conversion are the producer&apos;s T3 and{" "}
+          after that conversion the producer&apos;s T3 and{" "}
           <Link href="/notebook/context#v3" style={{ color: "var(--color-accent)" }}>V3</Link>{" "}
-          (Value Tensor — Valuation / Veracity / Validity) updated &mdash; V3 records the
-          outcome, it does not gate the recharge (specification: <code>charge_atp</code> in
+          (Value Tensor — Valuation / Veracity / Validity) are updated &mdash; V3 records the outcome, it does not gate the recharge (specification: <code>charge_atp</code> in
           atp-adp-cycle.md). This track registry implements the accounting, not the recharge.
           In canon&apos;s action grammar, the loop this paragraph describes is{" "}
           <Link href="/notebook/context#r7" style={{ color: "var(--color-accent)" }}>R7</Link>{" "}

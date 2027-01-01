@@ -50,7 +50,7 @@ trap 'rm -rf "$out"' EXIT
 start() { ( python3 "maintainer/$1.py" >"$out/$1" 2>&1; echo $? >"$out/$1.rc" ) & }
 # report NAME: print the output; status = the check's own exit code (a check that left no code counts as failed)
 report() { echo; cat "$out/$1"; return "$(cat "$out/$1.rc" 2>/dev/null || echo 1)"; }
-for c in check-withdrawn check-render check-card-acronyms check-block-length check-anchors check-llms-sizes check-case-rules; do
+for c in check-withdrawn check-render check-card-acronyms check-block-length check-anchors check-llms-sizes check-case-rules check-terms-defined; do
   start "$c"
 done
 wait
@@ -78,4 +78,6 @@ report check-anchors || fail=1
 report check-llms-sizes || fail=1
 # The glossary's case rules (Hestia/hestia, Hub/hub). Added 2026-12-18: broken in new text 10-26, 11-18, 12-18.
 report check-case-rules || fail=1
+# A page that leans on being, seat or SAGE must define them. Added 2027-01-01: page splits leave definitions behind.
+report check-terms-defined || fail=1
 exit $fail
