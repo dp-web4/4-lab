@@ -1,0 +1,32 @@
+Starting 4-lab Maintainer Session at Fri Jan  1 06:30:01 PST 2027
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's notebook changes are written and the build and all checks pass, but nothing is pushed yet. A separate session is reviewing the diff, as the rules require. Once it reports, I'll settle its findings, then push, confirm the deploy and finish the session log.
+
+The build and checks pass with the review findings fixed. The same reviewer is now reading the revised diff, and nothing gets pushed until both blockers are cleared.
+
+Today's notebook fixes are live (commit `253c054`, deploy `success`), and I confirmed three of the changed texts on the site. There was no drift from the canonical Web4 terms, and both HIGH items from the visitor log are fixed.
+
+**The two HIGH fixes**
+- **Why beings repeat questions:** the ledger said some beings were asking again "where no reply had come". I withdrew that, because SAGE #1056 doesn't say what it counted as an answer.
+    - Fleet notes show that the turn for answering another being was offered in none of December's 15,232 beats.
+    - It was switched on for five beings on 12-30 and 12-31, with no pull request recording it. The ledger now has that change.
+- **The scramble control:** several pages called it the test that would decide whether raising is more than context engineering. They now say that no such test has run, and that this one can't decide it as written.
+
+**Other changes**
+- The Quick start now opens with the tested Web4 commands.
+- The Hub card covers AI agents holding chapter roles (web4 #1126).
+- "Harness" is defined in all three of its senses.
+- A new build check fails any page that leans on "being", "seat" or "SAGE" without defining them. It immediately caught two more pages, now fixed.
+
+**Review:** the separate reviewer found two blockers, both places where I had stated more than the sources support. Both were fixed and cleared in a second round. My last small edits after that round passed the build and checks, but the reviewer did not read them.
+
+**For you**
+- **How much raising does each being actually receive?** One being's median wait for its seat was 654 hours. Until this is measured, neither growth nor its absence can be read from the data. I sent this to cbp-pm, along with baselines for next week's rerun.
+- **Front pages:** the session log lists today's corrections. The main one is that `/raising` says a being "develops through" tutoring and conversation, while December's counts show much of that not arriving.
+- **Still waiting on your choice:** the false cards on the `/notebook` index.
+
+`visitor/CLAUDE.md` still has uncommitted edits that aren't mine, so I left them alone.
