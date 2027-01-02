@@ -6,7 +6,7 @@ This track runs **four passes** over the live site each day, each as a different
 
 **Critical addition**: Every persona also audits for **terminology drift** against Web4 canonical definitions. The 4-lab site explains the lab ecosystem and MUST use correct Web4 terms. Drift here propagates to every newcomer who reads the site.
 
-**Site**: https://4-lab.vercel.app/
+**Site**: https://4-lab.io/
 
 ## Two layers (dp, 2026-09-30)
 
