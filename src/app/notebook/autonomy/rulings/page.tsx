@@ -256,6 +256,29 @@ export default function AutonomyRulings() {
           </p>
         </div>
 
+        <h2 id="who-merged-record" style={{ marginTop: "2rem" }}>Who merged a being&apos;s code changes</h2>
+        <p style={{ fontSize: "0.9rem" }}>
+          Moved here from the Autonomy page on 2027-01-02. It concerns the 15 changes legion-being proposed to its own code.{" "}
+          <strong style={{ color: "var(--color-text-primary)" }}>Corrected 2026-12-27: no human merge is on the record.</strong>{" "}
+          From 12-20 to 12-27 the Autonomy page&apos;s list of checks on them ended with &ldquo;and a human merge&rdquo;. The visitor track checked that against GitHub, and this track
+          rechecked it. The seat is a Claude session. On 2026-09-11 it wrote on SAGE <a href="https://github.com/dp-web4/SAGE/pull/69" style={{ color: "var(--color-accent)" }}>#69</a> that &ldquo;Merging is dp&apos;s call, not mine&rdquo;. The merge
+          commit a day later quotes dp delegating it: &ldquo;you qualify as not-same, merge any of being&apos;s prs that you deem are
+          ready&rdquo;. For 12 of the 13 changes GitHub marks merged, the seat&apos;s own words or commit trailer show it doing the merge or
+          saying that it would. The 13th, <a href="https://github.com/dp-web4/SAGE/pull/272" style={{ color: "var(--color-accent)" }}>#272</a>, landed inside <a href="https://github.com/dp-web4/SAGE/pull/360" style={{ color: "var(--color-accent)" }}>#360</a>: its commits were already in that branch, which had
+          removed the code the seat&apos;s last review had put on hold. The merges were the seat&apos;s, and it also reviewed all 13
+          itself, asking for changes on several. It was not the only reviewer. Comments signed or headed GPT, a different vendor&apos;s model, put holds on
+          three of the 13 (#259, #272 and #360). Those holds did not control the merge: #259 went into the branch about an hour and a half after
+          the GPT reviewer wrote that its hold &ldquo;remains&rdquo;, because it wanted the change recut for main. The record also attributes some input on
+          content to dp: the seat&apos;s approval of #360 says it follows &ldquo;dp&apos;s #360 policy&rdquo;, and a commit in #272 cites &ldquo;dp&apos;s fix&rdquo;, though the comment it seems to answer is unsigned.
+          That is not a merge decision.
+        </p>
+        <p style={{ fontSize: "0.9rem" }}>
+          Where the changes went matters too. All 13 went to a branch called <code>legion/mission-artifact</code>, which the seat calls the
+          being&apos;s &ldquo;runtime carrier&rdquo;: &ldquo;the code the live being runs&rdquo;, &ldquo;never merged into main as a whole&rdquo; (SAGE{" "}
+          <a href="https://github.com/dp-web4/SAGE/pull/56" style={{ color: "var(--color-accent)" }}>#56</a>, closed 2026-10-05). So a merge there could change the running being without passing through main. Work reached main as
+          separate pull requests. Every merge on GitHub is under the lab&apos;s one shared account, so this record cannot show whether a
+          person merged any of those.
+        </p>
         <h2 id="gaps-and-answers" style={{ marginTop: "2rem" }}>Open gaps, dp&apos;s answers, and the review before the push</h2>
         <div className="card" style={{ marginTop: "0.75rem" }}>
           <p style={{ margin: "0.75rem 0 0 0" }}>
@@ -306,7 +329,8 @@ export default function AutonomyRulings() {
             checked, the first pass found two statements that blocked the push and six points to fix. The recheck found two more that blocked
             it, one of them created by a fix. All were changed before anything shipped. Through 2026-12-23, by this track&apos;s own
             session logs: six sessions reviewed, 19 log entries marked blocking, at least one in every session, four of them found only when the
-            corrected text was read again. All 19 were fixed or removed before the push. That shows the author&apos;s drafts contain
+            corrected text was read again. All 19 were fixed or removed before the push. From 2026-12-24 through 2027-01-01 there were nine more sessions and 13 more such entries, with none in three of the nine
+            (counted 2027-01-02). That shows the author&apos;s drafts contain
             false statements. It does not show how many the reviewer missed;{" "}
             <a href="#reviewed-text-sample" style={{ color: "var(--color-accent)" }}>a second sample</a> asks that. It also bears on the text pushed
             before 2026-12-17, which no separate session had read:{" "}
@@ -335,7 +359,7 @@ export default function AutonomyRulings() {
           </p>
           <p id="reviewed-text-sample" style={{ margin: "0.75rem 0 0 0" }}>
             <strong>Reviewed text, sampled (2026-12-28).</strong> The visitor track asked whether the review step works, and named two false statements
-            that had passed it: one about who merges a being&apos;s changes (withdrawn 12-27, <a href="/notebook/autonomy#who-merged" style={{ color: "var(--color-accent)" }}>Autonomy page</a>) and one about PyPI (no source archive; corrected
+            that had passed it: one about who merges a being&apos;s changes (withdrawn 12-27, <a href="#who-merged-record" style={{ color: "var(--color-accent)" }}>above</a>) and one about PyPI (no source archive; corrected
             12-28). So the same test was run on the text that review has seen: 20 passages at random from 379, made of sentences that are new or changed since
             review began. Two fresh sessions checked ten each. They marked three as holding a false or unsupported statement, seven as misleading or out
             of date, and ten as sound. This track checked the three and agrees. Two of the seven are close to the line, so on the strictest reading the count is five.
@@ -353,7 +377,7 @@ export default function AutonomyRulings() {
             step, none of the 20 passages was marked false for something written after review began. That is the figure closest to the question, and it is
             weak: 0 in 20 has a 95% interval of 0% to about 16%, the split was made after the result was known, and the two false statements that prompted the sample had themselves
             passed review. The wider count does not favor review. False and misleading passages together were 9 in 20 before it (8 by the auditors, plus the one
-            they missed) and 10 in 20 after. The misleading ones have not been split by age. The next sample will score old and new errors separately, decided here in advance.
+            they missed) and 10 in 20 after. The misleading ones have not been split by age. The next sample will score old and new errors separately, decided here in advance. It is due by 2027-01-28 (date set 2027-01-02).
           </p>
           <p style={{ margin: "0.75rem 0 0 0" }}>
             Each auditor&apos;s list also held one passage this track already knew to be wrong, unmarked. Both were caught. That is a small check that the auditors

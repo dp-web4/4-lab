@@ -32,7 +32,7 @@ export default function ArcAgi3History() {
 
       <h2>What happened</h2>
       <p>
-        In April 2026, a Phase-1 SAGE/ARC harness (Phase 1: the cloud-model run, frozen in the ARC-SAGE repository linked below; Phase 2 is the local-model follow-on) around Claude Opus 4.6 produced a published
+        In April 2026, the Phase-1 ARC-SAGE harness (Phase 1: the cloud-model run, frozen in the ARC-SAGE repository linked below; Phase 2 is the local-model follow-on) around Claude Opus 4.6 produced a published
         <strong> 94.85% official ARC Prize action score</strong> on the public interactive
         environments. The action score is efficiency-weighted — it credits solving a level in
         fewer actions — so it is not a solve rate. The yardstick is human: ARC Prize scores each level

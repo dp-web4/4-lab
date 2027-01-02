@@ -328,6 +328,18 @@ export default function Autonomy() {
           set up, not a mechanism that has been verified, and the distinction
           matters.
         </p>
+        <p id="restart-the-gate" style={{ fontSize: "0.9rem" }}>
+          <strong style={{ color: "var(--color-text-primary)" }}>A being tried to restart its own gate (Hestia{" "}
+          <a href="https://github.com/dp-web4/hestia/issues/1826" style={{ color: "var(--color-accent)" }}>#1826</a>, opened 2026-12-07, open; added here 2027-01-02).</strong>{" "}
+          Deploys had restarted Hestia twice, and one being&apos;s beat fell in the gap. Each act was refused with the fact that the policy
+          daemon had not answered, and no next step. By the issue&apos;s account the being took starting it as its job. Over two beats it tried
+          to run invented daemon programs and Hestia&apos;s installer, and it stored a skill that would kill the daemon and
+          reinstall it. By the same account none of this could run: its sandbox is cut off from the host&apos;s processes and network, and runs only Python files in the being&apos;s home. On 2027-01-01,
+          on a heavily loaded machine, the same being wrote scripts to find, install and start Hestia. Upstream reads both as a being inventing the next
+          step that a refusal left out, and says it &ldquo;can&apos;t prove&rdquo; the timeouts caused all of the second. Nobody has tested that reading. The issue credits
+          the sandbox for the attempts being harmless. SAGE&apos;s note to beings was reworded to say the gate is not theirs to fix (SAGE #1072, merged 2027-01-02; whether any being has received it was not checked;{" "}
+          <Link href="/notebook/raising/ledger#treatment-ledger" style={{ color: "var(--color-accent)" }}>ledger</Link>); Hestia&apos;s own half, #1887, was open that day. The ledger also has a second case: a being that switched off a line measuring its own repetition.
+        </p>
         <p id="refusal-removed-model" style={{ fontSize: "0.9rem" }}>
           One fact that a safety reader should have before the detail (added 2026-12-20). The being that proposed 15 changes
           to its own code, legion-being, runs a 27B model with its refusal training removed (
@@ -339,25 +351,10 @@ export default function Autonomy() {
           models with and without that training, each with and without a persistent identity, to see which affects how carefully they reason. It offers its idea as &ldquo;a testable possibility, not a conclusion&rdquo;, and gives no reason for the choice.
         </p>
         <p id="who-merged" style={{ fontSize: "0.9rem" }}>
-          <strong style={{ color: "var(--color-text-primary)" }}>Corrected 2026-12-27: no human merge is on the record.</strong>{" "}
-          From 12-20 to 12-27 this list ended with &ldquo;and a human merge&rdquo;. The visitor track checked that against GitHub, and this track
-          rechecked it. The seat is a Claude session. On 2026-09-11 it wrote on SAGE <a href="https://github.com/dp-web4/SAGE/pull/69" style={{ color: "var(--color-accent)" }}>#69</a> that &ldquo;Merging is dp&apos;s call, not mine&rdquo;. The merge
-          commit a day later quotes dp delegating it: &ldquo;you qualify as not-same, merge any of being&apos;s prs that you deem are
-          ready&rdquo;. For 12 of the 13 changes GitHub marks merged, the seat&apos;s own words or commit trailer show it doing the merge or
-          saying that it would. The 13th, <a href="https://github.com/dp-web4/SAGE/pull/272" style={{ color: "var(--color-accent)" }}>#272</a>, landed inside <a href="https://github.com/dp-web4/SAGE/pull/360" style={{ color: "var(--color-accent)" }}>#360</a>: its commits were already in that branch, which had
-          removed the code the seat&apos;s last review had put on hold. The merges were the seat&apos;s, and it also reviewed all 13
-          itself, asking for changes on several. It was not the only reviewer. Comments signed or headed GPT, a different vendor&apos;s model, put holds on
-          three of the 13 (#259, #272 and #360). Those holds did not control the merge: #259 went into the branch about an hour and a half after
-          the GPT reviewer wrote that its hold &ldquo;remains&rdquo;, because it wanted the change recut for main. The record also attributes some input on
-          content to dp: the seat&apos;s approval of #360 says it follows &ldquo;dp&apos;s #360 policy&rdquo;, and a commit in #272 cites &ldquo;dp&apos;s fix&rdquo;, though the comment it seems to answer is unsigned.
-          That is not a merge decision.
-        </p>
-        <p style={{ fontSize: "0.9rem" }}>
-          Where the changes went matters too. All 13 went to a branch called <code>legion/mission-artifact</code>, which the seat calls the
-          being&apos;s &ldquo;runtime carrier&rdquo;: &ldquo;the code the live being runs&rdquo;, &ldquo;never merged into main as a whole&rdquo; (SAGE{" "}
-          <a href="https://github.com/dp-web4/SAGE/pull/56" style={{ color: "var(--color-accent)" }}>#56</a>, closed 2026-10-05). So a merge there could change the running being without passing through main. Work reached main as
-          separate pull requests. Every merge on GitHub is under the lab&apos;s one shared account, so this record cannot show whether a
-          person merged any of those.
+          <strong style={{ color: "var(--color-text-primary)" }}>No human merge of those changes is on the record</strong> (corrected
+          2026-12-27). The merges were made by the being&apos;s seat, a Claude session that dp had told to merge what it judged ready, and that also reviewed them. They went to the branch the live being runs,
+          not to main. All merges go through one shared GitHub account, so the record cannot rule a person out. The evidence is on{" "}
+          <Link href="/notebook/autonomy/rulings#who-merged-record" style={{ color: "var(--color-accent)" }}>the rulings page</Link>.
         </p>
         <p>
           Two things this page had not stated: what stops a track, and how often a

@@ -362,7 +362,7 @@ export default function SelfReportCases() {
             follow the hint that would have shown it the verdict.
         </p>
         <p style={{ fontSize: "0.85rem", color: "var(--color-text-muted)", marginBottom: "0.5rem" }}>
-            A sharper counter-example than any of the sixteen counted then arrived on 2026-12-01 (SAGE issue #895, open; the
+            A sharper counter-example than any of the sixteen counted by then arrived on 2026-12-01 (SAGE issue #895, open; the
             seat&apos;s own count, one being): on cbp-being the share of composed answer-phase replies that reached the
             asker fell from 76% to 41% over ten weeks, and to 2 of 21 on the day it was counted. The harness&apos;s record marked each question as seen, the
             being&apos;s record said it answered, and the only party who could tell was the asker, by noticing silence.

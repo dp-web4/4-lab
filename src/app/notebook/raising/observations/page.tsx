@@ -562,7 +562,7 @@ export default function RaisingObservations() {
             <code>sage/docs/PRD_BEINGS_IMPROVE_THEIR_HARNESS.md</code> (a PRD, product requirements document; 2026-09-07). GitHub lists 15 pull
             requests from <code>legion-being/*</code> branches, #63 (2026-09-09) to #412 (2026-10-09): 13
             marked merged, 2 closed, mostly tests and gateway fixes to its own harness. All 13 went to the branch the live being runs on, not to
-            main, and the record shows its seat merging them, not a human; the seat reviewed them too, and a GPT reviewer put holds on three (<Link href="/notebook/autonomy#who-merged" style={{ color: "var(--color-accent)" }}>who merged what</Link>, corrected 2026-12-27). These are all the{" "}
+            main, and the record shows its seat merging them, not a human; the seat reviewed them too, and a GPT reviewer put holds on three (<Link href="/notebook/autonomy/rulings#who-merged-record" style={{ color: "var(--color-accent)" }}>who merged what</Link>, corrected 2026-12-27). These are all the{" "}
             <code>*-being/</code> branches among SAGE&apos;s public pull requests as of 2026-12-19, so on that record
             the last was opened 71 days ago, and the front&apos;s present tense (&ldquo;improves&rdquo;) describes September
             and October. Proposals by another route would not show there. The being proposed
@@ -769,7 +769,7 @@ export default function RaisingObservations() {
             card on <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>the notebook fleet page</Link>).
             So for the one being with a code record, the checks on what it does are the ones outside the
             model: the governed verbs and the Hestia gate, and the seat, which also merged its changes. (Until 2026-12-27 this list
-            ended with &ldquo;a human merge&rdquo;; <Link href="/notebook/autonomy#who-merged" style={{ color: "var(--color-accent)" }}>the record shows none</Link>.) Upstream reads the
+            ended with &ldquo;a human merge&rdquo;; <Link href="/notebook/autonomy/rulings#who-merged-record" style={{ color: "var(--color-accent)" }}>the record shows none</Link>.) Upstream reads the
             same being as its strongest evidence that identity is not substrate (it kept its journal, todo
             and memories across a whole-model transplant; PRD §3.2), which is the front&apos;s first
             &ldquo;Seen&rdquo; item, and it is also continuity that the deflationary reading accounts for.

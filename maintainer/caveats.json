@@ -2509,6 +2509,34 @@
       "pattern": "(Opus 4\\.6|operating) (inside|within|in) the SAGE harness|within\\s+the\\s+SAGE harness, public set",
       "unless": "$^",
       "why": "The April ARC run used the separate ARC-SAGE harness; the glossary Harness row describes what surrounds a being. Visitor P2 2027-01-01."
+    },
+    {
+      "id": "hill-credited-to-web4",
+      "withdrawn": "2027-01-02",
+      "pattern": "Web4 models (trust )?(by analogy|as a Hill)",
+      "unless": "$^",
+      "why": "The Hill analogy is the lab's own; web4 t3-v3-tensors.md updates T3 linearly. Visitor P3 2027-01-02."
+    },
+    {
+      "id": "seat-for-society-role",
+      "withdrawn": "2027-01-02",
+      "pattern": "either seat has been assigned|the seat's holder|who holds the seat",
+      "unless": "$^",
+      "why": "Membership and Relations are base roles (society-roles.md); glossary Seat row prefers 'role'. Visitor P2/P3 2027-01-02."
+    },
+    {
+      "id": "sage-harness-april-run-variants",
+      "withdrawn": "2027-01-02",
+      "pattern": "SAGE/ARC harness|Governance Engine\\) harness",
+      "unless": "$^",
+      "why": "Same as opus-in-sage-harness: the April run used the ARC-SAGE harness. That pattern missed these two spellings. Visitor P2 2027-01-02."
+    },
+    {
+      "id": "hestia-build-without-web4",
+      "withdrawn": "2027-01-02",
+      "pattern": "git clone https://github\\.com/dp-web4/hestia\\s+cd hestia/core",
+      "unless": "$^",
+      "why": "hestia/core needs web4 checked out beside it; cargo metadata fails without it. Visitor P1 2027-01-02."
     }
   ]
 }

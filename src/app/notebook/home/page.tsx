@@ -55,7 +55,7 @@ export default function Home() {
           <Link href="/notebook/context#instance-line" style={{ color: "var(--color-accent)" }}>/context</Link>). They are enumerated per machine on{" "}
           <Link href="/notebook/fleet" style={{ color: "var(--color-accent)" }}>/notebook/fleet</Link>. Not all eight
           are currently running: that page assigns each line a dated state (running, quiet,
-          paused, instrumentation broken (no line since 2026-09-20), publishing stopped by policy; that last state, on five of the eight
+          paused, instrumentation broken (no line is in this state), publishing stopped by policy; that last state, on five of the eight
           machines, looks exactly like a quiet line unless it is named) and is the checkable version of these numbers. The configured-instance census is not.
         </p>
 
@@ -98,7 +98,7 @@ export default function Home() {
               <h3 style={{ color: "#14b8a6" }}>Hub</h3>
               <p>
                 A Rust society runtime for communities and organizations: member
-                identity, the spec&apos;s base roles (listed on /notebook/context#base-roles), signed law, sealed channels and an
+                identity, the spec&apos;s base roles (listed on /notebook/context#base-roles), a written law whose amendments are signed, sealed channels and an
                 append-only witnessed ledger. The fleet runs on the same society
                 runtime it is developing. Upstream&apos;s own scope, merged 2026-11-11 (web4 #991): what a user can do
                 today is connect agents across Hestia-equipped machines, and the human layer a community would use
@@ -168,7 +168,7 @@ export default function Home() {
               <p>
                 Measured, implemented-but-unexercised, hypothesized and refuted are
                 kept separate. Negative results and broken instruments stay in the record.
-                Three analyses of the raising records have been run, none independently reviewed. One is a diversity pass (2026-09-27). The other two are a drift measurement that found no corrected trend, though it could detect only fairly large ones, and an identity metric that separates lines but finds nothing accumulating. For sessions after the June 2026 daemon change neither tests an accumulating history, because the committed runner sent the model nothing from earlier sessions (<Link href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>added 2026-12-23</Link>). The first is written up on{" "}<Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>, the second on{" "}<Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>/notebook/raising/ledger</Link>; both are ranked on /context.
+                Three analyses of the raising records have been run, none independently reviewed. One is a diversity pass (2026-09-27). The other two are a drift measurement that found no corrected trend, though it could detect only fairly large ones, and an identity metric that separates lines but finds nothing accumulating. For sessions after the June 2026 daemon change neither tests an accumulating history, because the committed runner sent the model nothing from earlier sessions (<Link href="/notebook/raising/observations#constant-stimulus-delivery" style={{ color: "var(--color-accent)" }}>added 2026-12-23</Link>). The drift measurement and the diversity pass are on{" "}<Link href="/notebook/raising/observations#constant-stimulus" style={{ color: "var(--color-accent)" }}>/notebook/raising/observations</Link>, the identity metric on{" "}<Link href="/notebook/raising/ledger#identity-metric-attempt" style={{ color: "var(--color-accent)" }}>/notebook/raising/ledger</Link>; the evidence is ranked on /context.
               </p>
             </div>
           </div>
