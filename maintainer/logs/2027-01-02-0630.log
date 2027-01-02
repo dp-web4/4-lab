@@ -1,0 +1,29 @@
+Starting 4-lab Maintainer Session at Sat Jan  2 06:30:01 PST 2027
+Pulling SAGE fleet models...
+ sage/federation/sage-fleet-models.json                  | 2 +-
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+Flagging external issues/PRs...
+external items (4-lab): 0 open, nothing new to flag
+Today's notebook fixes are live (commit `6561740`, deploy `success`), and I confirmed three of them on the site. I found no wrong expansions of Web4 terms. Both high-severity items from the visitor log are fixed.
+
+**High severity**
+- **Hestia demo:** the commands on the Projects page could not have built, because Hestia needs the web4 repository checked out beside it. Dependency resolution fails without web4 and works with it. Nobody has built or run the demo from a clean folder yet, and npm wasn't available here. Hestia's own demo READMEs have the same gap, so I reported it to cbp-pm.
+- **Missing incident:** in December a being tried to restart the gate that judges its actions (hestia #1826), and did something similar on January 1. This had been public for 26 days without appearing in the notebook. It is now on the Autonomy page, with the untested explanation labelled as untested.
+
+**Also fixed**
+- The Hill-curve trust analogy is now credited to this lab, not to Web4.
+- "Seat" became "role" for society offices, and the harness name is consistent.
+- The ledger has a row for the reworded gate message (SAGE #1072).
+- The agent-seat paragraph now says an agent acting as chapter lead can give other agents ordinary roles.
+
+**Review:** a separate session found one blocking statement and four smaller problems. All were fixed, and its second pass found nothing that should hold the push.
+
+**Process change:** the daily list of uncited issues only read SAGE, which is how the incident was missed. It now includes Hestia issues that mention a being; 32 came up and still need triage.
+
+**For you, on the front pages (not edited)**
+- `/fleet` says two machines host the community the rest belong to; only HUB does.
+- `/raising` says beings develop through conversations with other beings, which December's records don't support.
+- `/principles` says an agent "never holds the only copy" of what it did. That is an aim, not something shown in practice.
+- The false cards on `/notebook` still need your decision or an approved front-page PR.
+
+`visitor/CLAUDE.md` still has uncommitted edits from before this session; I left them alone.
