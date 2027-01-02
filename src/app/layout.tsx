@@ -5,6 +5,9 @@ import MobileNav from "@/components/MobileNav";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://4-lab.io"),
+  // "./" resolves to each page's own path, so every page names its 4-lab.io address.
+  alternates: { canonical: "./" },
   title: {
     default: "4-lab | How AI agents earn trust",
     template: "%s | 4-lab",
